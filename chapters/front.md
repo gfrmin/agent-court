@@ -43,7 +43,7 @@ The book keeps the court's vocabulary because it is precise. For a reader who kn
 - **counsel** — the Claude session that drafts the court's briefs. **author session** — the Claude session that writes this book; it holds no key.
 - **entry, seq** — one line of the log, and its number.
 - **kernel** — the 450-line checker. **judge** — the workflow that runs trunk's checkers over a pull request and refuses it on stated grounds. **trunk** — the `main` branch.
-- **trusted base** — the kernel, the second checker, the judge, the CI workflows and `SPEC.md`: what a proposer may not touch, changed only by the owner's `push` entry.
+- **trusted base** — the kernel, the second checker, the judge, the CI workflows and `SPEC.md`: what a proposer may not touch, changed only by the owner's `push` entry. Since 22 November 2026 the judge's directory also holds the tool that decides whether a promotion is lawful [seq 7281].
 - **pin** — a named, deliberately broken copy of the code that the tests must catch.
 - **transmute, amend** — the two entries by which the charter is changed.
 - **layer, window** — a stage of the build, and the timed trial that promotes it.

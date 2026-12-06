@@ -458,7 +458,7 @@ base rate pooled by dataset:
   classes crossing their threshold: none
 ```
 
-What the chapters print from it, with the numbers as the output gives them (nothing rounded):
+The script reads its events with the attack gate waived (its docstring: "with no_attack_gate=True so that every event since C2a's opening counts"). By `plan.md` D3 a figure computed with a gate waived is printed in no chapter, so chapter 6 §6.4 gives the result in words and the figures stay here, as the output gives them (nothing rounded):
 
 | form | what the output gives |
 |---|---|

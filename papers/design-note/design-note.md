@@ -34,7 +34,7 @@ None of the component results is new. The contribution is the composition, and a
 - **No claim of forecasting skill beyond knowing which dataset is which.** The value test measures value over a base rate pooled across datasets. A per-dataset counting rule beats that base rate too, and the test assumes forecasts issued at one sitting are conditionally independent, which the brief does not state (agent-court#34, #36).
 - **The host is trusted.** The machine, the CI provider, GitHub and the owner's account are outside the threat model. Acts on the host and in other repositories are not seen.
 - **The owner's attention is unmeasured.** Repairs are counted, but the time and care the owner spends are not.
-- **One owner, one drafting model.** The sessions run on one model family under several keys, there is no adversarial proposer yet, and a builder can read the pins its code must survive.
+- **One owner, one drafter of the law.** The court's briefs and amendments are drafted by counsel, a Claude session; builders, readers and the second checker's authors have been sessions of three model families, as the commit trailers and the second checker's notes record them, and a difference of family is not independence. There is no adversarial proposer yet, and a builder can read the pins its code must survive.
 - **No novelty of any component result.** Reference monitors, mutation testing, e-values and online learning over experts are the field's. The note claims only their composition, built and run in public.
 
 ## Sources

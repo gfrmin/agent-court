@@ -604,6 +604,7 @@ phrase = [
   { text = '× 10⁸³ (leading digits 3466…), over {comma} events', in = ["chapters/ch-13-the-evidence.md"] },
   { text = '× 10⁸³ over {comma} events, of which', in = ["chapters/ch-06-testing-by-betting.md"] },
   { text = '12 of the {comma} fall inside the third window', in = ["chapters/ch-16-how-it-could-be-wrong.md"] },
+  { text = "of the {comma} value events at C2a's promote", in = ["chapters/ch-12-the-ground.md"] },
 ]
 
 [fact.c2a3_window_events]
@@ -619,6 +620,7 @@ phrase = [
   { text = '{n} of them inside the third window', in = ["chapters/ch-13-the-evidence.md"] },
   { text = 'of which {n} fall inside the third window', in = ["chapters/ch-06-testing-by-betting.md"] },
   { text = '{n} of the 3,870 fall inside the third window', in = ["chapters/ch-16-how-it-could-be-wrong.md"] },
+  { text = "value events at C2a's promote, {n} fall inside the window that was promoted", in = ["chapters/ch-12-the-ground.md"] },
 ]
 
 # Continued liveness is a fraction of 867 and 856 digits; the exponent printed is
@@ -770,6 +772,38 @@ extract = 'elections: guy ([\d.]+) /'
 value = "0.000933"
 phrase = [
   { text = 'the base rate among them, {n} [', in = ["chapters/ch-07-the-election.md"] },
+]
+
+# The promotion evaluator's size at C2a's promote, in lines (newline bytes), for chapter 12
+# §12.1: it is in the trusted base since seq 7281 and has no second implementation.
+[fact.evaluator_lines]
+commit = "87d9199"
+how = "command"
+argv = ["-c", "print(sum(open(p, 'rb').read().count(b'\\n') for p in ('judge/status.py', 'judge/value.py')))"]
+extract = '^(\d+)'
+value = 929
+phrase = [
+  { text = 'It is {n} lines, `judge/status.py`', in = ["chapters/ch-12-the-ground.md"] },
+]
+
+[fact.evaluator_status_lines]
+commit = "87d9199"
+how = "command"
+argv = ["-c", "print(open('judge/status.py', 'rb').read().count(b'\\n'))"]
+extract = '^(\d+)'
+value = 748
+phrase = [
+  { text = '`judge/status.py` {n} and `judge/value.py`', in = ["chapters/ch-12-the-ground.md"] },
+]
+
+[fact.evaluator_value_lines]
+commit = "87d9199"
+how = "command"
+argv = ["-c", "print(open('judge/value.py', 'rb').read().count(b'\\n'))"]
+extract = '^(\d+)'
+value = 181
+phrase = [
+  { text = '`judge/value.py` {n}, against the kernel', in = ["chapters/ch-12-the-ground.md"] },
 ]
 
 [fact.reviewer_world_renavon_resolved]
