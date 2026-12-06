@@ -114,7 +114,7 @@ Level 0: a human governs by hand. The predecessor measured it — 88 decisions a
 
 Level 1: a record governs the humans and the sessions. C0 built the record and the three rules [seq 0; `git tag c0-exit`]; C1a the ledger [seqs 30–188]; C1b the clerk [seqs 188–337]. Every party, the sovereign included, acts through entries that carry its identity [CHARTER §2.4, corollary; A2.6].
 
-Level 2: the record elects its helpers. C2a scores the proposers against the base rate and produces the weights [seq 367 onward]; C2b consumes them to invite the next session [BRIEF-C2b].
+Level 2: the record elects its helpers. C2a scores the proposers against the base rate and produces the weights [seq 367 onward]; C2b consumes them to invite the next session [BRIEF-C2b]. *(Added 6 December 2026: the brief as amended after this chapter's pin holds no live round in C2b, so the invitations wait for a later window; chapter 7 §7.6 has the amendments.)*
 
 Level 3: the helpers build an agent under the law that was first imposed on them [CHARTER A2.10]. The agent extends itself under it, and the lock does not move (chapter 10).
 
