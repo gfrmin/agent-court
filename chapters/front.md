@@ -4,7 +4,7 @@
 
 **Guy Freeman**, with two Claude sessions (`claude-fable-5-1`): *counsel*, which drafts the court's briefs, and the *author session*, which recomputes the figures and writes the chapters. Their acts and forecasts are scored in the text like anyone's.
 
-*First draft, November 2026. The monograph of [jack](https://github.com/renavondata/jack), a court for a self-modifying agent, built one inevitable step at a time. The agent arrives at layer C3 and the first edition cuts there; until then this draft proves that the court works, not that the agent does. Its source is the public repository [gfrmin/agent-court](https://github.com/gfrmin/agent-court), where the book's gaps and errata are tracked as issues; findings about jack itself are raised on [jack's tracker](https://github.com/renavondata/jack/issues). The founding essay is [The Science Was Done. The Engineering Wasn't.](https://gfrm.in/posts/the-science-was-done/) (1 November 2026).*
+*First draft, November 2026, revised to jack's record of 6 December 2026. The monograph of [jack](https://github.com/renavondata/jack), a court for a self-modifying agent, built one inevitable step at a time. The agent arrives at layer C3 and the first edition cuts there; until then this draft proves that the court works, not that the agent does. Its source is the public repository [gfrmin/agent-court](https://github.com/gfrmin/agent-court), where the book's gaps and errata are tracked as issues; findings about jack itself were raised on [jack's tracker](https://github.com/renavondata/jack/issues) until 6 December 2026 and have been held in this repository's `QUESTIONS.md` since, pending the owner's ruling. The founding essay is [The Science Was Done. The Engineering Wasn't.](https://gfrm.in/posts/the-science-was-done/) (1 November 2026).*
 
 ### jack in plain words
 
@@ -12,7 +12,7 @@ jack is a public git repository. At its centre is one file, `log.jsonl`: a recor
 
 The parties are one person and several language-model sessions. The person is the *owner*, who holds the master key. The sessions hold narrower keys. A builder writes code. A reviewer writes the tests, and the broken copies of the code those tests must catch. Counsel drafts the court's briefs and advises. A process called the *herald* merges, and can do nothing else. Besides code, the sessions enter *forecasts*: probabilities about Hong Kong horse races, about when public datasets will next be updated, and about what the court itself will do. A party other than the forecaster resolves each one from saved evidence. Every forecaster is scored by log-loss against a base rate built from past frequencies alone.
 
-The system is built in *layers* (C0, C1a, C1b, C2a and on). Each is tried in a *window*: a trial whose pass mark is written down before it opens, and which may end as soon as the mark is met. The agent of the subtitle, which will rewrite its own programs, arrives at layer C3. What exists now, and what this draft reports, is the court that will judge it.
+The system is built in *layers* (C0, C1a, C1b, C2a and on). Each is tried in a *window*: a trial whose pass mark is written down before it opens, and which may end as soon as the mark is met. The agent of the subtitle, which will rewrite its own programs, arrives at layer C3. What exists now, and what this draft reports, is the court that will judge it. Four layers have been promoted; the fourth, C2a, on 6 December 2026 at its third window.
 
 ### How it was written
 

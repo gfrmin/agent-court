@@ -3,6 +3,8 @@
 The author's recomputations and the lineage's evidence files, in the repository's `data/` directory:
 
 - [`data/recompute-20261103.md`](https://github.com/gfrmin/agent-court/blob/master/data/recompute-20261103.md) — the log's structure, the kernel count, C1a's and C1b's exits and C2a's state, recomputed on a clone of jack at `6b800e14`.
+- [`data/recompute-20261206.md`](https://github.com/gfrmin/agent-court/blob/master/data/recompute-20261206.md) — the promotion evaluator rerun at C2a's promote, seq 10624, on a clone of jack at `87d9199`, with the author's diagnostic on the gate instant.
+- [`data/recompute-20261110-outside.md`](https://github.com/gfrmin/agent-court/blob/master/data/recompute-20261110-outside.md) — the outside session's figures of 10 November 2026, folds over `log.jsonl` at jack `4f1a9ea` for appendix A §§A.19–A.25 and the chapters they touch.
 - [`data/counsel-forecasts.md`](https://github.com/gfrmin/agent-court/blob/master/data/counsel-forecasts.md) — counsel's and the sovereign's forecasts on jack's ledger, scored.
 - [`data/lineage-commits.md`](https://github.com/gfrmin/agent-court/blob/master/data/lineage-commits.md) — the predecessors' commit histories, turning points as their own subjects name them.
 - [`data/lineage-sessions.md`](https://github.com/gfrmin/agent-court/blob/master/data/lineage-sessions.md) — the owner's dated words on each predecessor, from the sessions and notes on his machine.

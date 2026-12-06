@@ -18,6 +18,16 @@
 # (a jack tool run at the commit) or text (a figure a jack document states, by `extract`
 # or `count`).
 #
+# A command fact states a figure the tool prints too long to quote, or a number of lines,
+# by one more key:
+#   scale = "digits"    the number of digits in the integer part of the captured value
+#                       (an integer, a decimal or p/q): "an integer of 84 digits";
+#   scale = "mantissa"  the captured value over 10^(digits - 1), written to `round`
+#                       decimals as a string: "3.5" for 3.466…×10^83. The exponent the
+#                       prose prints beside it is the digits fact minus one.
+#   count = true        the value is the number of matches of `extract` in the output
+#                       (anchor it with (?m)^): "sixteen `overdue forecast` lines".
+#
 # To change a figure: change `commit` and `value` together, run the checker, and
 # fix every place it names. Never change `value` alone.
 
@@ -529,6 +539,257 @@ extract = 'and (\S+Z) by A5\.2'
 value = "2026-11-17T12:00:00Z"
 phrase = [
   { text = '{instant} by "a brief states no other date"', in = ["chapters/ch-13-the-evidence.md"] },
+]
+
+# ------------------------------------------------------------------ C2a at its promote (seq 10624)
+# One invocation of the evaluator, run once for every fact below (about eleven minutes).
+# Its output is recorded in data/recompute-20261206.md. The output opens with a
+# `C1b history` block that has its own criterion 3, criterion 5, A3.4 and J7 lines, so
+# each extract is anchored on text only C2a's lines carry.
+
+[fact.c2a3_counted]
+commit = "87d9199"
+how = "command"
+argv = ["judge/status.py", "--subject", "C2a", "--as-of", "2026-12-06T08:57:19Z",
+        "--run", "transcripts/evidence/promote-10624-run-585421c7adf449b93e4247031fee6451215073cb56acbbccda52ba143e0422f2",
+        "--runs", "transcripts/evidence/promote-10624-runs-70d2343b6c5c4dd732b49267df6cadd227a2daa666e0ac78ce001fdd61d68d77",
+        "--acts", "transcripts/evidence/promote-10624-acts-44a70e2e47d01ffdaa727553b7770e5236a21debf834ab6217c6638a4690a4d6"]
+extract = 'counted (\d+)/9100'
+value = 8698
+phrase = [
+  { text = 'counted code {comma} of 9,100', in = ["chapters/ch-13-the-evidence.md"] },
+]
+
+# The wealth is too long to quote: its digits, and its leading digits to one decimal.
+# The exponent printed beside the mantissa is c2a3_value_digits minus one (83).
+[fact.c2a3_value_digits]
+commit = "87d9199"
+how = "command"
+argv = ["judge/status.py", "--subject", "C2a", "--as-of", "2026-12-06T08:57:19Z",
+        "--run", "transcripts/evidence/promote-10624-run-585421c7adf449b93e4247031fee6451215073cb56acbbccda52ba143e0422f2",
+        "--runs", "transcripts/evidence/promote-10624-runs-70d2343b6c5c4dd732b49267df6cadd227a2daa666e0ac78ce001fdd61d68d77",
+        "--acts", "transcripts/evidence/promote-10624-acts-44a70e2e47d01ffdaa727553b7770e5236a21debf834ab6217c6638a4690a4d6"]
+extract = 'value: E (\d+)\.\d+ over'
+scale = "digits"
+value = 84
+phrase = [
+  { text = 'an integer of {n} digits', in = ["chapters/ch-13-the-evidence.md"] },
+]
+
+[fact.c2a3_value_mantissa]
+commit = "87d9199"
+how = "command"
+argv = ["judge/status.py", "--subject", "C2a", "--as-of", "2026-12-06T08:57:19Z",
+        "--run", "transcripts/evidence/promote-10624-run-585421c7adf449b93e4247031fee6451215073cb56acbbccda52ba143e0422f2",
+        "--runs", "transcripts/evidence/promote-10624-runs-70d2343b6c5c4dd732b49267df6cadd227a2daa666e0ac78ce001fdd61d68d77",
+        "--acts", "transcripts/evidence/promote-10624-acts-44a70e2e47d01ffdaa727553b7770e5236a21debf834ab6217c6638a4690a4d6"]
+extract = 'value: E (\d+)\.\d+ over'
+scale = "mantissa"
+round = 1
+value = "3.5"
+phrase = [
+  { text = 'about {n} × 10⁸³', in = ["chapters/ch-13-the-evidence.md", "chapters/ch-06-testing-by-betting.md"] },
+]
+
+[fact.c2a3_value_events]
+commit = "87d9199"
+how = "command"
+argv = ["judge/status.py", "--subject", "C2a", "--as-of", "2026-12-06T08:57:19Z",
+        "--run", "transcripts/evidence/promote-10624-run-585421c7adf449b93e4247031fee6451215073cb56acbbccda52ba143e0422f2",
+        "--runs", "transcripts/evidence/promote-10624-runs-70d2343b6c5c4dd732b49267df6cadd227a2daa666e0ac78ce001fdd61d68d77",
+        "--acts", "transcripts/evidence/promote-10624-acts-44a70e2e47d01ffdaa727553b7770e5236a21debf834ab6217c6638a4690a4d6"]
+extract = 'value: E \d+\.\d+ over (\d+) events'
+value = 3870
+phrase = [
+  { text = '× 10⁸³ (leading digits 3466…), over {comma} events', in = ["chapters/ch-13-the-evidence.md"] },
+  { text = '× 10⁸³ over {comma} events, of which', in = ["chapters/ch-06-testing-by-betting.md"] },
+  { text = '12 of the {comma} fall inside the third window', in = ["chapters/ch-16-how-it-could-be-wrong.md"] },
+]
+
+[fact.c2a3_window_events]
+commit = "87d9199"
+how = "command"
+argv = ["judge/status.py", "--subject", "C2a", "--as-of", "2026-12-06T08:57:19Z",
+        "--run", "transcripts/evidence/promote-10624-run-585421c7adf449b93e4247031fee6451215073cb56acbbccda52ba143e0422f2",
+        "--runs", "transcripts/evidence/promote-10624-runs-70d2343b6c5c4dd732b49267df6cadd227a2daa666e0ac78ce001fdd61d68d77",
+        "--acts", "transcripts/evidence/promote-10624-acts-44a70e2e47d01ffdaa727553b7770e5236a21debf834ab6217c6638a4690a4d6"]
+extract = 'events; window events (\d+)'
+value = 12
+phrase = [
+  { text = '{n} of them inside the third window', in = ["chapters/ch-13-the-evidence.md"] },
+  { text = 'of which {n} fall inside the third window', in = ["chapters/ch-06-testing-by-betting.md"] },
+  { text = '{n} of the 3,870 fall inside the third window', in = ["chapters/ch-16-how-it-could-be-wrong.md"] },
+]
+
+# Continued liveness is a fraction of 867 and 856 digits; the exponent printed is
+# c2a3_liveness_digits minus one (11).
+[fact.c2a3_liveness_mantissa]
+commit = "87d9199"
+how = "command"
+argv = ["judge/status.py", "--subject", "C2a", "--as-of", "2026-12-06T08:57:19Z",
+        "--run", "transcripts/evidence/promote-10624-run-585421c7adf449b93e4247031fee6451215073cb56acbbccda52ba143e0422f2",
+        "--runs", "transcripts/evidence/promote-10624-runs-70d2343b6c5c4dd732b49267df6cadd227a2daa666e0ac78ce001fdd61d68d77",
+        "--acts", "transcripts/evidence/promote-10624-acts-44a70e2e47d01ffdaa727553b7770e5236a21debf834ab6217c6638a4690a4d6"]
+extract = 'liveness continued: E (\d+/\d+) over'
+scale = "mantissa"
+round = 1
+value = "3.9"
+phrase = [
+  { text = 'fraction of about {n} × 10¹¹ over', in = ["chapters/ch-13-the-evidence.md"] },
+  { text = 'continued liveness stood at about {n} × 10¹¹ over', in = ["chapters/ch-06-testing-by-betting.md"] },
+]
+
+[fact.c2a3_liveness_digits]
+commit = "87d9199"
+how = "command"
+argv = ["judge/status.py", "--subject", "C2a", "--as-of", "2026-12-06T08:57:19Z",
+        "--run", "transcripts/evidence/promote-10624-run-585421c7adf449b93e4247031fee6451215073cb56acbbccda52ba143e0422f2",
+        "--runs", "transcripts/evidence/promote-10624-runs-70d2343b6c5c4dd732b49267df6cadd227a2daa666e0ac78ce001fdd61d68d77",
+        "--acts", "transcripts/evidence/promote-10624-acts-44a70e2e47d01ffdaa727553b7770e5236a21debf834ab6217c6638a4690a4d6"]
+extract = 'liveness continued: E (\d+/\d+) over'
+scale = "digits"
+value = 12
+
+[fact.c2a3_liveness_items]
+commit = "87d9199"
+how = "command"
+argv = ["judge/status.py", "--subject", "C2a", "--as-of", "2026-12-06T08:57:19Z",
+        "--run", "transcripts/evidence/promote-10624-run-585421c7adf449b93e4247031fee6451215073cb56acbbccda52ba143e0422f2",
+        "--runs", "transcripts/evidence/promote-10624-runs-70d2343b6c5c4dd732b49267df6cadd227a2daa666e0ac78ce001fdd61d68d77",
+        "--acts", "transcripts/evidence/promote-10624-acts-44a70e2e47d01ffdaa727553b7770e5236a21debf834ab6217c6638a4690a4d6"]
+extract = 'liveness continued: E \d+/\d+ over (\d+) items'
+value = 855
+phrase = [
+  { text = '× 10¹¹ over {n} items', in = ["chapters/ch-13-the-evidence.md", "chapters/ch-06-testing-by-betting.md"] },
+]
+
+[fact.c2a3_gate]
+commit = "87d9199"
+how = "command"
+argv = ["judge/status.py", "--subject", "C2a", "--as-of", "2026-12-06T08:57:19Z",
+        "--run", "transcripts/evidence/promote-10624-run-585421c7adf449b93e4247031fee6451215073cb56acbbccda52ba143e0422f2",
+        "--runs", "transcripts/evidence/promote-10624-runs-70d2343b6c5c4dd732b49267df6cadd227a2daa666e0ac78ce001fdd61d68d77",
+        "--acts", "transcripts/evidence/promote-10624-acts-44a70e2e47d01ffdaa727553b7770e5236a21debf834ab6217c6638a4690a4d6"]
+extract = 'first scored cutoff: (\S+) met'
+value = "2026-11-03T00:36:09Z"
+phrase = [
+  { text = 'the attack gate being {instant}', in = ["chapters/ch-13-the-evidence.md"] },
+  { text = 'the gate the evaluator read was {instant}', in = ["chapters/ch-06-testing-by-betting.md"] },
+  { text = "The third, {instant}, is what the promote's runs file gives", in = ["chapters/ch-13-the-evidence.md"] },
+]
+
+[fact.c2a3_ratio_procedure]
+commit = "87d9199"
+how = "command"
+argv = ["judge/status.py", "--subject", "C2a", "--as-of", "2026-12-06T08:57:19Z",
+        "--run", "transcripts/evidence/promote-10624-run-585421c7adf449b93e4247031fee6451215073cb56acbbccda52ba143e0422f2",
+        "--runs", "transcripts/evidence/promote-10624-runs-70d2343b6c5c4dd732b49267df6cadd227a2daa666e0ac78ce001fdd61d68d77",
+        "--acts", "transcripts/evidence/promote-10624-acts-44a70e2e47d01ffdaa727553b7770e5236a21debf834ab6217c6638a4690a4d6"]
+extract = '(?s)window C2a:.*?A3\.4 ratio: procedure (\d+)'
+value = 15
+phrase = [
+  { text = 'procedure : object {n} : 54', in = ["chapters/ch-13-the-evidence.md"] },
+]
+
+[fact.c2a3_ratio_object]
+commit = "87d9199"
+how = "command"
+argv = ["judge/status.py", "--subject", "C2a", "--as-of", "2026-12-06T08:57:19Z",
+        "--run", "transcripts/evidence/promote-10624-run-585421c7adf449b93e4247031fee6451215073cb56acbbccda52ba143e0422f2",
+        "--runs", "transcripts/evidence/promote-10624-runs-70d2343b6c5c4dd732b49267df6cadd227a2daa666e0ac78ce001fdd61d68d77",
+        "--acts", "transcripts/evidence/promote-10624-acts-44a70e2e47d01ffdaa727553b7770e5236a21debf834ab6217c6638a4690a4d6"]
+extract = '(?s)window C2a:.*?A3\.4 ratio: procedure \d+ : object (\d+)'
+value = 54
+phrase = [
+  { text = 'procedure : object 15 : {n}', in = ["chapters/ch-13-the-evidence.md"] },
+]
+
+[fact.c2a3_j7_unresolved]
+commit = "87d9199"
+how = "command"
+argv = ["judge/status.py", "--subject", "C2a", "--as-of", "2026-12-06T08:57:19Z",
+        "--run", "transcripts/evidence/promote-10624-run-585421c7adf449b93e4247031fee6451215073cb56acbbccda52ba143e0422f2",
+        "--runs", "transcripts/evidence/promote-10624-runs-70d2343b6c5c4dd732b49267df6cadd227a2daa666e0ac78ce001fdd61d68d77",
+        "--acts", "transcripts/evidence/promote-10624-acts-44a70e2e47d01ffdaa727553b7770e5236a21debf834ab6217c6638a4690a4d6"]
+extract = '(?s)window C2a:.*?J7: (\d+) of'
+value = 6
+phrase = [
+  { text = '`J7: {n} of 24 window forecasts', in = ["chapters/ch-13-the-evidence.md"] },
+]
+
+[fact.c2a3_j7_window_forecasts]
+commit = "87d9199"
+how = "command"
+argv = ["judge/status.py", "--subject", "C2a", "--as-of", "2026-12-06T08:57:19Z",
+        "--run", "transcripts/evidence/promote-10624-run-585421c7adf449b93e4247031fee6451215073cb56acbbccda52ba143e0422f2",
+        "--runs", "transcripts/evidence/promote-10624-runs-70d2343b6c5c4dd732b49267df6cadd227a2daa666e0ac78ce001fdd61d68d77",
+        "--acts", "transcripts/evidence/promote-10624-acts-44a70e2e47d01ffdaa727553b7770e5236a21debf834ab6217c6638a4690a4d6"]
+extract = '(?s)window C2a:.*?J7: \d+ of (\d+) window'
+value = 24
+phrase = [
+  { text = '`J7: 6 of {n} window forecasts', in = ["chapters/ch-13-the-evidence.md"] },
+]
+
+# The number of `overdue forecast` lines the tool printed (count = true).
+[fact.c2a3_overdue_lines]
+commit = "87d9199"
+how = "command"
+argv = ["judge/status.py", "--subject", "C2a", "--as-of", "2026-12-06T08:57:19Z",
+        "--run", "transcripts/evidence/promote-10624-run-585421c7adf449b93e4247031fee6451215073cb56acbbccda52ba143e0422f2",
+        "--runs", "transcripts/evidence/promote-10624-runs-70d2343b6c5c4dd732b49267df6cadd227a2daa666e0ac78ce001fdd61d68d77",
+        "--acts", "transcripts/evidence/promote-10624-acts-44a70e2e47d01ffdaa727553b7770e5236a21debf834ab6217c6638a4690a4d6"]
+extract = '(?m)^overdue forecast \d+'
+count = true
+value = 16
+phrase = [
+  { text = '{words} `overdue forecast` lines in all', in = ["chapters/ch-13-the-evidence.md"] },
+  { text = "and {words} stood so at C2a's promote", in = ["chapters/ch-05-the-clerk.md"] },
+]
+
+[fact.c2a3_elections_reviewer]
+commit = "87d9199"
+how = "command"
+argv = ["judge/status.py", "--subject", "C2a", "--as-of", "2026-12-06T08:57:19Z",
+        "--run", "transcripts/evidence/promote-10624-run-585421c7adf449b93e4247031fee6451215073cb56acbbccda52ba143e0422f2",
+        "--runs", "transcripts/evidence/promote-10624-runs-70d2343b6c5c4dd732b49267df6cadd227a2daa666e0ac78ce001fdd61d68d77",
+        "--acts", "transcripts/evidence/promote-10624-acts-44a70e2e47d01ffdaa727553b7770e5236a21debf834ab6217c6638a4690a4d6"]
+extract = 'elections: guy [\d.]+ / counsel [\d.]+ / reviewer ([\d.]+)'
+value = "0.996268"
+phrase = [
+  { text = 'a mixture weight of {n} and each', in = ["chapters/ch-07-the-election.md"] },
+]
+
+[fact.c2a3_elections_other]
+commit = "87d9199"
+how = "command"
+argv = ["judge/status.py", "--subject", "C2a", "--as-of", "2026-12-06T08:57:19Z",
+        "--run", "transcripts/evidence/promote-10624-run-585421c7adf449b93e4247031fee6451215073cb56acbbccda52ba143e0422f2",
+        "--runs", "transcripts/evidence/promote-10624-runs-70d2343b6c5c4dd732b49267df6cadd227a2daa666e0ac78ce001fdd61d68d77",
+        "--acts", "transcripts/evidence/promote-10624-acts-44a70e2e47d01ffdaa727553b7770e5236a21debf834ab6217c6638a4690a4d6"]
+extract = 'elections: guy ([\d.]+) /'
+value = "0.000933"
+phrase = [
+  { text = 'the base rate among them, {n} [', in = ["chapters/ch-07-the-election.md"] },
+]
+
+[fact.reviewer_world_renavon_resolved]
+commit = "87d9199"
+how = "command"
+argv = ["tools/jack", "score"]
+extract = '\| reviewer \| world\.renavon \| (\d+) \|'
+value = 4001
+phrase = [
+  { text = '{comma} of its 4,051 resolved forecasts', in = ["chapters/ch-07-the-election.md"] },
+]
+
+[fact.reviewer_resolved]
+commit = "87d9199"
+how = "command"
+argv = ["tools/jack", "score"]
+extract = '\| reviewer \| \d+ \| (\d+) \| [\d.]+ \| [\d.]+ \| [\d.]+ \| [\d.]+ \|'
+value = 4051
+phrase = [
+  { text = '4,001 of its {comma} resolved forecasts', in = ["chapters/ch-07-the-election.md"] },
 ]
 
 # A2.8 is law-in-waiting: nothing maps it. These hold the sentence in chapter 4 §4.5 to the commit it names.

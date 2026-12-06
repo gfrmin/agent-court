@@ -44,6 +44,7 @@ import tomllib
 import unicodedata
 from fractions import Fraction
 from pathlib import Path
+from typing import NamedTuple
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -229,13 +230,71 @@ def fold(entries: list[dict], spec: dict) -> int:
     return n
 
 
-_RUNS: dict[tuple, str] = {}
+RUN_TIMEOUT = 1800  # seconds; the promote-time evaluator run takes about eleven minutes
+
+
+class Run(NamedTuple):
+    stdout: str
+    stderr: str
+    rc: int | None  # None: the run timed out
+
+    @property
+    def text(self) -> str:
+        return self.stdout + self.stderr
+
+
+_RUNS: dict[tuple[str, tuple[str, ...]], Run] = {}
+
+
+def run_once(jack: "Jack", commit: str, argv: list[str]) -> Run:
+    """Run `python argv` in jack's worktree at `commit` once, whoever asks: facts and
+    provenance tags often name the same invocation, and the slow ones take minutes.
+    Output and return code are cached together; a timeout is a Run with rc None."""
+    key = (commit, tuple(argv))
+    if key not in _RUNS:
+        try:
+            r = subprocess.run([sys.executable, *argv], cwd=jack.worktree(commit),
+                               capture_output=True, text=True, timeout=RUN_TIMEOUT)
+            _RUNS[key] = Run(r.stdout, r.stderr, r.returncode)
+        except subprocess.TimeoutExpired:
+            _RUNS[key] = Run("", f"timed out after {RUN_TIMEOUT} s", None)
+    return _RUNS[key]
+
+
+def count_matches(pattern: str, out: str) -> int:
+    """How many times a tool's output matches `pattern`: a command fact with `count = true`
+    states a figure as the number of lines of one kind the tool printed ("sixteen
+    `overdue forecast` lines"), which no single captured number gives. Use (?m)^ to anchor."""
+    return len(re.findall(pattern, out))
+
+
+def ndigits(n: int) -> int:
+    """Digits of a non-negative integer, counted without converting it to a string
+    (Python refuses str() of more than 4,300 digits by default)."""
+    k = max(1, int(n.bit_length() * 0.30102999566398120) - 1)  # a lower bound, within two of the answer
+    while n >= 10 ** k:
+        k += 1
+    return k
 
 
 def extracted(g: str, f: dict):
     """A figure as captured from a tool's output or a document: rounded when the prose
     prints it to fixed decimals, a decimal or an instant as printed, a ratio as a
-    Fraction, a number word or a digit string as an integer."""
+    Fraction, a number word or a digit string as an integer.
+
+    An optional `scale` reports a wealth too long to quote, from the captured value
+    (an integer string, a decimal string or `p/q`, taken exactly):
+      scale = "digits"    the number of digits of its integer part, an int;
+      scale = "mantissa"  the value over 10^(digits - 1), as a string to `round`
+                          decimals (3.466…×10^83 with round = 1 is "3.5")."""
+    if "scale" in f:
+        v = Fraction(g)
+        d = ndigits(v.numerator // v.denominator)
+        if f["scale"] == "digits":
+            return d
+        if f["scale"] == "mantissa":
+            return f"{float(v / 10 ** (d - 1)):.{f.get('round', 1)}f}"
+        raise ValueError(f"unknown scale {f['scale']!r}")
     if "round" in f:
         return f"{float(Fraction(g)):.{f['round']}f}"
     if "." in g:
@@ -261,13 +320,13 @@ def recompute(jack: Jack, fid: str, f: dict):
                 total += len(v) if isinstance(v, list) else v
         return total
     if how == "command":
-        key = (commit, tuple(f["argv"]))
-        if key not in _RUNS:  # several facts read one invocation; run it once
-            wt = jack.worktree(commit)
-            r = subprocess.run([sys.executable, *f["argv"]], cwd=wt,
-                               capture_output=True, text=True)
-            _RUNS[key] = r.stdout + r.stderr
-        out = _RUNS[key]
+        run = run_once(jack, commit, f["argv"])  # several facts read one invocation
+        if run.rc is None:
+            err(f"facts.toml [{fid}]", f"`{' '.join(f['argv'])}` at {commit[:8]} {run.stderr}")
+            return None
+        out = run.text
+        if f.get("count"):  # the figure is how many lines the tool printed, not a number on one
+            return count_matches(f["extract"], out)
         m = re.search(f["extract"], out)
         if not m:
             err(f"facts.toml [{fid}]", f"`{' '.join(f['argv'])}` at {commit[:8]} printed nothing "
@@ -275,12 +334,11 @@ def recompute(jack: Jack, fid: str, f: dict):
             return None
         return extracted(m.group(1), f)
     if how == "liveness_items":  # items of a status.py --json run, optionally with a forecast of a type
-        key = (commit, tuple(f["argv"]))
-        if key not in _RUNS:
-            r = subprocess.run([sys.executable, *f["argv"]], cwd=jack.worktree(commit),
-                               capture_output=True, text=True)
-            _RUNS[key] = r.stdout
-        items = json.loads(_RUNS[key])["continued_liveness"]["items"]
+        run = run_once(jack, commit, f["argv"])
+        if run.rc is None:
+            err(f"facts.toml [{fid}]", f"`{' '.join(f['argv'])}` at {commit[:8]} {run.stderr}")
+            return None
+        items = json.loads(run.stdout)["continued_liveness"]["items"]
         if "forecast_type" not in f:
             return len(items)
         by_seq = {e["seq"]: e for e in jack.log(commit)}
@@ -472,12 +530,16 @@ def chapter_sort(label: str):
 
 # ---------------------------------------------------------------- quotations
 
-QUOTE = re.compile(r'"([^"\n]{12,}?)"|“([^”\n]{12,}?)”')
-DOC = re.compile(r"\b(CHARTER|SPEC|LAW(?:\.md)?|BRIEF-[A-Z0-9a-z]+|A\d+\.\d+|RUNBOOK)\b")
+# Every quoted span is consumed, short ones too, so that a short span ("Not reached")
+# cannot pair its closing mark with the next opening one; check_quotes skips the short.
+QUOTE = re.compile(r'"([^"\n]*)"|“([^”\n]*)”')
+MIN_QUOTE = 12
+BRIEF = r"BRIEF-[A-Z0-9a-z]+(?:-[A-Z0-9a-z]+)*"  # BRIEF-C1, BRIEF-C2a-3, BRIEF-C2a-prime
+DOC = re.compile(rf"\b(CHARTER|SPEC|LAW(?:\.md)?|{BRIEF}|A\d+\.\d+|RUNBOOK)\b")
 
 
 # A quotation whose document tag comes first: [CHARTER §3: "…"].
-TAG_BEFORE = re.compile(r"\[\s*(CHARTER|SPEC|LAW(?:\.md)?|BRIEF-[A-Z0-9a-z]+|A\d+\.\d+|RUNBOOK)\b[^\]\n\"“”;]*:\s*$")
+TAG_BEFORE = re.compile(rf"\[\s*(CHARTER|SPEC|LAW(?:\.md)?|{BRIEF}|A\d+\.\d+|RUNBOOK)\b[^\]\n\"“”;]*:\s*$")
 
 
 def norm(s: str) -> str:
@@ -515,7 +577,9 @@ def check_quotes(facts: dict, jack: Jack, files: list[Path]) -> None:
         text = p.read_text(encoding="utf-8")
         commit = jack.resolve(pin_of(text, default))
         for m in QUOTE.finditer(text):
-            q = m.group(1) or m.group(2)
+            q = m.group(1) or m.group(2) or ""
+            if len(q) < MIN_QUOTE:
+                continue
             tail = text[m.end():m.end() + 90]
             d = DOC.search(tail)
             if not d or d.start() > 60:
@@ -583,7 +647,9 @@ def strip_code_keep_verbs(text: str) -> str:
 
 # ---------------------------------------------------------------- provenance tags
 
-TAG = re.compile(r"`((?:tools/)?(?:status|value|count_kernel)\.py|jack score)((?:\s+[^`@…<]+?)?)\s+@([0-9a-f]{7,40})`")
+# From jack's push at seq 7281 the promotion evaluator is judge/status.py and judge/value.py;
+# a bare status.py is tools/status.py, as at the older commits.
+TAG = re.compile(r"`((?:tools/|judge/)?(?:status|value|count_kernel)\.py|jack score)((?:\s+[^`@…<]+?)?)\s+@([0-9a-f]{7,40})`")
 
 
 def check_tags(jack: Jack, files: list[Path]) -> int:
@@ -607,16 +673,11 @@ def check_tags(jack: Jack, files: list[Path]) -> int:
                     seen[key] = f"commit {commit} is not in jack"
                 else:
                     script = ["tools/jack", "score"] if tool == "jack score" else [
-                        tool if tool.startswith("tools/") else f"tools/{tool}"]
-                    k2 = (full, tuple(script + args))
-                    if ("rc",) + k2 not in _RUNS:
-                        r = subprocess.run([sys.executable, *script, *args], cwd=jack.worktree(full),
-                                           capture_output=True, text=True, timeout=600)
-                        _RUNS[k2] = r.stdout + r.stderr
-                        _RUNS[("rc",) + k2] = r.returncode
-                    rc = _RUNS[("rc",) + k2]
-                    seen[key] = None if rc == 0 else (
-                        f"exited {rc}: " + _RUNS[k2].strip().splitlines()[-1][:200] if _RUNS[k2].strip() else f"exited {rc}")
+                        tool if tool.startswith(("tools/", "judge/")) else f"tools/{tool}"]
+                    run = run_once(jack, full, script + args)
+                    last = run.text.strip().splitlines()[-1][:200] if run.text.strip() else ""
+                    seen[key] = (None if run.rc == 0 else run.stderr if run.rc is None
+                                 else f"exited {run.rc}: {last}" if last else f"exited {run.rc}")
             if seen[key]:
                 err(f"{rel(p)}:{line_of(text, m.start())}", f"provenance tag `{m.group(0).strip('`')}` "
                     f"does not rerun: {seen[key]}")

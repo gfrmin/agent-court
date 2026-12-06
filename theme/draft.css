@@ -1,6 +1,6 @@
 /* A Court for Agents — draft banner and type */
 main::before {
-  content: "DRAFT · first draft, November 2026 · chapters 6, 7 and 13 await the C2a and C2b window exits";
+  content: "DRAFT · first draft, November 2026 · revised to jack's record of 6 December 2026 · chapters 7 and 13 await C2b's window";
   display: block;
   font-family: var(--mono-font, monospace);
   font-size: 0.78em;

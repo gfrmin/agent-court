@@ -6,13 +6,16 @@ name: book
 on:
   push:
     branches: [master]
-    paths: ["chapters/**", "book.toml", "theme/**", "sources.md", "plan.md", ".github/workflows/book.yml",
-            ".mdbook-version", ".mdbook-sha256", "scripts/install-mdbook.sh", "data/facts.toml", "tools/check_book.py"]
+    paths: ["chapters/**", "papers/**", "book.toml", "theme/**", "sources.md", "plan.md", ".github/workflows/book.yml",
+            ".mdbook-version", ".mdbook-sha256", "scripts/install-mdbook.sh", "data/facts.toml", "tools/check_book.py",
+            "tools/test_check_book.py"]
   # chapters/sources.md and chapters/plan.md are symlinks to the root files, so an
   # edit to either root file does not match chapters/**; both are listed here.
+  # papers/** is listed because the checker reads papers/*/*.md as it reads the chapters (plan D60, D64).
   pull_request:
-    paths: ["chapters/**", "book.toml", "theme/**", "sources.md", "plan.md", ".github/workflows/book.yml",
-            ".mdbook-version", ".mdbook-sha256", "scripts/install-mdbook.sh", "data/facts.toml", "tools/check_book.py"]
+    paths: ["chapters/**", "papers/**", "book.toml", "theme/**", "sources.md", "plan.md", ".github/workflows/book.yml",
+            ".mdbook-version", ".mdbook-sha256", "scripts/install-mdbook.sh", "data/facts.toml", "tools/check_book.py",
+            "tools/test_check_book.py"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -35,6 +38,12 @@ jobs:
           fetch-depth: 0
       - name: Clone renavondata/jack (full history; status.py needs it)
         run: git clone --quiet --filter=blob:none https://github.com/renavondata/jack .jack
+      # The checker's own pure parts first (seconds; no jack): the quotation pattern, the
+      # briefs' names, the provenance-tag pattern, the figures too long to quote (plan D64).
+      - name: Unit tests of the checker
+        run: python3 -m unittest tools/test_check_book.py
+      # About seventeen minutes: one run is jack's promotion evaluator at C2a's promote,
+      # which takes eleven (data/recompute-20261206.md).
       - name: Check the book
         run: python3 tools/check_book.py --jack .jack
   build:
