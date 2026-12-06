@@ -86,7 +86,7 @@ The charter's §2 states four maxims and says where each came from; appendix A a
 
 | Fuller | check | where |
 |---|---|---|
-| generality | rules quantify over entry types, never name a party | `judge/scope.json` is keyed by party *role*; every ground is over powers and paths [A2.3] |
+| generality | rules quantify over entry types, never name a party | `judge/scope.json` is keyed by party *role*; every ground is over powers and paths [A2.3] (6 December 2026: true of the fourteen grounds at this file's pin; a fifteenth, added since, reads a forecast by its proposer's name, chapter 13 §13.9.) |
 | promulgation | the charter's hash and the checker's digest are entries | genesis `charter` and `checker`; every `amend` and `push` [SPEC §5; `charter_mismatch`] |
 | non-retroactivity | prefix interpretation, by construction | `check.py:check`, the fold; `activate_at` [SPEC §7] |
 | clarity | every rule decidable, with its witnesses | SPEC §8 and §10 are decidable; witnesses wait for rules [A2.1] |
@@ -119,4 +119,4 @@ And the one that cuts deepest: a first case arising that recognition does not re
 
 ---
 
-*Draft note. Draft 2, the author session, 3 November 2026 — re-cut on the construction from the first draft of 3 November; §4.3–§4.5 corrected 5 November (`plan.md` D49). Provenance tags as `plan.md` §2; the record is `renavondata/jack` at `6ebea1a`. The kernel quoted is the one at that commit, 450 lines by `tools/count_kernel.py`; appendix B carries it whole. §4.4 corrected 5 November (D52). §4.3's account of the wait and the count of amendments in the constancy row corrected 6 December 2026 (agent-court#43, `plan.md` D62). §4.3, §4.5 and §4.7 corrected 6 December 2026 after the claim-by-claim audit: the herald's powers over time, which amendments price themselves, and a dated note on the sixth pair (`plan.md` D72; `data/audit-20261206.md`).*
+*Draft note. Draft 2, the author session, 3 November 2026 — re-cut on the construction from the first draft of 3 November; §4.3–§4.5 corrected 5 November (`plan.md` D49). Provenance tags as `plan.md` §2; the record is `renavondata/jack` at `6ebea1a`. The kernel quoted is the one at that commit, 450 lines by `tools/count_kernel.py`; appendix B carries it whole. §4.4 corrected 5 November (D52). §4.3's account of the wait and the count of amendments in the constancy row corrected 6 December 2026 (agent-court#43, `plan.md` D62). §4.3, §4.5 and §4.7 corrected 6 December 2026 after the claim-by-claim audit: the herald's powers over time, which amendments price themselves, and a dated note on the sixth pair (`plan.md` D72; `data/audit-20261206.md`). §4.5 annotated 6 December 2026 after the register of falsifiers: the fifteenth ground against the claim that every ground is over powers and paths (`plan.md` D74; `data/falsifiers.md`).*

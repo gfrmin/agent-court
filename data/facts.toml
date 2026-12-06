@@ -1181,3 +1181,91 @@ uncited_ok = []
 # under one of `owner_names` fails the build. The 90 commits `after` contains stand.
 after = "57c7ed016d32cdc420beea5f29117eec4019aaf5"
 owner_names = ["Guy Freeman", "gfrmin"]
+
+# ------------------------------------------------------------------ 6 December 2026: the register of falsifiers
+# Counts over data/falsifiers.md (D74): rows of its last table, "The whole register", by state;
+# and rows of its first table by when the item was written. Chapter 13 §13.9 states them.
+
+[count.falsifiers_all]
+file = "data/falsifiers.md"
+pattern = '^\| [a-zA-Z0-9-]+ \| (?:occurred|refused|in-part|cannot-occur-as-written|mutant-killed|pinned|not-found|not-yet-testable|untestable-from-record|see [a-zA-Z0-9-]+) \|'
+expect = 206
+phrase = [ { text = "Of the {n} items", in = ["chapters/ch-13-the-evidence.md"] } ]
+
+[count.falsifiers_occurred]
+file = "data/falsifiers.md"
+pattern = '^\| [a-zA-Z0-9-]+ \| occurred \|'
+expect = 33
+phrase = [ { text = "{n} have occurred on the record", in = ["chapters/ch-13-the-evidence.md"] } ]
+
+[count.falsifiers_refused]
+file = "data/falsifiers.md"
+pattern = '^\| [a-zA-Z0-9-]+ \| refused \|'
+expect = 4
+phrase = [ { text = "{n} were attempted and refused on a named ground", in = ["chapters/ch-13-the-evidence.md"] } ]
+
+[count.falsifiers_cannot_occur]
+file = "data/falsifiers.md"
+pattern = '^\| [a-zA-Z0-9-]+ \| cannot-occur-as-written \|'
+expect = 2
+phrase = [ { text = "{n} cannot occur as written, because", in = ["chapters/ch-13-the-evidence.md"] } ]
+
+[count.falsifiers_in_part]
+file = "data/falsifiers.md"
+pattern = '^\| [a-zA-Z0-9-]+ \| in-part \|'
+expect = 20
+phrase = [ { text = "A further {n} join two conditions", in = ["chapters/ch-13-the-evidence.md"] } ]
+
+[count.falsifiers_mutant_killed]
+file = "data/falsifiers.md"
+pattern = '^\| [a-zA-Z0-9-]+ \| mutant-killed \|'
+expect = 26
+phrase = [ { text = "For {n} a pin exists whose mutant was killed", in = ["chapters/ch-13-the-evidence.md"] } ]
+
+[count.falsifiers_pinned]
+file = "data/falsifiers.md"
+pattern = '^\| [a-zA-Z0-9-]+ \| pinned \|'
+expect = 4
+phrase = [ { text = "for {n} a pin or test exists and a search found no instance", in = ["chapters/ch-13-the-evidence.md"] } ]
+
+[count.falsifiers_not_found]
+file = "data/falsifiers.md"
+pattern = '^\| [a-zA-Z0-9-]+ \| not-found \|'
+expect = 41
+phrase = [ { text = "For {n} a search of the record found no instance", in = ["chapters/ch-13-the-evidence.md"] } ]
+
+[count.falsifiers_not_yet]
+file = "data/falsifiers.md"
+pattern = '^\| [a-zA-Z0-9-]+ \| not-yet-testable \|'
+expect = 11
+phrase = [ { text = "Another {n} wait for an event that has not happened", in = ["chapters/ch-13-the-evidence.md"] } ]
+
+[count.falsifiers_untestable]
+file = "data/falsifiers.md"
+pattern = '^\| [a-zA-Z0-9-]+ \| untestable-from-record \|'
+expect = 20
+phrase = [ { text = "{n} cannot be decided from the record at all", in = ["chapters/ch-13-the-evidence.md"] } ]
+
+[count.falsifiers_see]
+file = "data/falsifiers.md"
+pattern = '^\| [a-zA-Z0-9-]+ \| see [a-zA-Z0-9-]+ \|'
+expect = 45
+phrase = [ { text = "{n} restate a condition that another row carries", in = ["chapters/ch-13-the-evidence.md"] } ]
+
+[count.falsifiers_first_table]
+file = "data/falsifiers.md"
+pattern = '^\| \*\*[a-zA-Z0-9-]+\*\* \| (?:occurred|refused|cannot-occur-as-written) \|'
+expect = 39
+phrase = [ { text = "The table below holds the {n} rows of the first three kinds", in = ["chapters/ch-13-the-evidence.md"] } ]
+
+[count.falsifiers_written_after]
+file = "data/falsifiers.md"
+pattern = '\| after the event \|$'
+expect = 28
+phrase = [ { text = "Of them, {n} were written after the act", in = ["chapters/ch-13-the-evidence.md"] } ]
+
+[count.falsifiers_written_before]
+file = "data/falsifiers.md"
+pattern = '\| before the event \|$'
+expect = 11
+phrase = [ { text = "The other {n} were written before the act", in = ["chapters/ch-13-the-evidence.md"] } ]
