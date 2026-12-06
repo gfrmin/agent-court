@@ -571,7 +571,36 @@ phrase = [
 
 # The ledger's headline scores at the book's pin.
 
+# The ledger's headline scores. Counsel's are restated at 87d9199 (agent-court#40, plan.md D62); the
+# figures the book first printed, at 6ebea1a, stay registered at their own commit.
+
 [fact.counsel_loss]
+commit = "87d9199"
+how = "command"
+argv = ["tools/jack", "score"]
+extract = '\| counsel \| 101 \| 81 \| [\d.]+ \| [\d.]+ \| (\d\.\d+) \|'
+round = 3
+value = "0.729"
+phrase = [
+  { text = "of which 81 are resolved, at a mean log-loss of {n} against", in = ["chapters/ch-12-the-ground.md"] },
+  { text = "eighty-one resolved at a mean log-loss of {n} against", in = ["chapters/ch-13-the-evidence.md"] },
+  { text = "81 resolved, mean log-loss {n} against", in = ["chapters/ch-11-the-loops-and-the-bootstrap.md"] },
+]
+
+[fact.counsel_base_loss]
+commit = "87d9199"
+how = "command"
+argv = ["tools/jack", "score"]
+extract = '\| counsel \| 101 \| 81 \| [\d.]+ \| [\d.]+ \| [\d.]+ \| (\d\.\d+) \|'
+round = 3
+value = "0.722"
+phrase = [
+  { text = "against {n} for the base-rate forecaster", in = ["chapters/ch-12-the-ground.md"] },
+  { text = "against the base rate's {n} on the same events, as of `87d9199`", in = ["chapters/ch-13-the-evidence.md"] },
+  { text = "against the base rate's {n} [`data/counsel-forecasts.md`; `jack score @87d9199`]", in = ["chapters/ch-11-the-loops-and-the-bootstrap.md"] },
+]
+
+[fact.counsel_loss_first_drafted]
 commit = "6ebea1a"
 how = "command"
 argv = ["tools/jack", "score"]
@@ -579,11 +608,12 @@ extract = '\| counsel \| 82 \| 40 \| [\d.]+ \| [\d.]+ \| (\d\.\d+) \|'
 round = 3
 value = "0.593"
 phrase = [
-  { text = 'of which 40 are resolved, at a mean log-loss of {n} against', in = ["chapters/ch-12-the-ground.md"] },
-  { text = 'forty resolved at a mean log-loss of {n} against', in = ["chapters/ch-13-the-evidence.md"] },
+  { text = "the figures were 40 resolved at {n} against", in = ["chapters/ch-12-the-ground.md"] },
+  { text = "first printed forty at {n} against", in = ["chapters/ch-13-the-evidence.md"] },
+  { text = "it was 40 resolved at {n} against", in = ["chapters/ch-11-the-loops-and-the-bootstrap.md"] },
 ]
 
-[fact.counsel_base_loss]
+[fact.counsel_base_loss_first_drafted]
 commit = "6ebea1a"
 how = "command"
 argv = ["tools/jack", "score"]
@@ -591,8 +621,97 @@ extract = '\| counsel \| 82 \| 40 \| [\d.]+ \| [\d.]+ \| [\d.]+ \| (\d\.\d+) \|'
 round = 3
 value = "0.685"
 phrase = [
-  { text = 'against {n} for the base-rate forecaster', in = ["chapters/ch-12-the-ground.md"] },
-  { text = "against the base rate's {n} on the same events, as of", in = ["chapters/ch-13-the-evidence.md"] },
+  { text = "against {n} [`jack score @6ebea1a`], and the sign has changed", in = ["chapters/ch-12-the-ground.md"] },
+  { text = "against {n}, as of `6ebea1a`", in = ["chapters/ch-13-the-evidence.md"] },
+  { text = "against {n}, and the sign has changed", in = ["chapters/ch-11-the-loops-and-the-bootstrap.md"] },
+]
+
+[fact.counsel_hkjc_loss]
+commit = "87d9199"
+how = "command"
+argv = ["tools/jack", "score"]
+extract = '\| counsel \| world\.hkjc \| 18 \| [\d.]+ \| [\d.]+ \| (\d\.\d+) \|'
+round = 3
+value = "0.700"
+phrase = [
+  { text = "counsel's mean loss is {n} against", in = ["chapters/ch-12-the-ground.md"] },
+]
+
+[fact.counsel_hkjc_base_loss]
+commit = "87d9199"
+how = "command"
+argv = ["tools/jack", "score"]
+extract = '\| counsel \| world\.hkjc \| 18 \| [\d.]+ \| [\d.]+ \| [\d.]+ \| (\d\.\d+) \|'
+round = 3
+value = "0.736"
+phrase = [
+  { text = "the base rate's {n}, unchanged since 3 November", in = ["chapters/ch-12-the-ground.md"] },
+]
+
+[fact.counsel_programme_loss]
+commit = "87d9199"
+how = "command"
+argv = ["tools/jack", "score"]
+extract = '\| counsel \| counsel\.programme \| 58 \| [\d.]+ \| [\d.]+ \| (\d\.\d+) \|'
+round = 3
+value = "0.741"
+phrase = [
+  { text = "the mean loss is {n} against the base rate's", in = ["chapters/ch-12-the-ground.md"] },
+]
+
+[fact.counsel_programme_base_loss]
+commit = "87d9199"
+how = "command"
+argv = ["tools/jack", "score"]
+extract = '\| counsel \| counsel\.programme \| 58 \| [\d.]+ \| [\d.]+ \| [\d.]+ \| (\d\.\d+) \|'
+round = 3
+value = "0.719"
+phrase = [
+  { text = "against the base rate's {n}, where at the first drafting", in = ["chapters/ch-12-the-ground.md"] },
+]
+
+[fact.counsel_programme_loss_first_drafted]
+commit = "6ebea1a"
+how = "command"
+argv = ["tools/jack", "score"]
+extract = '\| counsel \| counsel\.programme \| 17 \| [\d.]+ \| [\d.]+ \| (\d\.\d+) \|'
+round = 3
+value = "0.451"
+phrase = [
+  { text = "where at the first drafting it was {n} against", in = ["chapters/ch-12-the-ground.md"] },
+]
+
+[fact.counsel_programme_base_loss_first_drafted]
+commit = "6ebea1a"
+how = "command"
+argv = ["tools/jack", "score"]
+extract = '\| counsel \| counsel\.programme \| 17 \| [\d.]+ \| [\d.]+ \| [\d.]+ \| (\d\.\d+) \|'
+round = 3
+value = "0.627"
+phrase = [
+  { text = "it was 0.451 against {n} [", in = ["chapters/ch-12-the-ground.md"] },
+]
+
+[fact.builder_renavon_loss]
+commit = "87d9199"
+how = "command"
+argv = ["tools/jack", "score"]
+extract = '\| builder \| world\.renavon \| 17 \| [\d.]+ \| [\d.]+ \| (\d\.\d+) \|'
+round = 3
+value = "0.696"
+phrase = [
+  { text = "freshness stream — a mean log-loss of {n} against", in = ["chapters/ch-07-the-election.md"] },
+]
+
+[fact.builder_renavon_base_loss]
+commit = "87d9199"
+how = "command"
+argv = ["tools/jack", "score"]
+extract = '\| builder \| world\.renavon \| 17 \| [\d.]+ \| [\d.]+ \| [\d.]+ \| (\d\.\d+) \|'
+round = 3
+value = "0.463"
+phrase = [
+  { text = "against the base rate's {n} over seventeen resolved events", in = ["chapters/ch-07-the-election.md"] },
 ]
 
 [fact.guy_loss]

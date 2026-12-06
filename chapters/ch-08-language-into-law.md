@@ -40,11 +40,11 @@ Two further measures are less flattering and the book reports them. The code cap
 
 The passage is not a program. Three of its five stations are sessions of language models — the brief, the cold read and the build — and one is a person. The book does not pretend otherwise, and the reason is chapter 2's: a brief's correctness is a semantic property, and no procedure decides it by inspection. What can be done is what the passage does: make every station leave an entry, score the stations that make claims (the reads' forecasts), separate the parties by key so that no station can pass its own output (the builder cannot touch the pins; the reviewer cannot touch the code), and measure the output by what it refuses. Rex's failures were failures of a man who had no passage at all; the court's are failures of stations, each visible, each with a number.
 
-The cost is wall-clock time and the sovereign's attention, and both are counted. The clerk's brief cost seven reads at about an hour and three dollars each before it bound [REPORT.md, C1a §4.3, as transcript]; the amendments cost five changes in seventeen days, A1 in genesis's charter and four transmute–amend pairs [chapter 9]. What the passage buys is the only kind of law a self-modifying system can be governed by: one its subjects cannot read into something else.
+The cost is wall-clock time and the sovereign's attention, and both are counted. The clerk's brief cost seven reads at about an hour and three dollars each before it bound [REPORT.md, C1a §4.3, as transcript]; the amendments cost six changes between 14 October and 22 November, A1 in genesis's charter and five transmute–amend pairs [chapter 9]. What the passage buys is the only kind of law a self-modifying system can be governed by: one its subjects cannot read into something else.
 
 ## 8.6 What this chapter leaves open
 
-A sentence can now become a refusal, and we can count how many did. But the sentences change. A wish is withdrawn, a brief is found wrong by its own window, a rule in the charter turns out to restart a test that must not restart. The compiled law has to change under itself — by its own procedure, forward only, with the irreversible gated — and chapter 9 shows it doing so five times.
+A sentence can now become a refusal, and we can count how many did. But the sentences change. A wish is withdrawn, a brief is found wrong by its own window, a rule in the charter turns out to restart a test that must not restart. The compiled law has to change under itself — by its own procedure, forward only, with the irreversible gated — and chapter 9 shows it doing so six times.
 
 ## 8.7 What would show this chapter wrong
 
@@ -54,4 +54,4 @@ And at the sixth station: a resolution scored against a text whose bytes differ 
 
 ---
 
-*Draft note. Draft 1, the author session, 3 November 2026. Provenance tags as `plan.md` §2; the record is `renavondata/jack` at `6ebea1a`. §8.2 corrected 5 November (D52). §8.3's sixth station and §8.7's last paragraph added 10 November by an outside session (D54).*
+*Draft note. Draft 1, the author session, 3 November 2026. Provenance tags as `plan.md` §2; the record is `renavondata/jack` at `6ebea1a`. §8.2 corrected 5 November (D52). §8.3's sixth station and §8.7's last paragraph added 10 November by an outside session (D54). The count of amendments in §8.7 corrected 6 December 2026 (agent-court#43, `plan.md` D62).*

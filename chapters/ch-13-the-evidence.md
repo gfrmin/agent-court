@@ -38,7 +38,7 @@ Pre-stated [BRIEF-C2b v6, under review]. Completed from `data/C2b-exit.md`.
 
 ## 13.7 Counsel's forecasts, scored
 
-The running table is `data/counsel-forecasts.md`, recomputed by the author from the log at each commit that cites it: forty resolved at a mean log-loss of 0.593 against the base rate's 0.685 on the same events, as of `6ebea1a`. The K-series on the predecessor's ledger [CHARTER §11] is scored in `claude/acts-weekly.md` and will be restated here from `assize:reports/L*/forecasts.jsonl`.
+The running table is `data/counsel-forecasts.md`, recomputed by the author from the log at each commit that cites it: eighty-one resolved at a mean log-loss of 0.729 against the base rate's 0.722 on the same events, as of `87d9199` [`jack score @87d9199`], where this section first printed forty at 0.593 against 0.685, as of `6ebea1a`; counsel has gone from ahead of the base rate to narrowly behind it, and chapter 12 §12.3 says where. The K-series on the predecessor's ledger [CHARTER §11] is scored in `claude/acts-weekly.md` and will be restated here from `assize:reports/L*/forecasts.jsonl`.
 
 ## 13.8 What would show this chapter wrong
 
@@ -46,4 +46,4 @@ A figure in it that a reader with the clone cannot reproduce with the stated inv
 
 ---
 
-*Draft note. Draft 0, the author session, 3 November 2026; §13.5 revised 4 November for seq 1076 and corrected 5 November (D49) — the frame and what the author can recompute today; each window's section is completed from counsel's `data/<layer>-exit.md` as it lands, with every figure re-run by the author on the clone. Provenance tags as `plan.md` §2; the record is `renavondata/jack` at `6ebea1a`. §13.5 extended 5 November (D51), and 18 November for the window's close (D59).*
+*Draft note. Draft 0, the author session, 3 November 2026; §13.5 revised 4 November for seq 1076 and corrected 5 November (D49) — the frame and what the author can recompute today; each window's section is completed from counsel's `data/<layer>-exit.md` as it lands, with every figure re-run by the author on the clone. Provenance tags as `plan.md` §2; the record is `renavondata/jack` at `6ebea1a`. §13.5 extended 5 November (D51), and 18 November for the window's close (D59). §13.7's score restated at `87d9199` on 6 December 2026 (agent-court#40; `plan.md` D62).*

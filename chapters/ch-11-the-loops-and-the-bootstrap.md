@@ -78,7 +78,7 @@ The chapters before this built eight such loops, one at a time. Each is restated
 
 **Converts.** Expertise into a scored record.
 
-**Mechanism.** Counsel's key [seqs 8, 22, 31, 48]; every recommendation a forecast; W3 and W4 held by counsel [BRIEF-C1b §The clerk]; counsel's own due dates as a file the clerk reads [`transcripts/COUNSEL-DUE.jsonl`]. The score is chapter 12 §12.3's: 40 resolved, mean log-loss 0.593 against the base rate's 0.685 [`data/counsel-forecasts.md`].
+**Mechanism.** Counsel's key [seqs 8, 22, 31, 48]; every recommendation a forecast; W3 and W4 held by counsel [BRIEF-C1b §The clerk]; counsel's own due dates as a file the clerk reads [`transcripts/COUNSEL-DUE.jsonl`]. The score is chapter 12 §12.3's: 81 resolved, mean log-loss 0.729 against the base rate's 0.722 [`data/counsel-forecasts.md`; `jack score @87d9199`]; at the first drafting, `6ebea1a`, it was 40 resolved at 0.593 against 0.685, and the sign has changed.
 
 ## 11.8 The sovereign loop: wishes → drafts → signatures; repairs → zero
 
@@ -104,7 +104,7 @@ The eight loops are not eight independent devices. Three properties of how they 
 
 The purpose of the eight is the ninth. The agent's loop is language as action: a free edge that rewrites its own programs and extends its own language, with adoption by sequential expected utility under a sealed judge on seeds it never saw [CHARTER §8, C3]. It is the strange loop credence's specification reserved — "meta-actions modify the hypothesis space, not the Bayesian machinery" (chapter 14) — and it is safe to close only because the loops below it are fixed by keys the agent does not hold and scored by a record it cannot write to. The thesis of the book in one sentence: *self-modification is permissible exactly where the modifier cannot reach the court that scores it, and that court must itself be a book, not a proof.*
 
-The ninth loop does not yet exist. C3's brief is written from C2's report, and the charter forbids designing it in anticipation [`transcripts/PLAN-20261030.md`]. What exists is the condition for it: eight loops, each with a witness for why it is there, each converting something that used to be trusted into something that is counted.
+The ninth loop does not yet exist. C3's brief is written from C2's report, and counsel's plan of 30 October, which says of itself "It changes no law", forbids designing it in anticipation [`transcripts/PLAN-20261030.md` §2, §3, §4]; the charter says nothing of the kind. What exists is the condition for it: eight loops, each with a witness for why it is there, each converting something that used to be trusted into something that is counted.
 
 ## 11.10 The bootstrap: what is bootstrapped is authority
 
@@ -158,4 +158,4 @@ And the ninth loop built before its brief. That would not show the chapter wrong
 
 ---
 
-*Draft note. Draft 2, the author session, 3 November 2026 — the loops from the first draft, the bootstrap new. Provenance tags as `plan.md` §2; the record is `renavondata/jack` at `6ebea1a` and `renavondata/assize` at `ff41aaa` (its root `REPORT.md`, `reports/L*/` and the acts tables in the Project). The assize failures F1–F7 are the charter's own table [CHARTER §1]. §11.2, §11.6 and §11.14 corrected 5 November (D52).*
+*Draft note. Draft 2, the author session, 3 November 2026 — the loops from the first draft, the bootstrap new. Provenance tags as `plan.md` §2; the record is `renavondata/jack` at `6ebea1a` and `renavondata/assize` at `ff41aaa` (its root `REPORT.md`, `reports/L*/` and the acts tables in the Project). The assize failures F1–F7 are the charter's own table [CHARTER §1]. §11.2, §11.6 and §11.14 corrected 5 November (D52). Counsel's score restated at `87d9199`, and the rule against designing C3 in anticipation attributed to counsel's plan of 30 October, not to the charter, on 6 December 2026 (agent-court#40 and #42; `plan.md` D62).*

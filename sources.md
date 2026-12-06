@@ -144,7 +144,7 @@
 
 ## The record (primary sources)
 
-- **`renavondata/jack`** — `CHARTER.md` (with amendments A1–A5), `SPEC.md`, `LAW.md`, `REPORT.md`, `BRIEF-C1.md`, `RUNBOOK.md`, `log.jsonl`, `kernel/`, `kernel2/`, `judge/`, `tools/`, `harness/`, `sim/`, `pins/`, `transcripts/`. Cited by section, function, seq or path as `plan.md` §2 sets out. `REPORT.md` is cited as a transcript (what counsel reported), never as the source of a number the author has not recomputed.
+- **`renavondata/jack`** — `CHARTER.md` (with amendments A1–A6), `SPEC.md`, `LAW.md`, `REPORT.md`, `BRIEF-C1.md`, `RUNBOOK.md`, `log.jsonl`, `kernel/`, `kernel2/`, `judge/`, `tools/`, `harness/`, `sim/`, `pins/`, `transcripts/`. Cited by section, function, seq or path as `plan.md` §2 sets out. `REPORT.md` is cited as a transcript (what counsel reported), never as the source of a number the author has not recomputed.
 - **`renavondata/assize`** — `REPORT.md` (the layer verdicts, append-only), `reports/L*/REPORT.md`, `reports/L*/forecasts.jsonl`, `harness/ledger.py`. The predecessor and the baseline.
 - **The owner's sessions and notes** — Claude Code session transcripts and per-project memory notes from the owner's machine `steel`, supplied 3 November 2026; extracted to `data/lineage-sessions.md` (project-related words only, dated; the files themselves are not in the repository). Cited as `[data/lineage-sessions.md, <project>]`.
 - **Project documents** — `claude/small-core-charter.md` (counsel's draft of the charter with A1; the repository's `CHARTER.md` governs where they differ), `claude/literature-review.md`, `claude/monograph-a-court-for-agents.md`, `claude/acts-weekly.md` with `claude/guy_acts.py` and the acts CSVs.

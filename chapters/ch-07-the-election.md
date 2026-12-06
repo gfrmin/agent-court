@@ -38,7 +38,7 @@ The charter is explicit that the election rule is not law: "Which proposer is in
 
 ## 7.6 What the record shows before the election acts
 
-The scores that the election will consume already exist, and they already discriminate. On the log as it stands, the builder scores worse than the base rate on the freshness stream — a mean log-loss of 0.629 against the base rate's 0.394 over twelve resolved events — and counsel worse on its one resolved assize forecast, while the reviewer scores better than the base rate on all four streams it has entered, and counsel better on three of its four [`jack score @6ebea1a`; `data/counsel-forecasts.md`]. In the Bayes mixture those entrants' weights have already moved the way the election would move them. The window exists to establish this in advance rather than in hindsight.
+The scores that the election will consume already exist, and they already discriminate. On the log as it stands, the builder scores worse than the base rate on the freshness stream — a mean log-loss of 0.696 against the base rate's 0.463 over seventeen resolved events — and counsel worse on its one resolved assize forecast and on its forecasts about the court's own programme, while the reviewer scores better than the base rate on four of the six streams it has entered (worse on `review.forecast` and on a single `world.renavone` event), and counsel better on two of its four [`jack score @87d9199`; `data/counsel-forecasts.md`]. In the Bayes mixture those entrants' weights have already moved the way the election would move them. The window exists to establish this in advance rather than in hindsight.
 
 ## 7.7 What this chapter leaves open
 
@@ -50,4 +50,4 @@ The mixture's weights taken at the wrong instant, a learning rate or prior set b
 
 ---
 
-*Draft note. Draft 1, the author session, 3 November 2026; §7.3 corrected 5 November (D50). The theory and the brief as it stands are here; the election's own record waits for C2b's exit and `data/C2b-exit.md`. Provenance tags as `plan.md` §2; the record is `renavondata/jack` at `6ebea1a`; the C2b brief cited is `transcripts/BRIEF-C2b-draft.md` v6, under cold review as this is written.*
+*Draft note. Draft 1, the author session, 3 November 2026; §7.3 corrected 5 November (D50). The theory and the brief as it stands are here; the election's own record waits for C2b's exit and `data/C2b-exit.md`. Provenance tags as `plan.md` §2; the record is `renavondata/jack` at `6ebea1a`; the C2b brief cited is `transcripts/BRIEF-C2b-draft.md` v6, under cold review as this is written. §7.6's scores restated at `87d9199` on 6 December 2026 (agent-court#40; `plan.md` D62).*
