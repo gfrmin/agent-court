@@ -36,14 +36,19 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Clone renavondata/jack (full history; status.py needs it)
-        run: git clone --quiet --filter=blob:none https://github.com/renavondata/jack .jack
+      # Whole, not `--filter=blob:none`: jack's promotion evaluator reads the log at many
+      # commits, and in a partial clone git fetches each missing blob singly. Rehearsed on
+      # 6 December 2026: about 900 fetches and 1.2 GiB when it was stopped, the evaluator's
+      # one run unfinished at nineteen minutes against eleven on a whole clone, which is
+      # 64 MiB (plan D69).
+      - name: Clone renavondata/jack (whole; status.py reads its history)
+        run: git clone --quiet https://github.com/renavondata/jack .jack
       # The checker's own pure parts first (seconds; no jack): the quotation pattern, the
       # briefs' names, the provenance-tag pattern, the figures too long to quote (plan D64).
       - name: Unit tests of the checker
         run: python3 -m unittest tools/test_check_book.py
-      # About seventeen minutes: one run is jack's promotion evaluator at C2a's promote,
-      # which takes eleven (data/recompute-20261206.md).
+      # Fourteen to twenty-two minutes in the author's rehearsals: one run is jack's promotion
+      # evaluator at C2a's promote, eleven minutes on an idle machine (data/recompute-20261206.md).
       - name: Check the book
         run: python3 tools/check_book.py --jack .jack
   build:

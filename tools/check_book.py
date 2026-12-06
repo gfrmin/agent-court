@@ -230,7 +230,8 @@ def fold(entries: list[dict], spec: dict) -> int:
     return n
 
 
-RUN_TIMEOUT = 1800  # seconds; the promote-time evaluator run takes about eleven minutes
+RUN_TIMEOUT = 3600  # seconds; the promote-time evaluator run takes eleven minutes on an idle
+# machine and was seen to take well over that on a fresh clone under load (plan D69)
 
 
 class Run(NamedTuple):
