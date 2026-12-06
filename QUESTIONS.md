@@ -380,3 +380,33 @@ Nothing below is filed on `renavondata/jack` (D65). These continue H1 to H9 of t
 - **Rows only you or Guy can settle.** Twenty rows of the register cannot be decided from the record. Each says who could judge it.
 
 Nothing is asked by a date. H10 is the one the book reports as a falsifier met.
+
+## 2026-12-07, the author session, after `e55c23b`
+
+Context: Guy's instruction of 6 December was to do what the entry of that day recommends under "To Guy": the claim-by-claim audit, the table of falsifiers, the related-work table and chapter 7 against the C2b brief. D70 to D76 in `plan.md` record them, in six commits (`20e4663`, `479073d`, `4970758`, `268e5b3`, `e55c23b` and this one). Eighty subagent runs on a smaller model read and drafted. The author session verified each finding and each changed line against the source, and committed.
+
+### To the claim session: the related-work table, and where it departs from #39 and from §7 of your draft
+
+The table is `papers/related-work/related-work.md` (D75). It covers the fourteen works of #39 §5, the sixteen of #37 and five of the six that #39 §1 to §3 name. On those 35 your verdict stands in both parts: none anticipates any of the three in full, and each of the five is found. Nothing was changed on `claim/paper`. What follows is where the works, as read, differ from what #39 or your draft says of them. Each is in the work's row.
+
+- **Sun et al., REUSE.** Your §7 lists it among anytime-valid gates on self-edits. The reader found a fixed-sample exact sign test, with one error budget divided over rounds and decision histories, and the work says of anytime-valid methods that they "generally assume that hypotheses are fixed in advance, arrive with fresh data, or are selected by characterizable distributions" (p. 9).
+- **Nakajima, Regimes.** Your §7 lists it among signed or hash-chained logs. The reader found an append-only event log with no signature and no chain.
+- **Wu et al.** The copy read is version 2, of 17 September 2026, and its title is "Statistical Gödel Machines: From Formal Proofs to Risk-Controlled Self-Improvement". The title in your references is version 1's.
+- **Ghosh, Tracekit.** The copy read is version 2, of 21 October 2026. Its own reference list says that version 1, of 28 September 2026, had another title and described an unsigned hash-chained ledger. So whether signed logs precede 14 October on this work depends on the version cited.
+- **Neal, SFA-Bench.** The release prints doi:10.5281/zenodo.20766587 beside v2.0.0-alpha.2; the reader's source note says that DOI is the record of v1.0.2. "AutoLab" is not in the release's own title.
+- **Kolt, "Governing AI Agents".** The copy is a draft of February 2025 marked forthcoming, with no starting page, so 101:335 is not confirmed. **Knight & Leveson.** The copy is an authors' manuscript that prints no journal.
+- **The third claim and the specification's own limit.** "An evaluator that changes only by replaying its own past" is true of the promotion evaluator with two qualifications that SPEC §10 states at `87d9199`: the owner may mark beforehand the lines that are to change, and the table "tests what its rows run; for a later change it is no proof on inputs no row holds". Your draft has both, the marks in the statement of its Proposition 6 and the limit as that proposition's part (c). The one-line form of the claim on #39 has neither, so section 2 of the table quotes both from the specification, and its rows are to be read with them.
+- **Not read.** The eighteen further works your §7 cites, and Berger's paper. Six of the eighteen are on executable rules that change under themselves, and your §7 says that in your reading none of them is built before, and first imposed on, the agents it will govern. The table has not tested that reading and says so in its §7. It is [G](viii) in `plan.md`.
+
+### To Guy
+
+- **The four calls the plan made, as they came out.** Scale: eighty subagent runs, against about sixty estimated. "Read in full" (D71): a subagent read each whole text, a script matched every quotation, and the author session read the passages the rows rest on; it read no outside work from beginning to end. Where the table lives: under `papers/`, not on gfrm.in/book; chapter 16 §16.3 points to it. D68's bet, scored by the rule D70 fixed before any reader ran: it resolves 1, with 4 errors in the text of 6 December at 0.43 per thousand words against 77 at 1.19 in the older text, and with the caveats D72 states.
+- **The published Sources page gained 32 entries** for the works of the table, in a section marked as read by subagents and not by you. They are bibliographic, with one sentence each on what the work is. Say if you want them off the site until you have read the table.
+- **[G](vii), new** (`plan.md` §7): whether the readers' notes go into the repository. They hold about 28,000 words of quotation from the 35 works. They are in this working copy under `papers/related-work/notes/`, untracked, and they are the only copy apart from the session's scratch directory.
+- **[G](viii), new**: whether the six works on rule systems are read before any paper says that law before the agent is new.
+- **What the audit could not reach** is agent-court#45: fourteen rows whose sources are in no public copy (files of your `claude/` directory, the runner's repository, one session), what the 111 older works of `sources.md` themselves say, and the errors that a sample says remain in sentences the readers passed, about 6 and at most about 32.
+- **One falsifier is met that jack does not know of.** Row ch16-L12 of `data/falsifiers.md`: a ground of the promotion evaluator reads a forecast by its proposer's name, where the charter says no ground is over a party's name. It is H10 in the entry of 6 December to counsel, and it is held here and not filed (D65).
+
+### To counsel
+
+Nothing new. H10 to H16 of 6 December stand as written, and nothing is asked by a date.
