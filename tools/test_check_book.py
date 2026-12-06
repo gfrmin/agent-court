@@ -76,6 +76,24 @@ class TagTests(unittest.TestCase):
         self.assertEqual(self.match("`jack score @87d9199`"), ("jack score", "", "87d9199"))
 
 
+class ClaimedChaptersTests(unittest.TestCase):
+    def test_no_chapter_clause(self):
+        self.assertEqual(cb.claimed_chapters("- **Hart (1961)** The Concept of Law. No chapter."), [])
+        self.assertEqual(cb.claimed_chapters("- **Hart (1961)** The Concept of Law. No chapter.   "), [])
+
+    def test_existing_clauses_are_unchanged(self):
+        self.assertEqual(cb.claimed_chapters("- **X (1)** y. Ch. 6."), ["6"])
+        self.assertEqual(cb.claimed_chapters("- **X (1)** y. Chs. 2, 6 (§6.2), app. A."), ["2", "6", "app. A"])
+        self.assertEqual(cb.claimed_chapters("- **X (1)** y. Afterword."), ["afterword"])
+
+    def test_no_clause_is_none(self):
+        self.assertIsNone(cb.claimed_chapters("- **X (1)** y."))
+
+    def test_the_words_in_the_middle_do_not_count(self):
+        self.assertIsNone(cb.claimed_chapters("- **X** says no chapter here and ends."))
+        self.assertEqual(cb.claimed_chapters("- **X** has No chapter. In the middle — Ch. 3."), ["3"])
+
+
 class CountTests(unittest.TestCase):
     def test_counts_anchored_lines(self):
         out = "window C2a: x\noverdue forecast 1 (a)\noverdue forecast 2 (b)\nnot an overdue forecast 3\n"

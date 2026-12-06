@@ -7,15 +7,15 @@ on:
   push:
     branches: [master]
     paths: ["chapters/**", "papers/**", "book.toml", "theme/**", "sources.md", "plan.md", ".github/workflows/book.yml",
-            ".mdbook-version", ".mdbook-sha256", "scripts/install-mdbook.sh", "data/facts.toml", "tools/check_book.py",
-            "tools/test_check_book.py"]
+            ".mdbook-version", ".mdbook-sha256", "scripts/install-mdbook.sh", "data/facts.toml", "data/falsifiers.md", "tools/check_book.py",
+            "tools/test_check_book.py", "tools/claim_sheet.py", "tools/test_claim_sheet.py"]
   # chapters/sources.md and chapters/plan.md are symlinks to the root files, so an
   # edit to either root file does not match chapters/**; both are listed here.
   # papers/** is listed because the checker reads papers/*/*.md as it reads the chapters (plan D60, D64).
   pull_request:
     paths: ["chapters/**", "papers/**", "book.toml", "theme/**", "sources.md", "plan.md", ".github/workflows/book.yml",
-            ".mdbook-version", ".mdbook-sha256", "scripts/install-mdbook.sh", "data/facts.toml", "tools/check_book.py",
-            "tools/test_check_book.py"]
+            ".mdbook-version", ".mdbook-sha256", "scripts/install-mdbook.sh", "data/facts.toml", "data/falsifiers.md", "tools/check_book.py",
+            "tools/test_check_book.py", "tools/claim_sheet.py", "tools/test_claim_sheet.py"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -46,7 +46,7 @@ jobs:
       # The checker's own pure parts first (seconds; no jack): the quotation pattern, the
       # briefs' names, the provenance-tag pattern, the figures too long to quote (plan D64).
       - name: Unit tests of the checker
-        run: python3 -m unittest tools/test_check_book.py
+        run: python3 -m unittest tools/test_check_book.py tools/test_claim_sheet.py
       # Fourteen to twenty-two minutes in the author's rehearsals: one run is jack's promotion
       # evaluator at C2a's promote, eleven minutes on an idle machine (data/recompute-20261206.md).
       - name: Check the book

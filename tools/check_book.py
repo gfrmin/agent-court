@@ -476,7 +476,10 @@ def chapter_label(p: Path) -> str | None:
 
 
 def claimed_chapters(line: str) -> list[str] | None:
-    """The chapters an entry's closing "Ch. …" clause names, section refs dropped."""
+    """The chapters an entry's closing "Ch. …" clause names, section refs dropped; a
+    closing "No chapter." names none and gives the empty list."""
+    if re.search(r"(?:^|\s)No chapter\.\s*$", line):
+        return []
     m = re.search(r"(?:^|\s)((?:Chs?\. |App\. A|Afterword|Front matter)[^—]*?)\.?\s*$", line)
     if not m:
         return None
