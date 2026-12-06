@@ -38,7 +38,7 @@ The chapters before this built eight such loops, one at a time. Each is restated
 
 **Converts.** Opinion into wealth, and wealth into anytime-valid evidence.
 
-**Mechanism.** A `forecast` entry — a claim, a per-mille probability, a deadline — and a `resolution` by another principal, with hashed evidence, once [SPEC §5, §7]; log-loss by `jack score`; the aggregate by `tools/value.py`; the wealth processes of A4 [CHARTER A4.3–4]. Three hundred and eleven forecasts and 209 resolutions on the log [log@6b800e14]. The reviewer's own reads of a brief are forecasts on this ledger — `review.forecast`, p 0.192 on average, resolved 0 in all five cases so far [`jack score @6ebea1a`] — which is to say that a cold read bets on whether its finding will stand, and is scored on it.
+**Mechanism.** A `forecast` entry — a claim, a per-mille probability, a deadline — and a `resolution` by another principal, with evidence, most of it a hashed file, once [SPEC §5, §7]; log-loss by `jack score`; the aggregate by `tools/value.py`; the wealth processes of A4 [CHARTER A4.3–4]. Three hundred and eleven forecasts and 209 resolutions on the log [log@6b800e14]. The reviewer's own reads of a brief are forecasts on this ledger — `review.forecast`, p 0.192 on average, resolved 0 in all five cases so far [`jack score @6ebea1a`] — which is to say that a cold read bets on whether its finding will stand, and is scored on it.
 
 ## 11.4 The election loop: Hedge and EXP3 over proposers
 
@@ -58,7 +58,7 @@ The chapters before this built eight such loops, one at a time. Each is restated
 
 **Converts.** Progress into one supermartingale over the institution's life.
 
-**Mechanism.** A brief pre-states criteria, null, attack list and maximum duration before the window opens [CHARTER §6; BRIEF-C1b §Order of acts]; `status.py` computes every criterion from the log and the tree and prints `promote: lawful` or the refusal [`tools/status.py`]; the sovereign's `promote` is refused by the verb until it does [BRIEF-C1b §The clerk, W4]; a window that fails is followed by a new one on the same wealth [A4.1]. Two promotions on the log [seqs 188, 337]; both windows closed early at their crossings.
+**Mechanism.** A brief pre-states criteria, null, attack list and maximum duration before the window opens [CHARTER §6; BRIEF-C1b §Order of acts]; `status.py` computes every criterion from the log and the tree and prints `promote: lawful` or the refusal [`tools/status.py`]; the sovereign's `promote` is refused by the verb until it does [BRIEF-C1b §The clerk, W4]; a window that fails is followed by a new one on the same wealth [A4.1]. Two promotions on the log [seqs 188, 337]; both windows closed early at their crossings. (6 December 2026: a third, C2a's, at its third window [seq 10624].)
 
 ## 11.6 The review loop: cold reads, and findings as pins
 
@@ -68,7 +68,7 @@ The chapters before this built eight such loops, one at a time. Each is restated
 
 **Converts.** Disagreement into forecasts and future pins.
 
-**Mechanism.** Reads by sessions of other model families, filed through the runner, each a `proposal` under the reviewer's key and each carrying a forecast on whether its finding stands [BRIEF-C1b, the reviewer's pins; `review.forecast` on the ledger]; prospectivity by A1.4's rule that criteria are committed before the window.
+**Mechanism.** Reads by sessions of other model families, filed through the runner, each a `proposal` under the reviewer's key and each carrying a forecast on whether its finding stands [BRIEF-C1b, the reviewer's pins; `review.forecast` on the ledger]; prospectivity by CHARTER §6's rule that criteria are committed before the window.
 
 ## 11.7 The counsel loop: advice as forecasts, dated writs
 
@@ -78,7 +78,7 @@ The chapters before this built eight such loops, one at a time. Each is restated
 
 **Converts.** Expertise into a scored record.
 
-**Mechanism.** Counsel's key [seqs 8, 22, 31, 48]; every recommendation a forecast; W3 and W4 held by counsel [BRIEF-C1b §The clerk]; counsel's own due dates as a file the clerk reads [`transcripts/COUNSEL-DUE.jsonl`]. The score is chapter 12 §12.3's: 81 resolved, mean log-loss 0.729 against the base rate's 0.722 [`data/counsel-forecasts.md`; `jack score @87d9199`]; at the first drafting, `6ebea1a`, it was 40 resolved at 0.593 against 0.685, and the sign has changed.
+**Mechanism.** Counsel's key [seqs 8, 22, 31, 48]; every recommendation a forecast; W3 and W4 held by counsel [BRIEF-C1b §The clerk]; counsel's own due dates as a file the clerk is specified to read and does not yet [`transcripts/COUNSEL-DUE.jsonl`]. The score is chapter 12 §12.3's: 81 resolved, mean log-loss 0.729 against the base rate's 0.722 [`data/counsel-forecasts.md`; `jack score @87d9199`]; at the first drafting, `6ebea1a`, it was 40 resolved at 0.593 against 0.685, and the sign has changed.
 
 ## 11.8 The sovereign loop: wishes → drafts → signatures; repairs → zero
 
@@ -102,7 +102,7 @@ The eight loops are not eight independent devices. Three properties of how they 
 
 ## 11.9a The ninth loop: the agent
 
-The purpose of the eight is the ninth. The agent's loop is language as action: a free edge that rewrites its own programs and extends its own language, with adoption by sequential expected utility under a sealed judge on seeds it never saw [CHARTER §8, C3]. It is the strange loop credence's specification reserved — "meta-actions modify the hypothesis space, not the Bayesian machinery" (chapter 14) — and it is safe to close only because the loops below it are fixed by keys the agent does not hold and scored by a record it cannot write to. The thesis of the book in one sentence: *self-modification is permissible exactly where the modifier cannot reach the court that scores it, and that court must itself be a book, not a proof.*
+The purpose of the eight is the ninth. The agent's loop is language as action: a free edge that rewrites its own programs and extends its own language, with adoption by sequential expected utility under a sealed judge on seeds it never saw [CHARTER §8, C3, which names assize's `CLAUDE.md`, L3; `transcripts/PLAN-20261030.md`, §2]. It is the strange loop credence's specification reserved — "meta-actions modify the hypothesis space; the Bayesian machinery underneath is immutable" [credence `CLAUDE.md`, at `b10da64`] — and it is safe to close only because the loops below it are fixed by keys the agent does not hold and scored by a record it cannot write to. The thesis of the book in one sentence: *self-modification is permissible exactly where the modifier cannot reach the court that scores it, and that court must itself be a book, not a proof.*
 
 The ninth loop does not yet exist. C3's brief is written from C2's report, and counsel's plan of 30 October, which says of itself "It changes no law", forbids designing it in anticipation [`transcripts/PLAN-20261030.md` §2, §3, §4]; the charter says nothing of the kind. What exists is the condition for it: eight loops, each with a witness for why it is there, each converting something that used to be trusted into something that is counted.
 
@@ -128,7 +128,7 @@ What rises from level to level is not intelligence. It is *authority*: at each l
 
 **The order is forced, not chosen.** The ground before the court: a score needs a record (chapter 3) and the record needs the three rules (chapter 4), so C0 is first. The ledger before the clerk: "the clerk is better built against a real obligation than an invented one, and an overdue forecast is the first such obligation the record can hold" [CHARTER A3.1]. The clerk before the election: an election needs scores, and scores need resolutions landed on time. The election before the agent: "you must first enable the government to control the governed; and in the next place oblige it to control itself" — Madison's sentence is the charter's build order [CHARTER §8; *Federalist* 51]. And the agent last, because everything it may not touch had to exist first (chapter 10). One proposal to break the order — "prepare C3 now", design in anticipation of a brief that did not exist — was withdrawn on exactly this ground [`transcripts/PLAN-20261030.md`].
 
-**Mechanism.** Windows are maxima, so a layer that has worked is promoted the day it has [CHARTER A5; seqs 188, 337]; a layer that fails is followed, never patched, with its wealth carried [A4.1]; the next layer's pre-stated deliverables may be built during the current window, which is the one concession to wall-clock time [`transcripts/PLAN-20261030.md`, "Pipelining"].
+**Mechanism.** Windows are maxima, so a layer that has worked is promoted the day it has [CHARTER A5; seqs 188, 337]; a layer that fails is followed, never patched, with its wealth carried [A3.2; A4.1]; the next layer's pre-stated deliverables may be built during the current window, which is the one concession to wall-clock time [`transcripts/PLAN-20261030.md`, "Pipelining"].
 
 ## 11.12 Does the bootstrap converge?
 
@@ -158,4 +158,4 @@ And the ninth loop built before its brief. That would not show the chapter wrong
 
 ---
 
-*Draft note. Draft 2, the author session, 3 November 2026 — the loops from the first draft, the bootstrap new. Provenance tags as `plan.md` §2; the record is `renavondata/jack` at `6ebea1a` and `renavondata/assize` at `ff41aaa` (its root `REPORT.md`, `reports/L*/` and the acts tables in the Project). The assize failures F1–F7 are the charter's own table [CHARTER §1]. §11.2, §11.6 and §11.14 corrected 5 November (D52). Counsel's score restated at `87d9199`, and the rule against designing C3 in anticipation attributed to counsel's plan of 30 October, not to the charter, on 6 December 2026 (agent-court#40 and #42; `plan.md` D62).*
+*Draft note. Draft 2, the author session, 3 November 2026 — the loops from the first draft, the bootstrap new. Provenance tags as `plan.md` §2; the record is `renavondata/jack` at `6ebea1a` and `renavondata/assize` at `ff41aaa` (its root `REPORT.md`, `reports/L*/` and the acts tables in the Project). The assize failures F1–F7 are the charter's own table [CHARTER §1]. §11.2, §11.6 and §11.14 corrected 5 November (D52). Counsel's score restated at `87d9199`, and the rule against designing C3 in anticipation attributed to counsel's plan of 30 October, not to the charter, on 6 December 2026 (agent-court#40 and #42; `plan.md` D62). §11.3, §11.5, §11.6, §11.7 and §11.9a corrected 6 December 2026 after the claim-by-claim audit: what evidence a resolution carries, three tags, the clerk's reading of counsel's due dates, and credence's words (`plan.md` D72; `data/audit-20261206.md`).*

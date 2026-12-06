@@ -30,7 +30,7 @@ The bracketed tags are the book's evidence, not its argument, and they are set s
 
 ### Conventions
 
-`[seq N]` is an entry of jack's `log.jsonl`; `[log@commit: …]` a count over the log at a named commit, recomputed from the file; `[CHARTER §n]`, `[SPEC §n]`, `[BRIEF-…]` a clause of a court document; `[status.py … @commit]` a tool run the reader can repeat; `[REPORT.md …, as transcript]` what counsel reported, never the source of a number. The "figure" that opens each chapter is a piece of ordinary human life that has the chapter's shape; it illustrates and never evidences. Each chapter ends with what it leaves open and what would show it wrong, and closes with a note of its draft and the commit of jack its figures were recomputed at.
+`[seq N]` is an entry of jack's `log.jsonl`; `[log@commit: …]` a count over the log at a named commit, recomputed from the file; `[CHARTER §n]`, `[SPEC §n]`, `[BRIEF-…]` a clause of a court document; `[status.py … @commit]` a tool run the reader can repeat; `[REPORT.md …, as transcript]` what the founding session and counsel reported, never the source of a number. The "figure" that opens each chapter is a piece of ordinary human life that has the chapter's shape; it illustrates and never evidences. Each chapter ends with what it leaves open and what would show it wrong, and closes with a note of its draft and the commit of jack its figures were recomputed at.
 
 ### The court's words, in the field's
 
@@ -39,7 +39,7 @@ The book keeps the court's vocabulary because it is precise. For a reader who kn
 ### Words used in a narrow sense
 
 - **assize** — jack's predecessor court, run in October 2026; its record is jack's baseline.
-- **owner, sovereign, operator** — one person, Guy Freeman, whose utility the system serves: the only unscored party.
+- **owner, sovereign, operator** — one person, Guy Freeman, whose utility the system serves and whose wishes alone are unscored.
 - **counsel** — the Claude session that drafts the court's briefs. **author session** — the Claude session that writes this book; it holds no key.
 - **entry, seq** — one line of the log, and its number.
 - **kernel** — the 450-line checker. **judge** — the workflow that runs trunk's checkers over a pull request and refuses it on stated grounds. **trunk** — the `main` branch.
@@ -50,3 +50,6 @@ The book keeps the court's vocabulary because it is precise. For a reader who kn
 - **writ** — an obligation with a holder and a deadline. **clerk** — the tool that lists writs and escalates late ones.
 - **wealth, *E*** — a betting test's running evidence; 20 is a pass at the 5 per cent level.
 - **entrant** — anything that competes to be used and can lose, as opposed to law.
+
+
+*Corrected 6 December 2026 after the claim-by-claim audit: who reported the sections cited as transcript, and what the glossary says of the owner's scoring (`plan.md` D72; `data/audit-20261206.md`).*

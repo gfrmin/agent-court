@@ -2,7 +2,7 @@
 
 ## The figure: the surveyor's margin
 
-Old maps mark the edge of the surveyed country with a line and leave the rest blank, or they fill it with what the cartographer supposed was there, and the two kinds of map are told apart centuries later by which one misled an expedition. This chapter is the blank margin, labelled. Each thing the court does not yet do is written in the only form the programme allows for the unbuilt: not a design — nothing here is designed in anticipation of a brief, which is the rule that withdrew "prepare C3 now" [`transcripts/PLAN-20261030.md`] — but a claim, with what would force it and a bet. proplang's close called the same thing "named, demand-gated residue that re-enters only through the two-sided gate with a measurement" [`data/lineage-sessions.md`, proplang], and the chapter keeps that discipline: a residue is admitted to the book when it can be stated so that it could be wrong.
+Old maps mark the edge of the surveyed country with a line and leave the rest blank, or they fill it with what the cartographer supposed was there, and the two kinds of map are told apart centuries later by which one misled an expedition. This chapter is the blank margin, labelled. Each thing the court does not yet do is written in the only form the programme allows for the unbuilt: not a design — nothing here is designed in anticipation of a brief, which is the rule that withdrew "prepare C3 now" [`transcripts/PLAN-20261030.md`] — but a claim, with what would force it and a bet. proplang's plan called the same thing "named demand-gated residue re-entering only through the two-sided gate with a measurement" [proplang `EXACT_PLAN.md`, at `e313733`], and the chapter keeps that discipline: a residue is admitted to the book when it can be stated so that it could be wrong.
 
 ## 15.1 Primary rules, and the law language
 
@@ -20,15 +20,15 @@ Old maps mark the edge of the surveyed country with a line and leave the rest bl
 
 **What would force it.** The first rule whose violating witnesses the rest of the law already rejects.
 
-**Bet.** The first rule to lapse does so, undefended, before 2027-06-30: *p* 0.3 — low because it requires several rules to exist first, and the charter's own expectation is that few will.
+**Bet.** The first rule to lapse does so, undefended, before 2027-06-30: *p* 0.3 — low because it requires several rules to exist first, and the charter admits a rule only from a witnessed case.
 
 ## 15.3 The open roster: when the election becomes a market
 
-**Not built.** The election runs over a roster frozen at each window's opening [BRIEF-C2a §Scope, the entrants]; C2b's invitation draws among the same principals. Entry is by the sovereign's key declaration (chapter 4 §4.3).
+**Not built.** The election runs over a roster frozen at each window's opening [BRIEF-C2a §Scope, the entrants]; C2b's invitation draws among three (principal, model) pairs of two of those principals [BRIEF-C2b §Scope, the entrants]. Entry is by the sovereign's key declaration (chapter 4 §4.3).
 
-**What would force it.** A proposer the sovereign has not declared wanting in — a third model family, an outside party, another agent — with a record to show. The moment admission is by record rather than by declaration, the mixture over a fixed roster becomes a market in the ordinary sense: participants with stakes, admitted by performance, paid by score. That is Hayek's price system and Ostrom's (1990) graduated membership, both already in the sources, and it is where the book would use the word "market" if it ever does — as an engineering consequence of chapter 7, not as a philosophy of chapter 12.
+**What would force it.** A proposer the sovereign has not declared wanting in — a third model family, an outside party, another agent — with a record to show. The moment admission is by record rather than by declaration, the mixture over a fixed roster becomes a market in the ordinary sense: participants with stakes, admitted by performance, paid by score. That is Hayek's price system, which the sources do not yet hold, and Ostrom's (1990) graduated sanctions applied to membership, and it is where the book would use the word "market" if it ever does — as an engineering consequence of chapter 7, not as a philosophy of chapter 12.
 
-**Likely mechanism.** C2b's `invite`/`accept` is the seam [BRIEF-C2b, preamble]: a key granted by the clerk on a pre-stated record rather than by the sovereign's hand, under a rule with its witnesses.
+**Likely mechanism.** C2b's invitation is the seam, a forecast of type `election.invite` signed by the clerk's key, with the kernel types `invite`, `accept` and `wish` deferred [BRIEF-C2b, preamble]: from it, a key granted by the clerk on a pre-stated record rather than by the sovereign's hand, under a rule with its witnesses.
 
 **Bet.** A proposer enters by record, without a sovereign's `key` entry, before 2027-03-31: *p* 0.4.
 
@@ -44,13 +44,13 @@ Old maps mark the edge of the surveyed country with a line and leave the rest bl
 
 **Not built.** Two streams enter the value statistic: Hong Kong racing and the data marketplace's catalogue [BRIEF-C2a §Scope, the streams]. Neither pays or costs the court directly; racing could, and the marketplace's revenue could be the outcome rather than its modification times.
 
-**What would force it.** A world type whose outcome is a priced settlement, saved and hashed like any other — the HKJC settlement page is already on the record [REPORT.md, C1b §3, as transcript: forecasts 80 and 90].
+**What would force it.** A world type whose outcome is a priced settlement, saved and hashed like any other — a page of settled returns on HKJC races is already on the record [seqs 382, 383, the resolutions of forecasts 80 and 90].
 
 **Bet.** A forecast type resolves on money the court paid or received, and enters a value window, before 2027-03-31: *p* 0.45.
 
 ## 15.6 The owner as a plurality — a limit, not an extension
 
-**Not built, and not a brief away.** The construction assumes one owner: the agent's utility is *the* owner's, unknown and inferred (chapter 0 §0.1), and the one unscored party is one person with one master key [seq 0]. A team's utility is a committee's, and Arrow's impossibility theorem (Arrow 1951) says no rule aggregates the preferences of several into one coherent ordering without a dictator or restrictions on what may be preferred. "For us" with a plural *us* is therefore not an extension of the design; it is a different theorem, and the book should say so rather than list it as future work.
+**Not built, and not a brief away.** The construction assumes one owner: the agent's utility is *the* owner's, unknown and inferred (chapter 0 §0.1), and the party whose wishes alone are unscored is one person with one master key [seq 0]. A team's utility is a committee's, and Arrow's impossibility theorem (Arrow 1951) says no rule aggregates the preferences of several into one coherent ordering without a dictator or restrictions on what may be preferred. "For us" with a plural *us* is therefore not an extension of the design; it is a different theorem, and the book should say so rather than list it as future work.
 
 **What it would take.** Either a restriction Arrow allows — a single-peaked domain, or a dictator by rotation, or a market in which owners bid for the court's attention — or a redefinition of "the owner" as a role the construction's own loops fill: the sovereign as an office whose holder is elected by record, which is Ostrom's nested unit one level up and would need its own chapter 4.
 
@@ -58,7 +58,7 @@ Old maps mark the edge of the surveyed country with a line and leave the rest bl
 
 ## 15.7 Nested courts
 
-**Not built, half-present.** jack is judged by assize's sealed judge [CHARTER §0] — one court under another, for one purpose. A court of courts, in which a sovereign's acts are themselves proposals to a higher record, is Ostrom's nested enterprise and the natural answer to §15.6.
+**Not built, half-present.** assize is to become jack's judge of last resort [CHARTER §0] — one court under another, for one purpose. A court of courts, in which a sovereign's acts are themselves proposals to a higher record, is Ostrom's nested enterprise and the natural answer to §15.6.
 
 **What would force it.** Two courts with one owner wanting a single ledger; or the open roster of §15.3 admitting an agent that is itself a court.
 
@@ -84,9 +84,9 @@ Old maps mark the edge of the surveyed country with a line and leave the rest bl
 
 **Not built.** The ladder's first two rungs run as acts of the runner since 3 November, but they are not entries: the record shows the resolutions they produce, not that a rung fired or that it was owed. The third rung, the writ to the sovereign, is a line printed by the clerk (chapter 5 §5.4; chapter 11 §11.14).
 
-**What would force it.** The case is already on the record: four expiries at 06:00Z on 3 November that cost the liveness process a factor of 4.2 [seqs 517, 521, 623, 625; chapter 6 §6.4], each preceded by hours of a printed escalation nobody acted on.
+**What would force it.** The case is already on the record: four expiries at 06:00Z on 3 November that cost the liveness process a factor of 4.2 [seqs 517, 521, 623, 625; chapter 6 §6.4], each printed as escalated from that instant until the reviewer resolved it at 08:50Z (chapter 5 §5.4).
 
-**Likely mechanism.** Counsel's draft for C2c names two: `tools/jack due`, which computes the due list from the record, and an `UNATTENDED` line that refuses `promote` while a writ to the sovereign is unanswered [agent-court#18; design input, not a commitment]. C2c's brief is to be written to a design note now on jack's `main`, which binds nothing, with counsel's earlier items entering it as candidates [`transcripts/RESEARCH-self-similarity-20261105.md`; proposal seq 1575, merge seq 1576].
+**Likely mechanism.** Counsel's draft for C2c names two: `tools/jack due`, which computes the due list from the record, and an `UNATTENDED` line that refuses `promote` while a writ to the sovereign is unanswered [agent-court#18; design input, not a commitment]. C2c's brief is to be written to a design note now on jack's `main`, which binds nothing [`transcripts/RESEARCH-self-similarity-20261105.md`; proposal seq 1575, merge seq 1576].
 
 **Bet.** Before C2b's exit, an unanswered writ to the sovereign refuses something — a `promote`, or an entry of the sovereign's — by the kernel or by `status.py`: *p* 0.5.
 
@@ -96,7 +96,7 @@ Old maps mark the edge of the surveyed country with a line and leave the rest bl
 
 **What would force it.** That case, which has already happened; and a promotion it could decide.
 
-**Likely mechanism.** A mixture over stakes with a regret bound against the best fixed stake, in Cover's universal-portfolio manner, with the betting strategies Waudby-Smith and Ramdas compare for bounded means as the practical candidates — entering as a brief rule with a stop condition, the old stake's wealth printed beside it for one window [counsel's C2c draft, agent-court#20]. With it, counsel's draft proposes a *load line* — writs per hour against merges per hour — that any brief changing a cadence would have to quote, because the cadence raised on 2 November past the merge path's measured capacity is what produced the expiries [agent-court#20: 6.8 forecasts an hour against 1.8 merges]. Both are candidates, not facts. C2c's brief is to be written to a design note now on jack's `main`, which binds nothing, with counsel's earlier items entering it as candidates [`transcripts/RESEARCH-self-similarity-20261105.md`; proposal seq 1575, merge seq 1576].
+**Likely mechanism.** A mixture over stakes with a regret bound against the best fixed stake, in Cover's universal-portfolio manner, with the betting strategies Waudby-Smith and Ramdas compare for bounded means as the practical candidates — entering as a brief rule with a stop condition, the old stake's wealth printed beside it for one window [counsel's C2c draft, agent-court#20]. With it, counsel's draft proposes a *load line* — writs per hour against merges per hour — that any brief changing a cadence would have to quote, because the cadence raised on 2 November past the merge path's measured capacity is what produced the expiries [agent-court#20: 6.8 forecasts an hour against 1.8 merges]. Both are candidates, not facts. C2c's brief is to be written to a design note now on jack's `main`, which binds nothing [`transcripts/RESEARCH-self-similarity-20261105.md`; proposal seq 1575, merge seq 1576].
 
 **Bet.** A stake rule other than A4.3's decides a promotion on the log before 2027-03-31: *p* 0.3.
 
@@ -110,7 +110,7 @@ The bets, scored. The chapter is written to lose some of them: eighteen probabil
 
 ## Added 10 November 2026: the layers the kernel does not read
 
-*Three items found by an outside read of the construction against the literatures of semantics and epistemology (appendix A §§A.19–A.25). They follow §15.13 rather than precede it so that §15.13's numbering, which other texts cite, stands; their three bets are outside §15.13's fourteen and are scored with them at the next edition.*
+*Three items found by an outside read of the construction against the literatures of semantics and epistemology (appendix A §§A.19–A.25). They follow §15.13 rather than precede it so that §15.13's numbering, which other texts cite, stands; their four bets are outside §15.13's fourteen and are scored with them at the next edition.*
 
 ## 15.14 Interpretation fixed at commitment
 
@@ -134,7 +134,7 @@ The bets, scored. The chapter is written to lose some of them: eighteen probabil
 
 ## 15.16 Who operates the world
 
-**Not built.** The declaration of world types records for each type whether the court schedules it and whether its resolver reads the record [`transcripts/world-types.json`: `scheduled_by`, `reads_record`]. It does not record who operates the process the outcome comes from. `world.renavon` is 949 of the 1,129 forecasts at `4f1a9ea` [log@4f1a9ea: forecasts by type] and resolves on a page the owner's own marketplace publishes; it gates the value test (chapter 12 §12.5). Scheduled and operated are different properties: a hand-filed race forecast is unscheduled and uncontrolled; a cron forecast on the catalogue is both.
+**Not built.** The declaration of world types records for each type whether the court schedules it and whether its resolver reads the record [`transcripts/world-types.json @87d9199`: `scheduled_by`, `reads_record`]. It does not record who operates the process the outcome comes from. `world.renavon` is 949 of the 1,129 forecasts at `4f1a9ea` [log@4f1a9ea: forecasts by type] and resolves on a page the owner's own marketplace publishes; it gates the value test (chapter 12 §12.5). Scheduled and operated are different properties: a hand-filed race forecast is unscheduled and uncontrolled; a cron forecast on the catalogue is both.
 
 **What would force it.** It has: a stream operated by a party holding a key is the greater part of the only value test the court has run. What has not yet forced it is a *disputed* case — an owner's act on the catalogue that changed an outcome a forecaster had staked on.
 
@@ -144,4 +144,4 @@ The bets, scored. The chapter is written to lose some of them: eighteen probabil
 
 ---
 
-*Draft note. Draft 1, the author session, 3 November 2026. Every item below is stated in one form: what the court does not do, the case or measurement that would force it, the mechanism it would most likely take, and the author's probability that it exists by a named date. The probabilities are the author's bets, recorded here so that the book's next edition can score them; they are not on jack's ledger, which holds only forecasts by keys the court has declared. Provenance tags as `plan.md` §2. §15.10 and §15.11 extended 5 November (D51). §§15.14–15.16 added 10 November by an outside session, figures at `4f1a9ea` (D55).*
+*Draft note. Draft 1, the author session, 3 November 2026. Every item below is stated in one form: what the court does not do, the case or measurement that would force it, the mechanism it would most likely take, and the author's probability that it exists by a named date. The probabilities are the author's bets, recorded here so that the book's next edition can score them; they are not on jack's ledger, which holds only forecasts by keys the court has declared. Provenance tags as `plan.md` §2. §15.10 and §15.11 extended 5 November (D51). §§15.14–15.16 added 10 November by an outside session, figures at `4f1a9ea` (D55). §15.2, §15.3, §15.5, §15.6, §15.7, §15.10, §15.11, §15.16 and the opening and the note after §15.13 corrected 6 December 2026 after the claim-by-claim audit: a misquoted source, the charter's expectation, the election's seam, a settlement page, the owner's scoring, escalation timing, a bet count and two tags (`plan.md` D72; `data/audit-20261206.md`).*
