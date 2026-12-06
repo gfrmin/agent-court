@@ -94,6 +94,39 @@ class ClaimedChaptersTests(unittest.TestCase):
         self.assertEqual(cb.claimed_chapters("- **X** has No chapter. In the middle — Ch. 3."), ["3"])
 
 
+class CitationInQuotationTests(unittest.TestCase):
+    """An Author (Year) with no entry is an error in the text's own words and not inside
+    a quotation, where it is the quoted author's citation (D75)."""
+
+    def setUp(self):
+        self.saved = list(cb.errors)
+        cb.errors.clear()
+        self.idx, self.spelled = {("shawn", "2026"): 1}, {"shawn": "Shawn"}
+
+    def tearDown(self):
+        cb.errors[:] = self.saved
+
+    def keys(self, text):
+        return cb.cited_keys(text, self.idx, self.spelled, set(), where="x.md")
+
+    def test_unknown_citation_in_the_text_is_an_error(self):
+        self.keys("As Howard et al. (2021) show, the bound holds.")
+        self.assertEqual(len(cb.errors), 1)
+        self.assertIn("Howard (2021)", cb.errors[0])
+
+    def test_unknown_citation_inside_a_quotation_is_not(self):
+        self.keys('It says "sequences [Howard et al., 2021] accumulate evidence" (p. 9).')
+        self.assertEqual(cb.errors, [])
+
+    def test_known_citation_inside_a_quotation_still_counts(self):
+        self.assertEqual(self.keys('It cites "PACE (Shawn, 2026) provides a test" (p. 8).'), {("shawn", "2026")})
+        self.assertEqual(cb.errors, [])
+
+    def test_after_the_quotation_closes_it_is_an_error_again(self):
+        self.keys('It says "the bound holds" and Howard et al. (2021) agree.')
+        self.assertEqual(len(cb.errors), 1)
+
+
 class CountTests(unittest.TestCase):
     def test_counts_anchored_lines(self):
         out = "window C2a: x\noverdue forecast 1 (a)\noverdue forecast 2 (b)\nnot an overdue forecast 3\n"

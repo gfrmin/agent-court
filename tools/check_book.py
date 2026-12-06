@@ -437,9 +437,13 @@ def cited_keys(text: str, idx: dict, spelled: dict, ignore: set,
     """The sources.md keys one text cites: an Author (Year) whose key is in sources.md,
     or a bare surname that no other entry shares, spelled as sources.md spells it
     (capital included, so that an entry for Good, Price or Bell is not taken as cited
-    by the ordinary word). With `where`, an Author (Year) not in sources.md is an error."""
+    by the ordinary word). With `where`, an Author (Year) not in sources.md is an error,
+    unless it stands inside a quotation: there it is the quoted author's citation and
+    not this text's (D75). Quotations are paired within a line, as check_quotes pairs
+    them."""
     text = strip_code(text)
     keys: set[tuple[str, str]] = set()
+    quoted = [(q.start(), q.end()) for q in QUOTE.finditer(text)]
     for m in CITE.finditer(text):
         names = re.split(r",\s+|\s+and\s+|\s+&\s+", m.group("names").replace(" et al.", ""))
         first = re.sub(r"['’]s$", "", names[0])
@@ -451,7 +455,7 @@ def cited_keys(text: str, idx: dict, spelled: dict, ignore: set,
             key = (surname_key(first), y)
             if key in idx:
                 keys.add(key)
-            elif where is not None:
+            elif where is not None and not any(a < m.start() < b for a, b in quoted):
                 err(f"{where}:{line_of(text, m.start())}",
                     f"cites {first} ({y}), which has no entry in sources.md")
     flat = plain(text)

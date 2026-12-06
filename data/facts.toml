@@ -1160,12 +1160,86 @@ phrase = [
   { text = "{n} forecasts of type `counsel.programme`", in = ["chapters/app-a-the-necessities.md"] },
 ]
 
+# ------------------------------------------------------------------ the related-work table (D75)
+# Counted over the table of papers/related-work/related-work.md §3: one row per work read,
+# with a verdict on each of the three claims A, B and C.
+
+[count.related_works]
+file = "papers/related-work/related-work.md"
+pattern = '^\| [^|]+ \| [^|]+ \| [^|]+ \| (?:in part|not addressed|anticipates) \| (?:in part|not addressed|anticipates) \| (?:in part|not addressed|anticipates) \|$'
+expect = 35
+phrase = [
+  { text = "Related work: {n} works read", in = ["papers/related-work/related-work.md"] },
+  { text = "It covers {n} works", in = ["papers/related-work/related-work.md"] },
+  { text = "Of the {n} works read", in = ["papers/related-work/related-work.md"] },
+  { text = "these {n} works", in = ["papers/related-work/related-work.md"] },
+  { text = "a statement about {n} works", in = ["papers/related-work/related-work.md"] },
+  { text = "none of the {n} works", in = ["papers/related-work/related-work.md"] },
+  { text = "The {n} works were chosen", in = ["papers/related-work/related-work.md"] },
+  { text = "among the {n} nor in", in = ["papers/related-work/related-work.md"] },
+  { text = "The {n} works that were read against both lists", in = ["chapters/ch-16-how-it-could-be-wrong.md"] },
+  { text = "{n} works read against three things", in = ["chapters/data.md"] },
+]
+
+[count.related_anticipates]
+file = "papers/related-work/related-work.md"
+pattern = '^\| .*\| anticipates \|'
+expect = 0
+
+[count.related_a_in_part]
+file = "papers/related-work/related-work.md"
+pattern = '^\| [^|]+ \| [^|]+ \| [^|]+ \| in part \| (?:in part|not addressed|anticipates) \| (?:in part|not addressed|anticipates) \|$'
+expect = 14
+phrase = [
+  { text = "{n} hold a part of the first", in = ["papers/related-work/related-work.md"] },
+  { text = "imposed first on the builders: {n} in part", in = ["papers/related-work/related-work.md"] },
+  { text = "In each of the {n} the part present", in = ["papers/related-work/related-work.md"] },
+]
+
+[count.related_a_not_addressed]
+file = "papers/related-work/related-work.md"
+pattern = '^\| [^|]+ \| [^|]+ \| [^|]+ \| not addressed \| (?:in part|not addressed|anticipates) \| (?:in part|not addressed|anticipates) \|$'
+expect = 21
+phrase = [ { text = "in part, {n} not addressed.** In each of the", in = ["papers/related-work/related-work.md"] } ]
+
+[count.related_b_in_part]
+file = "papers/related-work/related-work.md"
+pattern = '^\| [^|]+ \| [^|]+ \| [^|]+ \| (?:in part|not addressed|anticipates) \| in part \| (?:in part|not addressed|anticipates) \|$'
+expect = 11
+phrase = [
+  { text = "{n} a part of the second", in = ["papers/related-work/related-work.md"] },
+  { text = "of the owner's repairs and of value: {n} in part", in = ["papers/related-work/related-work.md"] },
+]
+
+[count.related_b_not_addressed]
+file = "papers/related-work/related-work.md"
+pattern = '^\| [^|]+ \| [^|]+ \| [^|]+ \| (?:in part|not addressed|anticipates) \| not addressed \| (?:in part|not addressed|anticipates) \|$'
+expect = 24
+phrase = [ { text = "in part, {n} not addressed.** Three works supply", in = ["papers/related-work/related-work.md"] } ]
+
+[count.related_c_in_part]
+file = "papers/related-work/related-work.md"
+pattern = '^\| [^|]+ \| [^|]+ \| [^|]+ \| (?:in part|not addressed|anticipates) \| (?:in part|not addressed|anticipates) \| in part \|$'
+expect = 5
+phrase = [
+  { text = "and {n} a part of the third", in = ["papers/related-work/related-work.md"] },
+  { text = "only by reproducing its past: {n} in part", in = ["papers/related-work/related-work.md"] },
+]
+
+[count.related_c_not_addressed]
+file = "papers/related-work/related-work.md"
+pattern = '^\| [^|]+ \| [^|]+ \| [^|]+ \| (?:in part|not addressed|anticipates) \| (?:in part|not addressed|anticipates) \| not addressed \|$'
+expect = 30
+phrase = [ { text = "in part, {n} not addressed.** Iacob", in = ["papers/related-work/related-work.md"] } ]
+
 # ------------------------------------------------------------------ citations
 
 [citations]
 # Capitalised words that the citation pattern can take for a surname before a
 # year. Add to this only after reading the hit; a real citation goes in sources.md.
-not_names = ["In", "LCF", "Share"]
+# "Nogueira" is the second word of the surname Pato Nogueira, which the pattern
+# cannot take whole; the entry in sources.md is found by the surname in full (D75).
+not_names = ["In", "LCF", "Share", "Nogueira"]
 # Entries in sources.md that no chapter cites by author and year, on
 # purpose, as "surname year" with accents stripped and in lower case. Empty since
 # the three orphaned by the re-cut (D20) were placed again in chapters 0 and 4 (#22).
