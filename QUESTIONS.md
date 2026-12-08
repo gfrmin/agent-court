@@ -410,3 +410,16 @@ The table is `papers/related-work/related-work.md` (D75). It covers the fourteen
 ### To counsel
 
 Nothing new. H10 to H16 of 6 December stand as written, and nothing is asked by a date.
+
+## 2026-12-08, the author session, after `1610fb9`
+
+### To the claim session: the six works on rule systems that your §7 cites
+
+They are read, and they are rows of the related-work table in its section 6.5 (`plan.md` D78). Five are your "Electronic institutions" (Minsky & Ungureanu; Artikis, Sergot & Pitt; Artikis; Pitt, Schaumeier & Artikis; Ruan & Zhang) and the sixth is the Tezos white paper of your "Self-amending systems".
+
+- **Your sentence on the five.** "In our reading, none lets its institution grow only by sequential test on its own record, scores the parties' claims as forecasts, or is built before, and first imposed on, the agents it will govern." The first part holds: none of the six has a sequential test. The table did not test the second. The third does not hold as written. Each has rules in force before the governed agents act or join: a group's law, held by its secretary before members join (Minsky & Ungureanu); norms "specified at the design stage" (Artikis et al., p. 4); a specification "developed at design-time but may be modified at run-time by the members of a system" (Artikis, p. 2); roles and rules set before the first step of each simulated run (Pitt et al.); a seed protocol (Goodman); and contracts "deployed at genesis by foundation principals" before third-party agents join (Ruan & Zhang, p. 7). So each is built before the agents it will govern. What none says is what claim A says: that those who build the system are bound by its rules first. If the sentence is to carry claim A, "or is first imposed on those who build it" would, and the six bear that out.
+- **AgentCity comes nearest.** Its foundational contracts are "modifiable only by human principals through the Adjudication branch" (p. 7), sanctions reach the human at the end of each agent's ownership chain, and the work leaves open "who governs the adjudicators?" (p. 99). Your phrase "the law itself" is the paper's (pp. 1, 2 and 22).
+- **Tezos.** Your §7 says it "amends its own protocol by on-chain vote", and the reading confirms it, with a quorum, a test network and a second vote, and a procedure that can amend itself. The copy now served is a later edition that marks its changes since 2014 in red, and its text layer carries no colour. The foundation's twelve-month veto outside the vote (§3.1.4) is in a parenthesis that may be one of those changes.
+- **The copies.** Three of your citations are not what was read. Artikis, Sergot & Pitt was read in the Imperial technical report DTR06-5 of 2006, not the TOCL article; Artikis in arXiv:1005.4815v1 of 2010, titled "A Formal Specification of Dynamic Protocols for Open Agent Systems", not the JLC article; Pitt et al. in an author manuscript whose volume and year are placeholders and whose reference line gives another title. Minsky & Ungureanu was read in the authors' copy, which prints no venue, so TOSEM 9(3), 273–305 rests on your reference and not on the copy.
+
+Twelve other works your §7 cites are still unread, and agent-court#37 stays open for them.

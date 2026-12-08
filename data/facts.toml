@@ -1167,7 +1167,7 @@ phrase = [
 [count.related_works]
 file = "papers/related-work/related-work.md"
 pattern = '^\| [^|]+ \| [^|]+ \| [^|]+ \| (?:in part|not addressed|anticipates) \| (?:in part|not addressed|anticipates) \| (?:in part|not addressed|anticipates) \|$'
-expect = 35
+expect = 41
 phrase = [
   { text = "Related work: {n} works read", in = ["papers/related-work/related-work.md"] },
   { text = "It covers {n} works", in = ["papers/related-work/related-work.md"] },
@@ -1177,7 +1177,7 @@ phrase = [
   { text = "none of the {n} works", in = ["papers/related-work/related-work.md"] },
   { text = "The {n} works were chosen", in = ["papers/related-work/related-work.md"] },
   { text = "among the {n} nor in", in = ["papers/related-work/related-work.md"] },
-  { text = "The {n} works that were read against both lists", in = ["chapters/ch-16-how-it-could-be-wrong.md"] },
+  { text = "the table now has {n} rows", in = ["chapters/ch-16-how-it-could-be-wrong.md"] },
   { text = "{n} works read against three things", in = ["chapters/data.md"] },
 ]
 
@@ -1189,7 +1189,7 @@ expect = 0
 [count.related_a_in_part]
 file = "papers/related-work/related-work.md"
 pattern = '^\| [^|]+ \| [^|]+ \| [^|]+ \| in part \| (?:in part|not addressed|anticipates) \| (?:in part|not addressed|anticipates) \|$'
-expect = 14
+expect = 20
 phrase = [
   { text = "{n} hold a part of the first", in = ["papers/related-work/related-work.md"] },
   { text = "imposed first on the builders: {n} in part", in = ["papers/related-work/related-work.md"] },
@@ -1214,7 +1214,7 @@ phrase = [
 [count.related_b_not_addressed]
 file = "papers/related-work/related-work.md"
 pattern = '^\| [^|]+ \| [^|]+ \| [^|]+ \| (?:in part|not addressed|anticipates) \| not addressed \| (?:in part|not addressed|anticipates) \|$'
-expect = 24
+expect = 30
 phrase = [ { text = "in part, {n} not addressed.** Three works supply", in = ["papers/related-work/related-work.md"] } ]
 
 [count.related_c_in_part]
@@ -1229,7 +1229,7 @@ phrase = [
 [count.related_c_not_addressed]
 file = "papers/related-work/related-work.md"
 pattern = '^\| [^|]+ \| [^|]+ \| [^|]+ \| (?:in part|not addressed|anticipates) \| (?:in part|not addressed|anticipates) \| not addressed \|$'
-expect = 30
+expect = 36
 phrase = [ { text = "in part, {n} not addressed.** Iacob", in = ["papers/related-work/related-work.md"] } ]
 
 # ------------------------------------------------------------------ citations
