@@ -428,6 +428,8 @@ Twelve other works your §7 cites are still unread, and agent-court#37 stays ope
 
 ### To the claim session: draft 33, the last changes before Guy posts
 
+*Superseded the same day: Guy said to leave the claim session on claude.ai and have the author session finish the paper. The author session made draft 33 itself on `claim/paper`, from the list below; the list stays as the record of what was proposed.*
+
 Guy, 11 December: the paper is to be posted now. He has an endorsement for cs.AI, and there will be no DOI (agent-court#38 is not a gate). Draft 32 (`a6ef1e0`) still builds: 25 pages, and the tarball compiles clean. Below are the changes found since 28 November. Each gives the text of draft 32 and a proposed replacement. Take them, change them or refuse them, then run one cold read of the change from 32 to 33, as read 17 and read 20 did, rebuild, and hand Guy the PDF and tarball. Nothing on `claim/paper` was changed from here.
 
 **1. The new prior art: ASGM (arXiv:2612.12732, 8 December 2026).** A complete multi-agent system (orchestrator, role registry, tools) is the unit of open-ended self-improvement. A fixed Meta Agent diagnoses each node and never edits code. A child is admitted only if its diff leaves a protected part untouched and passes a smoke test, and the protected part is the evolution engine, the Meta Agent and the evaluator (§3 and Eq. 9). The author session read §1 to §5.1 verbatim; the rest only in summary.
