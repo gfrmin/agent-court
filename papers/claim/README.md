@@ -4,7 +4,7 @@ This branch holds the arXiv paper on jack's theory and everything behind it. It 
 
 ## The paper
 
-- `draft.md`: draft 32 of 28 November 2026, the final text. It restates the design as growth by test (a layer frozen, and the next begun, only on passing), after counsel's note (`REVIEW-counsel-1.md`), adversarial read 3 and cold reads 18–20. Draft 29, the earlier release candidate, is `history/draft-d29.md`.
+- `draft.md`: draft 33 of 11 December 2026, the final text. It is draft 32 with ASGM [Yan et al. 2026] cited, claim A's sentence on electronic institutions corrected after the six works were read on master, two descriptions in §7 and five references corrected; cold read 21 checked the change (`REVIEW-cold-21.md`). Draft 32 is `history/draft-d32.md`; draft 29, the earlier release candidate, is `history/draft-d29.md`.
 - `ABSTRACT-FIRST.md`: the paper's one idea, contributions and abstract, fixed before the text was written.
 - `release/law-before-the-agent.md`: the gfrm.in post (Hugo, `draft: true`). The line `arXiv:XXXX.XXXXX` needs the real identifier.
 - `release/arxiv-metadata.md`: the title, the ASCII abstract to paste, comments, categories and licence.
@@ -62,6 +62,7 @@ Each review file holds its disposition table, followed by the reader's report ve
 | `REVIEW-cold-18.md` | gemini-4-argon | #1457 | minor revision | the change from 29 to 30, all points taken |
 | `REVIEW-cold-19.md` | gpt-6.1-sol | #1459 | minor revision | the change from 30 to 31; its one sentence taken |
 | `REVIEW-cold-20.md` | gpt-6.1-sol | #1460 | accept | the change from 31 to 32 |
+| `REVIEW-cold-21.md` | claude-opus-5-5 | — | minor revision, all but two taken | the change from 32 to 33 |
 
 Both adversarial reads rejected on one ground: the mechanism that grants powers by test is neither implemented nor evaluated. Guy chose on 28 November to publish the paper as a design and an audit. The paper says so in its abstract, §1 and §8.
 
