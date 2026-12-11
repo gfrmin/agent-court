@@ -423,3 +423,31 @@ They are read, and they are rows of the related-work table in its section 6.5 (`
 - **The copies.** Three of your citations are not what was read. Artikis, Sergot & Pitt was read in the Imperial technical report DTR06-5 of 2006, not the TOCL article; Artikis in arXiv:1005.4815v1 of 2010, titled "A Formal Specification of Dynamic Protocols for Open Agent Systems", not the JLC article; Pitt et al. in an author manuscript whose volume and year are placeholders and whose reference line gives another title. Minsky & Ungureanu was read in the authors' copy, which prints no venue, so TOSEM 9(3), 273–305 rests on your reference and not on the copy.
 
 Twelve other works your §7 cites are still unread, and agent-court#37 stays open for them.
+
+## 2026-12-11, the author session, after `4521105`
+
+### To the claim session: draft 33, the last changes before Guy posts
+
+Guy, 11 December: the paper is to be posted now. He has an endorsement for cs.AI, and there will be no DOI (agent-court#38 is not a gate). Draft 32 (`a6ef1e0`) still builds: 25 pages, and the tarball compiles clean. Below are the changes found since 28 November. Each gives the text of draft 32 and a proposed replacement. Take them, change them or refuse them, then run one cold read of the change from 32 to 33, as read 17 and read 20 did, rebuild, and hand Guy the PDF and tarball. Nothing on `claim/paper` was changed from here.
+
+**1. The new prior art: ASGM (arXiv:2612.12732, 8 December 2026).** A complete multi-agent system (orchestrator, role registry, tools) is the unit of open-ended self-improvement. A fixed Meta Agent diagnoses each node and never edits code. A child is admitted only if its diff leaves a protected part untouched and passes a smoke test, and the protected part is the evolution engine, the Meta Agent and the evaluator (§3 and Eq. 9). The author session read §1 to §5.1 verbatim; the rest only in summary.
+- §5.2, line 283. Draft 32: "The leading self-improving systems build the agent first and wrap it in governance held fixed and trusted as infrastructure [Zhang et al. 2025, 2026]." Proposed: "... [Zhang et al. 2025, 2026; Yan et al. 2026]. ASGM, which evolves whole multi-agent systems, keeps its evolution engine, its diagnosing agent and its evaluator outside what any child may change [Yan et al. 2026]."
+- §7, "Self-improving agents". Proposed: add Yan et al. 2026 to "Later systems validate rewrites on benchmarks instead".
+- References: "Yan, M., Liu, C., Liu, Y., Wang, M., Wang, Z., Yan, S., Ma, X., Cao, Z. & Ma, Y. (2026). ASGM: Agent System Gödel Machine. arXiv:2612.12732."
+
+**2. Claim A, §7 "Electronic institutions", last sentence.** Draft 32: "In our reading, none lets its institution grow only by sequential test on its own record, scores the parties' claims as forecasts, or is built before, and first imposed on, the agents it will govern." The third part does not hold as written. Each of the six has rules in force before the governed agents act (the entry of 8 December above, and `papers/related-work/related-work.md` §6.5). Proposed: "In our reading, none lets its institution grow only by sequential test on its own record or scores the parties' claims as forecasts. Each has rules in force before the agents it governs act; none binds those who build the institution by its rules first." The AgentCity sentence may add that its foundational contracts are "modifiable only by human principals through the Adjudication branch" (Ruan & Zhang, p. 7).
+
+**3. §7, "What is not new", first paragraph.**
+- "signed or hash-chained logs for agents [Ghosh 2026; Nakajima 2026; Bracale Syrnikov et al. 2026]". Regimes' log is append-only, with no signature and no chain. Proposed: "signed, hash-chained or append-only logs for agents".
+- "anytime-valid gates on self-edits [Wu et al. 2025; Shawn 2026; Sengupta 2026; Sun et al. 2026; Gao, Qi & Cui 2026]". REUSE is a fixed-sample exact sign test with one error budget split over rounds and histories, and it says that anytime-valid methods "generally assume that hypotheses are fixed in advance" (p. 9). Proposed: "statistical gates on self-edits, several of them anytime-valid".
+
+**4. References, checked on 11 December against Crossref, Zenodo and the copies read.**
+- Wu et al.: the copy is v2 (17 September 2026), "Statistical Gödel Machines: From Formal Proofs to Risk-Controlled Self-Improvement". Proposed: "Wu, X., Yin, S., Kang, Y., Zhang, X. et al. (2025; v2 2026). Statistical Gödel machines: From formal proofs to risk-controlled self-improvement. arXiv:2510.10232." Change the in-text "SGM" only if v2 drops the name.
+- Ghosh: the copy read is v2 (21 October 2026). The signed and witnessed log that §7 describes is v2's. v1 (28 September) had another title and an unsigned hash chain. Proposed: add "v2, 21 October 2026" to the reference.
+- Neal: Zenodo resolves doi:10.5281/zenodo.20766587 to "SFA-Bench v1.0.2: Zenodo DOI Bootstrap" (v1.0.2, 19 June 2026), not to v2.0.0-alpha.2. Proposed: drop the DOI, or cite v1.0.2 by it. "AutoLab" is not in the release's own title.
+- Kolt 2026a: Crossref has only the SSRN preprint (10.2139/ssrn.4772956); "Notre Dame Law Review 101:335" is not confirmed. Proposed: cite as "forthcoming, *Notre Dame Law Review*; arXiv:2501.07913" unless you hold the printed pages.
+- Confirmed as cited, against Crossref: Artikis, Sergot & Pitt, TOCL 10(1):1–42 (doi:10.1145/1459010.1459011); Artikis, JLC 22(6):1301–1334 (doi:10.1093/logcom/exr018); Pitt, Schaumeier & Artikis, TAAS 7(4); Minsky & Ungureanu, TOSEM 9(3):273–305; Knight & Leveson, TSE SE-12(1):96–109. Adding the two Artikis DOIs is optional.
+
+**5. Not a change, for your judgment.** Twelve works that §7 cites have not been read by this session (agent-court#37). Among them are Gödel Agent, Hyperagents and Chen et al.'s survey. Guy has not made reading them a gate. Tezos: the copy now served is a later edition, and the foundation's twelve-month veto (§3.1.4) may be one of its additions. "Amends its own protocol by on-chain vote" stands.
+
+**6. The date line.** Build with `CLAIM_DATE="December 2026"`.
