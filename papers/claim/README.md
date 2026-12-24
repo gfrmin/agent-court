@@ -4,7 +4,7 @@ This branch holds the arXiv paper on jack's theory and everything behind it. It 
 
 ## The paper
 
-- `draft.md`: draft 33 of 11 December 2026, the final text. It is draft 32 with ASGM [Yan et al. 2026] cited, claim A's sentence on electronic institutions corrected after the six works were read on master, two descriptions in §7 and five references corrected; cold read 21 checked the change (`REVIEW-cold-21.md`). Draft 32 is `history/draft-d32.md`; draft 29, the earlier release candidate, is `history/draft-d29.md`.
+- `draft.md`: draft 34 of 21 December 2026, the final text. It is draft 33 with the two descriptions of the Red Queen Gödel Machine (§4.4 and §7) corrected after Alex Iacob's answer of 18 December: the records that depended on a replaced evaluator no longer feed a node's utility, but are kept in case a cycle reinstalls that evaluator and are used to form the adversarial pool; draft 33 said they were discarded. Draft 33 is `history/draft-d33.md`; draft 32 is `history/draft-d32.md`; draft 29, the earlier release candidate, is `history/draft-d29.md`. Draft 33 (11 December) was draft 32 with ASGM [Yan et al. 2026] cited, claim A's sentence on electronic institutions corrected after the six works were read on master, two descriptions in §7 and five references corrected; cold read 21 checked that change (`REVIEW-cold-21.md`).
 - `ABSTRACT-FIRST.md`: the paper's one idea, contributions and abstract, fixed before the text was written.
 - `release/law-before-the-agent.md`: the gfrm.in post (Hugo, `draft: true`). The line `arXiv:XXXX.XXXXX` needs the real identifier.
 - `release/arxiv-metadata.md`: the title, the ASCII abstract to paste, comments, categories and licence.
@@ -14,7 +14,7 @@ This branch holds the arXiv paper on jack's theory and everything behind it. It 
 - `lean/`: the machine-checked core (Lean 4 + Mathlib; run `lake build`). Its README maps propositions to theorems.
 - `sim_filtration.py`: the simulations of §4.3.
 - `block_on_log.py`: the recomputation of §6. Run it in a jack checkout as `python3 block_on_log.py --rev e580b64`; it writes nothing.
-- `04-selfcheck.md`: every factual claim checked against its source, round by round (rounds 1–25).
+- `04-selfcheck.md`: every factual claim checked against its source, round by round (rounds 1–26).
 
 ## Building the release
 
