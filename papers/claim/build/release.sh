@@ -11,7 +11,7 @@ out="$here/release"
 rm -rf "$out" && mkdir -p "$out/arxiv/anc"
 python3 "$here/md2tex.py" "$draft" "$out/arxiv" >/dev/null
 cp "$fig" "$out/arxiv/"
-cp "$claim/sim_filtration.py" "$claim/block_on_log.py" "$claim/04-selfcheck.md" "$out/arxiv/anc/"
+cp "$claim/sim_filtration.py" "$claim/block_on_log.py" "$claim/resolution_check.py" "$claim/04-selfcheck.md" "$out/arxiv/anc/"
 cp -r "$claim/lean" "$out/arxiv/anc/lean"
 rm -rf "$out/arxiv/anc/lean/.lake" "$out/arxiv/anc/lean/build"
 # compile in a clean copy, as arXiv would (pdflatex, no BibTeX)

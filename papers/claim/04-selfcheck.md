@@ -402,3 +402,30 @@ After an independent read of the change (a fresh session given the diff, the sou
 Noted and not taken into the text: four pushes to the trusted base on 15–19 December (seqs 11466, 11576, 11764, 11836) changed the judge and raised the counted-line cap; no unchanged sentence of the paper is made false by them.
 
 Not checked here: the block-form test was not re-run past seq 7809, and the paper says so. The author's book reports three points against the promotion's evidence (the instant of the attack gate, the hours the acts table covers, and where the crossing came from) [gfrmin/agent-court, chapter 13 §13.5]; only the third is taken into this paper, from the run above.
+
+## Round 28 (25 December, draft 36 after cold read 22)
+
+Cold read 22 (`openai/gpt-6-astra`, runner #2194) read the change from draft 34 to draft 35 and asked for a major revision on eight findings. Each was checked against jack before it was taken. Jack is read at `f57906b` (seq 12624) unless a row says otherwise.
+
+| § | Claim | Source | Result |
+|---|---|---|---|
+| 5.1, Table 2, 6 | The value wealth at C2a's promotion runs over events whose cutoff follows the attack gate, 2026-11-03T00:36:09Z; first cutoff 3 November 01:00Z, last 5 December 22:00Z; 3,870 events, 12 in the window | `judge/value.py` `value()` run at `87d9199` with the gate and opening of the promotion; the evaluator's line "criterion 4: attack green on main before first scored cutoff: 2026-11-03T00:36:09Z"; "over 3870 events; window events 12" | ✓ corrects "from C2a's first window" |
+| 6 | The liveness wealth continues C1b's item process over items after the same instant: 855 | `judge/status.py` at `87d9199`, `assess_value`: `item_process(prefix, c1b_window(prefix)[0], …)`, filtered by `live_gate < i["ts"]`; the run: "attack 2026-11-03T00:36:09Z", "over 855 items" | ✓ |
+| 6 | The acts table the promotion names, and its raw twin, hold a header and no row; the name gives its end as 21:59Z on 5 December; the promote is at 08:57:19Z on 6 December | `git show 87d9199:transcripts/evidence/acts-c2a3-20261205T215900Z.csv` and `…-raw.csv`: one line each; seq 10624 | ✓ 10 h 58 min |
+| 6 | The brief has counsel re-run the command "to the current instant", and C2a's report re-run both to one second after the decision and commit the results | `transcripts/BRIEF-C2a-3-draft.md`, the paragraphs on criterion 7 | ✓ |
+| 6 | No later acts table and no report of the third window's exit is on the record | `git ls-tree -r f57906b transcripts/evidence`: the two `acts-c2a3` files only; REPORT.md has no section on C2a-3, and its C2a report is "part 1 of 2, written before the exit" | ✓ absence, as far as these paths show |
+| 6 | Criterion 7 counts `repair` rows of the table supplied | `judge/status.py`, `off_log_repairs` | ✓ |
+| 6 | Pushes at seqs 11466 and 11576 raise the cap from 9,100 to 9,700 and to 10,450 | first-parent commits `3143b04d6` and `4b58d10f2`, by their subjects; the entries' dates, 15 and 16 December | ✓ |
+| 6 | The push at seq 11764 replaced the judge's scan; the operator answered "Yes" to "Do you allow the faster judge to be pushed with this one known crafted-gitlink case open, to be closed by counsel's next text?"; the old judge refuses the case and the new one passes it; four more cases were found by counsel while writing; the push at seq 11836 closes them | `transcripts/BRIEF-GITLINK-20261218-draft.md`, §1; commits `9c19cf262` (PACE) and `c820daabe` (GITLINK) | ✓ the paper quotes the question from "to be pushed" |
+| 6 | "about thirteen hours" between the two pushes | seq 11764 at 2026-12-18T16:31:23Z; seq 11836 at 2026-12-19T05:33:55Z | ✓ 13 h 2 min |
+| 5.2 | "Nothing yet compares the body a run fetched with `main`'s"; every job on the host can read every party key | `transcripts/RECUT-C2-20261206.md`, "What L1 cannot show of rule 1" | ✓ verbatim; the second paraphrased |
+| 5.2 | The shell prints the hashes "and nothing yet compares them with `main`'s" | `transcripts/L1A-20261208-herald.md`, "Install, and when it is in" | ✓ verbatim |
+| 6, 2 | Of 2,860 freshness resolutions by seq 7809, 2,494 quote an instant and 12 enter the outcome it contradicts (8 as 1, 4 as 0); of 1,929 after, 1,635 and 21 (17 and 4) | `resolution_check.py --rev f57906b`; the saved pages behind seqs 3546, 4888, 12600 and 12601 were opened and their `dateModified` equals the quoted instant | ✓ new |
+| 6 | No forecast has two resolutions; "The kernel admits no second resolution" | a count over the log; `transcripts/COUNSEL-OPEN.md`, row 14 | ✓ |
+| 6 | With the 12 corrected, classes 1 and 2 still cross against the pooled base rate ($2.076 \times 10^4$, $1.618 \times 10^4$) and no class exceeds 1 against the base rate per dataset (0.999, 0.9997, 1, 1, 1) | a scratch checkout of jack at `e580b64` whose `log.jsonl` is `resolution_check.py --rev e580b64 --flip 7809`, read by `block_on_log.py` without `--rev`; the same script in that tree on the unaltered log prints the paper's figures | ✓ result unchanged |
+| 4.4 | CI's replay pin now checks five rows across two tables; the paper's "three of the table's 706 rows" is the observation | `pins/replay.py` at `f57906b` and at `e580b64` | ✓ dated "At the observation" |
+| 1 | C2b's window has not opened | no `push` opening one; the re-cut | ✓ reworded from "the next part has not begun" |
+
+Also checked on 25 December: the Lean project builds (`lake build`, 6,139 jobs, Lean and Mathlib at `v4.37.0-rc1`), and `#print axioms` on the 14 theorems of `lean/README.md` gives `propext`, `Classical.choice` and `Quot.sound` only.
+
+Not checked: the 366 freshness resolutions by seq 7809 whose evidence is a bare hash; whether the page itself was right in the 12; the split of the 3,870 events by stream; whether counsel made the acts re-run and did not commit it. The corrected text of draft 36 has had no cold read of its own.
