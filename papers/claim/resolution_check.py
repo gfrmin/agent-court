@@ -6,7 +6,8 @@ Usage, from any checkout of renavondata/jack:
 A freshness forecast claims that a dataset's public page, fetched after the window, "shows a
 last-updated instant at or after" the window's start. Most resolutions quote that instant in
 their evidence ("<dataset> last updated <instant> ... against window ..."). For each of those,
-this compares the quoted instant with the start of the forecast's own window, and lists the
+this compares the quoted instant with the instant the claim's own words name ("at or after
+<instant>"; in 18 later forecasts that differs from the window in the forecast's arguments), and lists the
 resolutions whose entered outcome is not the one the quoted instant gives. A resolution whose
 evidence quotes no instant (a bare hash) cannot be checked this way and is counted apart.
 
@@ -34,8 +35,9 @@ def instant(s):
     d = dt.datetime.fromisoformat(s[:-1] + "+00:00" if s.endswith("Z") else s)
     return d if d.tzinfo else d.replace(tzinfo=dt.timezone.utc)
 
+CLAIMED = re.compile(r"at or after (\d{4}-\d\d-\d\dT[\d:]+Z)")
 QUOTED = re.compile(r"last updated (\d{4}-\d\d-\d\d[T ][\d:.]+(?:[+-]\d\d:\d\d|Z)?)")
-total, bare, wrong, listed = collections.Counter(), collections.Counter(), collections.Counter(), []
+total, bare, wrong, differ, listed = collections.Counter(), collections.Counter(), collections.Counter(), collections.Counter(), []
 for seq, e in enumerate(log):
     if e["type"] != "resolution":
         continue
@@ -49,9 +51,11 @@ for seq, e in enumerate(log):
     if not m:
         bare[when] += 1
         continue
-    if int(instant(m.group(1)) >= instant(a["window_utc"][0])) != e["body"]["outcome"]:
+    start = CLAIMED.search(f["claim"]).group(1)
+    differ[when] += start != a["window_utc"][0]
+    if int(instant(m.group(1)) >= instant(start)) != e["body"]["outcome"]:
         wrong[when, e["body"]["outcome"]] += 1
-        listed.append((seq, a["dataset"], m.group(1), a["window_utc"][0], e["body"]["outcome"]))
+        listed.append((seq, a["dataset"], m.group(1), start, e["body"]["outcome"]))
 
 if FLIP:
     cut = int(FLIP)
@@ -66,6 +70,7 @@ else:
     for when in ("by", "after"):
         print(f"{when} seq {SEQ}: freshness resolutions {total[when]}; quoting an instant {total[when] - bare[when]}; "
               f"outcome against the quoted instant {wrong[when, 1] + wrong[when, 0]} "
-              f"(entered 1: {wrong[when, 1]}; entered 0: {wrong[when, 0]})")
+              f"(entered 1: {wrong[when, 1]}; entered 0: {wrong[when, 0]}); "
+              f"claims naming another instant than their arguments' window: {differ[when]}")
     for row in listed:
         print(*row)

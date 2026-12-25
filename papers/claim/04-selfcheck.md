@@ -420,7 +420,7 @@ Cold read 22 (`openai/gpt-6-astra`, runner #2194) read the change from draft 34 
 | 6 | "about thirteen hours" between the two pushes | seq 11764 at 2026-12-18T16:31:23Z; seq 11836 at 2026-12-19T05:33:55Z | ✓ 13 h 2 min |
 | 5.2 | "Nothing yet compares the body a run fetched with `main`'s"; every job on the host can read every party key | `transcripts/RECUT-C2-20261206.md`, "What L1 cannot show of rule 1" | ✓ verbatim; the second paraphrased |
 | 5.2 | The shell prints the hashes "and nothing yet compares them with `main`'s" | `transcripts/L1A-20261208-herald.md`, "Install, and when it is in" | ✓ verbatim |
-| 6, 2 | Of 2,860 freshness resolutions by seq 7809, 2,494 quote an instant and 12 enter the outcome it contradicts (8 as 1, 4 as 0); of 1,929 after, 1,635 and 21 (17 and 4) | `resolution_check.py --rev f57906b`; the saved pages behind seqs 3546, 4888, 12600 and 12601 were opened and their `dateModified` equals the quoted instant | ✓ new |
+| 6, 2 | Of 2,860 freshness resolutions by seq 7809, 2,494 quote an instant and 12 enter the outcome it contradicts (8 as 1, 4 as 0); of 1,929 after, 1,635 and 30 (24 and 6) | `resolution_check.py --rev f57906b`, which tests the instant the claim's words name. For each of the 12 the page at the cited path was opened at `f57906b`: its `dateModified` equals the quoted instant in all 12, and its SHA-256 equals the cited one in four (seqs 3277, 3546, 3547, 3548) | ✓ new; corrected after cold read 23, below |
 | 6 | No forecast has two resolutions; "The kernel admits no second resolution" | a count over the log; `transcripts/COUNSEL-OPEN.md`, row 14 | ✓ |
 | 6 | With the 12 corrected, classes 1 and 2 still cross against the pooled base rate ($2.076 \times 10^4$, $1.618 \times 10^4$) and no class exceeds 1 against the base rate per dataset (0.999, 0.9997, 1, 1, 1) | a scratch checkout of jack at `e580b64` whose `log.jsonl` is `resolution_check.py --rev e580b64 --flip 7809`, read by `block_on_log.py` without `--rev`; the same script in that tree on the unaltered log prints the paper's figures | ✓ result unchanged |
 | 4.4 | CI's replay pin now checks five rows across two tables; the paper's "three of the table's 706 rows" is the observation | `pins/replay.py` at `f57906b` and at `e580b64` | ✓ dated "At the observation" |
@@ -428,4 +428,13 @@ Cold read 22 (`openai/gpt-6-astra`, runner #2194) read the change from draft 34 
 
 Also checked on 25 December: the Lean project builds (`lake build`, 6,139 jobs, Lean and Mathlib at `v4.37.0-rc1`), and `#print axioms` on the 14 theorems of `lean/README.md` gives `propext`, `Classical.choice` and `Quot.sound` only.
 
-Not checked: the 366 freshness resolutions by seq 7809 whose evidence is a bare hash; whether the page itself was right in the 12; the split of the 3,870 events by stream; whether counsel made the acts re-run and did not commit it. The corrected text of draft 36 has had no cold read of its own.
+Not checked: the 366 freshness resolutions by seq 7809 whose evidence is a bare hash; whether the page itself was right in the 12; the split of the 3,870 events by stream; whether counsel made the acts re-run and did not commit it. 
+Cold read 23 (`openai/gpt-6-astra`, runner #2196) then read the change from draft 35 to draft 36. It found findings 1 to 7 resolved and reproduced every figure, the sensitivity run included. On finding 8 it asked for a correction, taken before draft 36 was merged:
+
+| § | Claim | Source | Result |
+|---|---|---|---|
+| 6 | The check must test the claim's own words, not `args.window_utc`: 18 forecasts after seq 7809 name another instant in their claim (forecast 8105 says 1 November, its arguments 26 November). So tested, 30 later resolutions contradict their quotation (24 as 1, six as 0), not 21; the 12 by seq 7809 are unchanged, since no claim by then differs from its arguments | `resolution_check.py --rev f57906b` as corrected; the reader's own count, 30, 24 and six | ✓ corrected |
+| 6 | One forecast is typed `world.renavone` and is not counted | seq 7675, resolved at seq 7743 | ✓ stated |
+| 6 | The check is of quotations, not of authenticated pages | the row above on hashes | ✓ stated |
+
+Not checked: why eight saved pages no longer match their cited hash (a later fetch written to the same path is one reading; it was not traced). The sentences added after cold read 23 have had no cold read of their own.
