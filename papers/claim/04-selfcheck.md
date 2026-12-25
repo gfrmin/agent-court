@@ -360,3 +360,45 @@
 | 4.4, 7 | Records that depended on a replaced evaluator no longer feed a node's utility; they are kept in case a cycle reinstalls the old evaluator, and are used to form the adversarial pool | A. Iacob's email to the author of 18 December 2026, in answer to the author's question of 13 December whether "discards" was right | ✓ corrected; drafts to 33 said the records were discarded, following v3's "selective erasure" |
 | 4.4 | The contrast with Proposition 6 holds: both keep a record with the evaluator that made it (6(b)), but in RQGM a record stops counting once its evaluator is replaced and the successor is not asked to reproduce it, where the specification requires the successor to reproduce unmarked outputs (6(a)) | Proposition 6; SPEC §10 | ✓ sharpened |
 | 7 | "re-estimates past utilities" removed: the answer says what happens to the old records, not how utilities are recomputed | the same email | ✓ restated |
+
+## Round 27 (25 December, draft 35: the record since the observation)
+
+*The sources were `renavondata/jack` at `origin/main` `f57906bd3` (log to seq 12624, 2026-12-24T06:51:18Z) and at `87d9199` (the commit of C2a's promotion, log to seq 10624). No figure of rounds 1–26 was recomputed; each stays at seq 7809.*
+
+| § | Claim | Source | Result |
+|---|---|---|---|
+| 6 | The log runs to seq 12624 on 24 December | last line of `log.jsonl` at `f57906bd3` | ✓ |
+| 6, Table 2 | C2a's third window opened by the operator's push at seq 10555 (2026-12-05T10:50:19Z); `promote C2a` is seq 10624 (2026-12-06T08:57:19Z), 22 hours and 7 minutes later | log, seqs 10555 and 10624 | ✓ |
+| 6, 4.4 | The evaluator in force reads every criterion met and the promotion lawful | `python3 -B judge/status.py --subject C2a --as-of 2026-12-06T08:57:19Z --run … --runs … --acts …` with the three `transcripts/evidence/promote-10624-*` files, run in a clone at `87d9199` on 25 December: criteria 1–7 `met`, last line `promote C2a: lawful`, exit status 0 | ✓ |
+| 4.4 | C2a's is the first promotion after the installing push (seq 7281) | log: `promote` decisions are seqs 188, 337 and 10624 only | ✓ |
+| 6, Table 2 | The value wealth at the promotion is over 3,870 events, 12 of them inside the third window | the same run: `over 3870 events; window events 12` | ✓ |
+| 6 | The value code is unchanged between the observation and the promotion | `git diff e580b64 87d9199 -- judge/value.py judge/entries.py` prints nothing | ✓ |
+| 6 | The third brief "promotes C2a on no better evidence than the second brief would have" | `transcripts/BRIEF-C2a-3-draft.md` at `87d9199`, line 283, under "What these criteria are worth" | ✓ verbatim |
+| 6 | The operator granted the re-ordering of what remains of C2 on 7 December; it puts the hands first and replaces the step that had C2b begin next | seq 10670; `transcripts/RECUT-C2-20261206.md` §§2–3 | ✓ |
+| 6 | He amended that order on 14 and 15 December | grants at seqs 11361 (`RECUT-C2-AMEND-20261208.md`) and 11447 (`RECUT-C2-reversible-20261215.md`) | ✓ |
+| 6 | The first piece was installed on 15 December | seq 11454, a `fix`: "installed L1a's shell" | ✓ |
+| 6, abstract, Table 2 | No `promote` follows seq 10624; the election has not been run | log at seq 12624: no later `decision` of kind `promote`; no forecast whose type or kind is `election.invite` (the two lines holding that string are a roadmap forecast, seq 2562, and a resolution's evidence, seq 9778) | ✓ |
+| 5.1 | No `key` entry follows seq 7809, so "no key has followed from a promotion" still holds | log at seq 12624: 19 `key` entries, as at seq 7809 | ✓ |
+| 5.2 | "No judge reads that repository"; C1 "was promoted at seq 337 with its hands outside C0's law" | `transcripts/NOTE-20261206-hands-under-the-law.md`, §2; its head says it binds nothing | ✓ verbatim |
+| 5.2 | The `runner` row of the enforcement map reads "no party acts except through entries" and `hand: sessions`, at the observation and now | `tools/enforcement.json` at `e580b64`, `87d9199` and `f57906bd3` | ✓ |
+| abstract, 1, 5.1, 8, 9 | "twice on sequential tests": C1 at C1b on liveness (seq 337), C2a on value and continued liveness (seq 10624) | Table 2; the run above, criteria 5 and 6 | ✓ restated; drafts to 34 said once, which was right at seq 7809 |
+| 8 | "six weeks, to 25 November" | genesis 14 October to the observation | ✓ dated |
+
+After an independent read of the change (a fresh session given the diff, the sources and a hostile brief; it found every seq, date, count and quotation right, and eleven faults of characterisation or omission, all taken):
+
+| § | Claim | Source | Result |
+|---|---|---|---|
+| 6, 9 | The pieces come in with no window: "These pieces have no promotion, no veto and no acts table. His grant and his install are the gates."; "Nothing in the yes closes C2, which is still promoted at a window." | `transcripts/RULING-20261206-pieces.md`, H3 and H4, at `f57906b` | ✓ verbatim; added, the first version of this round omitted it |
+| 1 | "done this once, for C1"; the second promotion closed a part and no next window has followed | no `push` opening a window on C2a's promotion; the re-cut replaces the step that had C2b next | ✓ corrected from "twice" |
+| 5.1 | Four promotions (C0 by tag; `promote` at seqs 188, 337, 10624), two on sequential tests | log; Table 2 | ✓ corrected from "three" |
+| 5.1, Table 2 | C2a's liveness wealth is counted from within C2a's first window, not carried from C1b's 25.5 | `judge/status.py` at `87d9199`, `assess_value`: `score_items` starts at 1 over items after the attack gate, 2026-11-03T00:36:09Z in the cited run | ✓ reworded |
+| 6 | The promotion's statistic is not Proposition 3's process; the block form, to seq 7809, supports an advantage over the pooled base rate only | §4.3; §6's recomputation | ✓ reworded; the first version said "not evidence of value in the sense of Proposition 3", which claimed more |
+| 5.2 | The merging workflow's code is now in the judged tree; the map's row is unchanged | `tools/runner/herald.sh` and `tools/runner/workflows/herald.yml` at `f57906b`, absent at `87d9199`; seq 11454 | ✓ dated; the first version described 6 December's state as the present |
+| 5.2 | The note is by the operator's advisory model session, which holds no key | the note's first line | ✓ added |
+| 6 | 14 December amended the re-cut's text and left "The order: L1 first"; 15 December changed the sequence: "L1a comes first. Then the lane's pace, the host work and the hkjc stream, side by side. Then L1b to L1e." | `RECUT-C2-AMEND-20261208.md` §3; `RECUT-C2-reversible-20261215.md` §4 | ✓ reworded |
+| 6, Table 2 | "no election of proposers has been held": the mixture's weights are computed, nothing is decided by them | `tools/enforcement.json`, row `elections`: "hand: no witness yet; C2", at `f57906b` | ✓ reworded from "the election has not been run" |
+| 6 | Six of the window's 24 forecasts were unresolved past their dates at the promotion; not a criterion | the run: `J7: 6 of 24 window forecasts unresolved past resolves_by` | ✓ added |
+
+Noted and not taken into the text: four pushes to the trusted base on 15–19 December (seqs 11466, 11576, 11764, 11836) changed the judge and raised the counted-line cap; no unchanged sentence of the paper is made false by them.
+
+Not checked here: the block-form test was not re-run past seq 7809, and the paper says so. The author's book reports three points against the promotion's evidence (the instant of the attack gate, the hours the acts table covers, and where the crossing came from) [gfrmin/agent-court, chapter 13 §13.5]; only the third is taken into this paper, from the run above.

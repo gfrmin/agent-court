@@ -279,7 +279,7 @@ doc = preamble + r"""
 """ + abstract_tex + r"""
 \end{abstract}
 
-{\renewcommand{\thefootnote}{}\footnotetext{Facts about the reference implementation carry their check in square brackets: \rec{seq $n$} is an entry of the signed log \texttt{log.jsonl} of \texttt{renavondata/jack}; \rec{CHARTER}, \rec{SPEC} and \rec{REPORT} are files of that repository at commit \texttt{e580b64}. Citations of \citet{freeman2026} refer to \texttt{gfrmin/agent-court} at commit \texttt{007a007}.}}
+{\renewcommand{\thefootnote}{}\footnotetext{Facts about the reference implementation carry their check in square brackets: \rec{seq $n$} is an entry of the signed log \texttt{log.jsonl} of \texttt{renavondata/jack}; \rec{CHARTER}, \rec{SPEC} and \rec{REPORT} are files of that repository at commit \texttt{e580b64}. The implementation's figures are those of the record as observed at \rec{seq 7809}, on 25 November 2026; \S6 says what the log has added since, to \rec{seq 12624} on 24 December. Citations of \citet{freeman2026} refer to \texttt{gfrmin/agent-court} at commit \texttt{007a007}.}}
 
 """ + tex + "\n" + bibliography + "\n\\end{document}\n"
 (outdir / "paper.tex").write_text(doc, encoding="utf-8")
