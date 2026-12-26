@@ -438,3 +438,16 @@ Cold read 23 (`openai/gpt-6-astra`, runner #2196) then read the change from draf
 | 6 | The check is of quotations, not of authenticated pages | the row above on hashes | ✓ stated |
 
 Not checked: why eight saved pages no longer match their cited hash (a later fetch written to the same path is one reading; it was not traced). The sentences added after cold read 23 have had no cold read of their own.
+
+## Round 29 (26 December, draft 37)
+
+Draft 37 removes the one citation of a private email. §4.4 and §7 now say of the Red Queen Gödel Machine only what both the published paper and its author's email support, and cite the published paper alone.
+
+| § | Claim | Source | Result |
+|---|---|---|---|
+| 4.4, 7 | On replacing an evaluator, the utility records that depended on it no longer feed a node's utility; the new evaluator is not asked to reproduce them | arXiv 2606.26294 v3, §3.2 and App. F ("selective erasure"; rounds 3 and 6 above) | ✓ |
+| 4.4, 7 | The same statement is consistent with A. Iacob's email of 18 December (round 26), which adds that the records are kept for a cycle and used to form the adversarial pool | the email | ✓ consistent; the added detail is no longer stated, so the email is no longer cited |
+| 4.4 | Removed: "Like Proposition 6(b), this keeps each record with the evaluator that made it" | it rested on the email's detail alone | removed |
+
+No sentence now says the records are discarded or erased, and none says they are kept. No other text is changed. This round had no cold read.
+
