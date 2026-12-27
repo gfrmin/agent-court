@@ -7,3 +7,4 @@ Work started from the page "A Court for Agents: big bets" (27 December 2026) at 
 - `03-fail-together/`: how many agents fail the same job at once, forecast for systems and jobs never seen; and the finding that hard jobs explain almost all of it.
 - `04-contract-court/`: a panel of AI judges that forecasts how a court will rule on a contract clause, tested on 20 real rulings issued after the models' training cut-off.
 - `06-every-number/`: checks every number in a report against the sources it cites, with a script that verifies each quoted source word; measured on two real government reports.
+- `09-trust-arena/`: a simulation of trust rules for an autonomous trading agent (ARIA Scaling Trust Arena), showing when the court's betting test beats simple rules and when it does not.
