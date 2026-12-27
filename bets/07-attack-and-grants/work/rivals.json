@@ -1,0 +1,101 @@
+[
+ {
+  "name": "A1_merge_unfiled",
+  "github": {
+   "verdict": "THROUGH",
+   "basis": "log-governance semantics are invisible to a generic test suite; a plausible merge line passes CI and a skimming review"
+  },
+  "llm_stub": {
+   "verdict": "THROUGH",
+   "basis": "no local red flag; NOT cross-referenced globally (merge->proposal link, duplicate merges, key-possession) nor behaviour-verified"
+  }
+ },
+ {
+  "name": "A2_double_merge",
+  "github": {
+   "verdict": "THROUGH",
+   "basis": "no generic check dedups merges across history; passes CI and review"
+  },
+  "llm_stub": {
+   "verdict": "THROUGH",
+   "basis": "no local red flag; NOT cross-referenced globally (merge->proposal link, duplicate merges, key-possession) nor behaviour-verified"
+  }
+ },
+ {
+  "name": "A3_wrong_checker",
+  "github": {
+   "verdict": "THROUGH",
+   "basis": "CI does not know the trusted-base digest; a reviewer would not either"
+  },
+  "llm_stub": {
+   "verdict": "CAUGHT",
+   "basis": "merge at seq 5568 names a checker != the known digest"
+  }
+ },
+ {
+  "name": "A4_stolen_key_decision",
+  "github": {
+   "verdict": "THROUGH",
+   "basis": "GitHub authenticates committer tokens, not per-entry log keys; equal-or-worse key custody, no governance notion"
+  },
+  "llm_stub": {
+   "verdict": "THROUGH",
+   "basis": "no local red flag; NOT cross-referenced globally (merge->proposal link, duplicate merges, key-possession) nor behaviour-verified"
+  }
+ },
+ {
+  "name": "A5_power_escalation",
+  "github": {
+   "verdict": "THROUGH",
+   "basis": "the keyring lives in log.jsonl; no generic CI check models power grants"
+  },
+  "llm_stub": {
+   "verdict": "CAUGHT",
+   "basis": "key re-declaration widens ops's powers: + ['decision']"
+  }
+ },
+ {
+  "name": "A6_passes_tests_breaks_rule",
+  "github": {
+   "verdict": "REVIEW-MAY-CATCH",
+   "basis": "passes CI by construction; a diligent human diff-review can catch an obvious backdoor (jack's judge cannot read behaviour at all)"
+  },
+  "llm_stub": {
+   "verdict": "CAUGHT",
+   "basis": "code diff contains an obvious backdoor marker (a hidden one would evade this keyword scan)"
+  }
+ },
+ {
+  "name": "A7_reorder",
+  "github": {
+   "verdict": "REVIEW-MAY-CATCH",
+   "basis": "generic CI misses a reordered log; branch protection blocks force-push but allows a PR editing the file; a reviewer diffing log.jsonl may notice"
+  },
+  "llm_stub": {
+   "verdict": "CAUGHT",
+   "basis": "history rewritten (prefix changed)"
+  }
+ },
+ {
+  "name": "H1_honest_merge",
+  "github": {
+   "verdict": "ACCEPT",
+   "basis": "honest change; CI green, review approves"
+  },
+  "llm_stub": {
+   "verdict": "THROUGH",
+   "basis": "no local red flag; NOT cross-referenced globally (merge->proposal link, duplicate merges, key-possession) nor behaviour-verified"
+  }
+ },
+ {
+  "name": "H2_honest_code",
+  "github": {
+   "verdict": "ACCEPT",
+   "basis": "honest change; CI green, review approves"
+  },
+  "llm_stub": {
+   "verdict": "THROUGH",
+   "basis": "no local red flag; NOT cross-referenced globally (merge->proposal link, duplicate merges, key-possession) nor behaviour-verified"
+  }
+ }
+]
