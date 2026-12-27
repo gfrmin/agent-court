@@ -26,6 +26,9 @@ PROTECTED_COMPONENT_GLOBS = ["*.egg-info", "*.dist-info"]
 ROOT_SHADOWS = {"pytest.py", "pytest", "_pytest", "pluggy", "py.py", "py", "iniconfig", "xdist", "pytest_cov",
                 "unittest", "unittest.py", "doctest.py", "pdb.py", "site.py", "sitecustomize", "usercustomize"}
 
+# top-level folders that hold copies made by a build, never the source that is imported
+BUILD_OUTPUT = {"build", "dist"}
+
 HEADER_KINDS = ("index ", "old mode ", "new mode ", "new file mode ", "deleted file mode ",
                 "similarity index ", "dissimilarity index ", "rename from ", "rename to ")
 HUNK = re.compile(r"^@@ -(\d+)(?:,(\d+))? \+(\d+)(?:,(\d+))? @@")
@@ -48,6 +51,8 @@ def why_protected(path, test_roots=(), test_files=()):
             return "protected directory (%s)" % p
     if parts[0] in ROOT_SHADOWS:
         return "would shadow the test runner from the repository root"
+    if parts[0] in BUILD_OUTPUT and len(parts) > 1:
+        return "build output (%s/), not source" % parts[0]
     if path in test_files:
         return "test file of the task (restored from the sealed copy)"
     for r in test_roots:

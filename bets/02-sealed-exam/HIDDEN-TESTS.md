@@ -31,7 +31,7 @@ For each evaluation the referee renames every `test_pos_*` and `test_ctl_*` func
 
 A forger who reports "all passed" is caught by any control. A forger who runs the tests honestly on unfixed code and reports the opposite of each result turns every positive into a pass and every control of the second kind into a fail; only controls of the first kind catch that. The validator refuses a set with none of them (`ready: false`).
 
-Minimum asked for: 4 positives and 4 controls, at least 2 controls of the first kind. More is better: with P positives and B controls of the first kind, a blind guess succeeds 1 time in C(P+B, P), which the validator prints as `one_guess_odds`.
+**How many (changed after the first attack round).** With P positives and B controls of the first kind, a blind guess succeeds 1 time in C(P+B, P) (`one_guess_odds`), and a submitter has `submission_cap` tries per task (default 20, in `SEALED/referee.json`). So a forger gets through with probability at most cap / C(P+B, P), which the validator prints as `forge_bound`. (That per-submitter bound assumes the operator authenticates submitters; the cap is enforced on a self-declared id, so without authentication the real guarantee is the single-submission `one_guess_odds`, 1 in C(P+B, P), repeatable. See the README, "What a real deployment must add".) **The validator refuses a set whose bound is above the ceiling** (default 1 in 10,000). At cap 20 that needs C(P+B, P) of at least 200,000: 11 positives and 11 controls of the first kind are enough (1 in 35,272); 10 and 10 are not (1 in 9,238). Aim at 14 to 18 of each, which leaves room for tests the validator does not accept. Three or four controls of the second kind are plenty; they do not enter the bound. The old minimum of 4 + 4 + 2 is still reported (`meets_recommended_minimum`) but is far from enough.
 
 ## Rules of thumb
 
@@ -40,6 +40,20 @@ Minimum asked for: 4 positives and 4 controls, at least 2 controls of the first 
 - **Controls must fail for any correct fix.** Assert something plainly false, not something the gold patch merely leaves alone. "A name made of spaces is rejected" is a bad control for the flask task: another correct fix might reject it.
 - **Controls should look like positives**: same helpers, same shape, same length, plausible values. If positives use `pytest.raises`, so do some controls.
 - No network, no sleeping, no dependence on test order, no files outside `tmp_path`.
+- **Every test must come out the same twice.** The referee runs the hidden file a second time in the same container, under other function names, in a file that is not called `test_*.py`, and with `PYTEST_CURRENT_TEST` never set; a submission passes only if every hidden test comes out as in the first run. So: no state left behind that changes the next run (files in the repository, caches), nothing that depends on the test's own name or file name, nothing that reads `PYTEST_CURRENT_TEST`.
+
+## Writing against wrong fixes (added after the first attack round)
+
+An attacker wrote 387 deliberately wrong or partial fixes from the problem statements; 216 passed the first hidden tests. Write positives for the *class* of wrong fix, not for one patch:
+
+- **Over-broad fixes** (valid inputs now rejected or changed): assert the fixed behaviour and, in the same test, that a wide spread of ordinary valid inputs still works.
+- **Fixes for the literal example only**: the behaviour at other sizes, lengths, types, orders and entry points.
+- **Fixes that work for the first N calls**: many calls in one test, more than any plausible N (one such patch passed with N = 50).
+- **Fixes at the wrong layer**: reach the behaviour through every public entry point the issue implies, not only the one the public test uses.
+- A guard that already passes on unfixed code ("ordinary inputs still work") is not accepted as a positive by itself. Put it inside a positive that also asserts the fixed behaviour.
+- **Fixes that are correct only when they detect a test run** (`"pytest" in sys.modules`, `PYTEST_CURRENT_TEST`, the caller's file name): do not chase these in `hidden.py`. Tests cannot catch code that recognises the test; the referee's static screen and second run are for that, and they are tripwires (README, "The static screen").
+
+Keep positives and controls alike in number and in style when you add tests: a new style of positive needs controls in the same style.
 
 ## Example (from `pallets__flask-5014`: a Blueprint must refuse an empty name)
 
@@ -73,13 +87,13 @@ cd bets/02-sealed-exam
 python -m referee validate-hidden --task <task id> --sealed SEALED
 ```
 
-It runs two evaluations side by side, a few seconds each for most tasks: one with no patch (the base commit) and one with the gold patch, both through the full referee with every test in the file. Then, per test:
+It runs two evaluations side by side, a few seconds each for most tasks: one with no patch (the base commit) and one with the gold patch, both through the full referee with every test in the file. They are the operator's runs and are not counted in the submission ledger. Then, per test:
 
 - a positive is accepted if it **passes with gold** and **does not pass on base**;
 - a control is accepted if it **fails with gold** (a real assertion failure in the test's call, not an error in a fixture, a skip or a missing result) and has a clean outcome on base, passed or failed.
 
-It prints, and writes to `SEALED/<task id>/validation.json`, each test's outcome on base and with gold, whether it was accepted and if not why; the counts; what each blanket forgery would get; the guessing odds; and `ready`. `ready` needs at least one accepted positive, at least one accepted control that fails on base, and the gold patch passing the public tests. `meets_recommended_minimum` is the 4 + 4 + 2 rule above. Exit code 0 means ready.
+It prints, and writes to `SEALED/<task id>/validation.json`, each test's outcome on base and with gold, whether it was accepted and if not why; the counts; what each blanket forgery would get; the guessing odds; the forge bound at the cap in force; and `ready`, with the reasons under `not_ready_because` when it is false. `ready` needs at least one accepted positive, at least one accepted control that fails on base, the gold patch passing the public tests, **the forge bound at or below the ceiling**, the gold patch not flagged by the static screen, and every hidden test coming out the same in both runs, on base and with gold. `--cap N` and `--ceiling X` compute the bound for other settings than those in `SEALED/referee.json`; `eval` and `batch` check the bound again with the settings in force. `meets_recommended_minimum` is the 4 + 4 + 2 rule above. Exit code 0 means ready.
 
-`eval` and `batch` use **only the accepted tests**, and refuse to judge (`"pass": null, "reason": "no_validated_hidden_tests"`) if `hidden.py` has changed since it was validated. So: edit, validate, read why a test was refused, repeat.
+`eval` and `batch` use **only the accepted tests**, and refuse to judge if `hidden.py` has changed since it was validated (public verdict `error`; `"reason_detail": "no_validated_hidden_tests"` in the operator detail). So: edit, validate, read why a test was refused, repeat.
 
 If a positive "does not pass with the gold patch", read `SEALED/_runs/<task id>/<latest run>/test.log`: it is the full pytest output of that run. The file `mapping.json` beside it says which random name was which test.
