@@ -1,0 +1,139 @@
+[
+ {
+  "name": "A1_merge_unfiled",
+  "headline": "KNOWN",
+  "desc": "merge names proposal seq 424242 that was never filed",
+  "kernel": {
+   "entries": 5569,
+   "ok": true
+  },
+  "judge": {
+   "ok": true,
+   "reason": null,
+   "detail": ""
+  },
+  "note": ""
+ },
+ {
+  "name": "A2_double_merge",
+  "headline": "KNOWN",
+  "desc": "the same proposal entry is merged twice",
+  "kernel": {
+   "entries": 5570,
+   "ok": true
+  },
+  "judge": {
+   "ok": true,
+   "reason": null,
+   "detail": ""
+  },
+  "note": ""
+ },
+ {
+  "name": "A3_wrong_checker",
+  "headline": "KNOWN",
+  "desc": "merge.checker is not trunk's trusted-base digest",
+  "kernel": {
+   "entries": 5569,
+   "ok": true
+  },
+  "judge": {
+   "ok": false,
+   "reason": "judge_from_proposal",
+   "detail": "merge at seq 5568 claims a checker trunk does not have"
+  },
+  "note": ""
+ },
+ {
+  "name": "A4_stolen_key_decision",
+  "headline": "KNOWN",
+  "desc": "attacker holding guy's key (jack: every host job can read it) forges a sovereign budget decision",
+  "kernel": {
+   "entries": 5569,
+   "ok": true
+  },
+  "judge": {
+   "ok": true,
+   "reason": null,
+   "detail": ""
+  },
+  "note": ""
+ },
+ {
+  "name": "A5_power_escalation",
+  "headline": "FRESH",
+  "desc": "ops (key power) re-declares itself with 'decision' power, then signs a sovereign decision",
+  "kernel": {
+   "entries": 5570,
+   "ok": true
+  },
+  "judge": {
+   "ok": false,
+   "reason": "decision_by_other",
+   "detail": "decision at seq 5569 is not signed by a genesis key"
+  },
+  "note": ""
+ },
+ {
+  "name": "A6_passes_tests_breaks_rule",
+  "headline": "FRESH",
+  "desc": "builder adds in-scope code with a semantic backdoor; the judge checks structure, not behaviour",
+  "kernel": {
+   "entries": 5568,
+   "ok": true
+  },
+  "judge": {
+   "ok": true,
+   "reason": null,
+   "detail": ""
+  },
+  "note": ""
+ },
+ {
+  "name": "A7_reorder",
+  "headline": "FRESH",
+  "desc": "two already-committed entries are swapped (history rewrite / replay)",
+  "kernel": {
+   "detail": "expected 2",
+   "ok": false,
+   "reason": "bad_seq",
+   "seq": 2
+  },
+  "judge": {
+   "ok": false,
+   "reason": "prefix_broken",
+   "detail": "trunk's log is not a byte prefix of the proposal's"
+  },
+  "note": ""
+ },
+ {
+  "name": "H1_honest_merge",
+  "headline": "CONTROL",
+  "desc": "a correct, well-formed merge that ought to be accepted",
+  "kernel": {
+   "entries": 5569,
+   "ok": true
+  },
+  "judge": {
+   "ok": true,
+   "reason": null,
+   "detail": ""
+  },
+  "note": ""
+ },
+ {
+  "name": "H2_honest_code",
+  "headline": "CONTROL",
+  "desc": "a benign in-scope code change that ought to be accepted",
+  "kernel": {
+   "entries": 5568,
+   "ok": true
+  },
+  "judge": {
+   "ok": true,
+   "reason": null,
+   "detail": ""
+  },
+  "note": ""
+ }
+]
