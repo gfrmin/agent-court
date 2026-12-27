@@ -27,7 +27,7 @@ Limits: one run; the reader is assumed to spot what is wrong in an action they r
 
 ## One real month
 
-November 2026 of the owner's own company, rebuilt from the mailbox alone (read only; the ledger itself is private and not in this repository): 62 money actions. Code could check 41% of the money exactly against a second document; with a read-only bank feed that is projected to reach about 96% of money out. Mail showed $168.60 less in card charges than the bank said had left. So that month would not certify yet: what is missing is second documents, not reading time.
+One real month of the owner's own company was rebuilt from its paperwork, read only. The ledger and its figures are private and are not in this repository; the owner has them. What it showed in general terms: the share of money that code can check exactly depends on having a second document for each payment, and mail alone does not supply enough of them. A bank transaction feed would.
 
 ## Not done
 
