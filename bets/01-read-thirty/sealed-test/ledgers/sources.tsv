@@ -1,0 +1,352 @@
+slug	department	month	url	found_via
+cabinet-office-2021-02	Cabinet Office	2021-02	https://assets.publishing.service.gov.uk/media/6059d7c1e90e0724c0df4676/Annex-A-Expenditure-Over-25000-Feb-2021-CSV.csv	websearch
+cabinet-office-2022-10	Cabinet Office	2022-10	https://assets.publishing.service.gov.uk/media/65095fe922a783001343e83b/Expenditure-over-25000-October-2022.xlsx-Sheet1.csv	websearch
+cabinet-office-2023-01	Cabinet Office	2023-01	https://assets.publishing.service.gov.uk/media/6422fce62fa848000cec0db4/Expenditure-Over-25000-JANUARY-2023.csv	websearch
+cabinet-office-2024-09	Cabinet Office	2024-09	https://assets.publishing.service.gov.uk/media/671bb1651037a76fc9903e54/Expenditure_Over__25_000_-_September_2024.csv	websearch
+cabinet-office-2024-10	Cabinet Office	2024-10	https://assets.publishing.service.gov.uk/media/6740858553373262c0d825fe/Expenditure_Over__25_000_-_October_2024.csv	websearch
+cabinet-office-2025-03	Cabinet Office	2025-03	https://assets.publishing.service.gov.uk/media/682212f3ced319d02c906137/Expenditure_Over__25_000_-_March_2025__1_.csv	websearch
+defra-2024-02	Defra	2024-02	https://assets.publishing.service.gov.uk/media/66c5c28795bd109d30d76622/Defra__25K_February_2024_rev.csv	websearch
+defra-2024-03	Defra	2024-03	https://assets.publishing.service.gov.uk/media/66c5c30929be2af083dd278e/Defra__25K_March_2024_rev.csv	websearch
+defra-2024-04	Defra	2024-04	https://assets.publishing.service.gov.uk/media/67b496c04a80c6718b55bf16/Over+_25K++April+2024.csv	websearch
+defra-2024-06	Defra	2024-06	https://assets.publishing.service.gov.uk/media/66c5be3fe5e471d6d6b18de7/Defra__25k_June_2024.csv	websearch
+defra-2024-08	Defra	2024-08	https://assets.publishing.service.gov.uk/media/66fe5cef3b919067bb482b74/Defra_Over__25K_Transparency_report_Aug_2024.csv	websearch
+defra-2024-10	Defra	2024-10	https://assets.publishing.service.gov.uk/media/674d897e07045bdb881ee1f5/Defra__25K_October_2024.csv	websearch
+defra-2024-12	Defra	2024-12	https://assets.publishing.service.gov.uk/media/679ce790a9ee53687470a350/Over++_25K++December+2024.csv	websearch
+defra-2025-02	Defra	2025-02	https://assets.publishing.service.gov.uk/media/68133561c47c2060a9121747/Defra__25k_February_2025.csv	websearch
+defra-2025-03	Defra	2025-03	https://assets.publishing.service.gov.uk/media/6825d01185c0250741b014ca/Defra_25K_March_25.csv	websearch
+desnz-2023-12	DESNZ	2023-12	https://assets.publishing.service.gov.uk/media/66a8aa4ffc8e12ac3edb06b6/DESNZ_December_2023.csv	websearch
+desnz-2024-01	DESNZ	2024-01	https://assets.publishing.service.gov.uk/media/6716294596def6d27a4c9ac6/DESNZ_-_January_2024.csv	websearch
+desnz-2024-03	DESNZ	2024-03	https://assets.publishing.service.gov.uk/media/67162a9bd100972c0f4c9acc/DESNZ_-_March_2024.csv	websearch
+desnz-2024-04	DESNZ	2024-04	https://assets.publishing.service.gov.uk/media/68133ae178c6bd18cfbba7e4/DESNZ_-_April_2024.csv	websearch
+desnz-2024-05	DESNZ	2024-05	https://assets.publishing.service.gov.uk/media/68133b5e78c6bd18cfbba7e5/DESNZ_-_May_2024.csv	websearch
+dfe-2024-12	DfE	2024-12	https://assets.publishing.service.gov.uk/media/67bc3c12ba253db298782c65/DFE_Transparency__25k_DEC24.csv	websearch
+dft-2014-11	DfT	2014-11	https://assets.publishing.service.gov.uk/media/5a7e4be840f0b62305b82152/141231_November_14_Transparency_Consolidated.csv	websearch
+dft-2015-01	DfT	2015-01	https://assets.publishing.service.gov.uk/media/5a74fc9840f0b6360e472729/150313_January_2015_Transparency_Consolidated.csv	websearch
+dft-2015-06	DfT	2015-06	https://assets.publishing.service.gov.uk/media/5a803acf40f0b62302692486/june-2015-transparency.csv	websearch
+dft-2018-01	DfT	2018-01	https://assets.publishing.service.gov.uk/media/5c45caa3ed915d38a0611a58/dft-monthly-transparency-data-january-2018.csv	websearch
+dft-2018-02	DfT	2018-02	https://assets.publishing.service.gov.uk/media/5c45cb0340f0b616fe901e40/dft-monthly-transparency-data-february-2018.csv	websearch
+dft-2018-05	DfT	2018-05	https://assets.publishing.service.gov.uk/media/5cda9e3140f0b62d7e78f210/dft-monthly-transparency-data-may-2018.csv	websearch
+dft-2022-04	DfT	2022-04	https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1085396/dft-spending-over-25000-april-2022.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2022-05	DfT	2022-05	https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1096172/May_2022.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2022-06	DfT	2022-06	https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1100451/dft-spending-over-25000-june-2022.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2022-07	DfT	2022-07	https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1138146/dft-spending-over-25000-july-2022.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2022-08	DfT	2022-08	https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1138149/dft-spending-over-25000-august-2022.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2022-09	DfT	2022-09	https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1141587/dft-spending-over-25000-september-2022.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2022-10	DfT	2022-10	https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1141588/dft-spending-over-25000-october-2022.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2022-11	DfT	2022-11	https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1145322/dft-spending-over-25000-november-2022.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2022-12	DfT	2022-12	https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1145337/dft-spending-over-25000-december-2022.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2023-01	DfT	2023-01	https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1151424/dft-spending-over-25000-for-january-2023.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2023-02	DfT	2023-02	https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1156956/dft-spending-over-25000-for-february-2023.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2023-03	DfT	2023-03	https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1165463/dft-spending-over-25000-march-2023.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2023-04	DfT	2023-04	https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1165465/dft-spending-over-25000-april-2023.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2023-05	DfT	2023-05	https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1177211/dft-spending-over-_25000-may-2023.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2023-06	DfT	2023-06	https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1182929/dft-spending-over-25000-june-2023.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2023-07	DfT	2023-07	https://assets.publishing.service.gov.uk/media/6566fc9bd6ad75000d02fc56/dft-spending-over-25000-july-23.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2023-08	DfT	2023-08	https://assets.publishing.service.gov.uk/media/65670350d6ad75000d02fc5e/dft-spending-over-25000-august-23.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2023-09	DfT	2023-09	https://assets.publishing.service.gov.uk/media/65ae4f8a75154600107b4ab0/dft-spending-over-_25000-september-2023.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2023-10	DfT	2023-10	https://assets.publishing.service.gov.uk/media/65ae8ff8fd784b000de0c682/dft-spending-over-25000-october-23.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2023-11	DfT	2023-11	https://assets.publishing.service.gov.uk/media/6644b1b5b7249a4c6e9d351d/dft-spending-over-25000-nov-23.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2023-12	DfT	2023-12	https://assets.publishing.service.gov.uk/media/6644b271ae748c43d3793bea/dft-spending-over-25000-dec-23.csv	websearch
+dft-2024-01	DfT	2024-01	https://assets.publishing.service.gov.uk/media/66e953c87f20ecc7ec3aa27b/dfts-spending-over-_25000-for-january-2024.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2024-02	DfT	2024-02	https://assets.publishing.service.gov.uk/media/66e9564bf8082e9740881c2a/dfts-spending-over-_25000-for-february-2024.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2024-03	DfT	2024-03	https://assets.publishing.service.gov.uk/media/6708ff01e84ae1fd8592f1f4/dfts-spending-over-25000-for-march-2024.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2024-04	DfT	2024-04	https://assets.publishing.service.gov.uk/media/6708ffec080bdf716392f210/dfts-spending-over-25000-for-april-2024.csv	websearch
+dft-2024-05	DfT	2024-05	https://assets.publishing.service.gov.uk/media/6740908af4f9feabf492906b/dfts-spending-over-25_000-for-may-2024.csv	websearch
+dft-2024-06	DfT	2024-06	https://assets.publishing.service.gov.uk/media/674091a702bf39539bdee87a/dfts-spending-over-25_000-for-june-2024.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2024-07	DfT	2024-07	https://assets.publishing.service.gov.uk/media/678e3ef491b710d43488f639/dfts-spending-over-25000-for-july-2024.csv	websearch
+dft-2024-08	DfT	2024-08	https://assets.publishing.service.gov.uk/media/678e3fdeaf483d80fc9bdaf8/dfts-spending-over-25000-for-august-2024.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2024-09	DfT	2024-09	https://assets.publishing.service.gov.uk/media/67b2ff70b56d8b0856c2fd32/dft-spending-over-25000-for-september-2024.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2024-10	DfT	2024-10	https://assets.publishing.service.gov.uk/media/67b300df421271d7e45f57dc/dft-spending-over-25000-for-october-2024.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2024-11	DfT	2024-11	https://assets.publishing.service.gov.uk/media/67ff6534393a986ec5cf8de1/dfts-spending-over-_25000-for-november-2024.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2024-12	DfT	2024-12	https://assets.publishing.service.gov.uk/media/67ff667db73354468d1354fd/dfts-spending-over-_25000-for-december-2024.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2025-01	DfT	2025-01	https://assets.publishing.service.gov.uk/media/684c2290df3ce2ce31e3f988/dft-spending-over-25000-january-2025.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2025-02	DfT	2025-02	https://assets.publishing.service.gov.uk/media/684c23adda3d1b49e679705b/dft-spending-over-25000-february-2025.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2025-03	DfT	2025-03	https://assets.publishing.service.gov.uk/media/687763dbcfc3756455bb6aa1/dft-spending-over-25000-march-2025.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2025-04	DfT	2025-04	https://assets.publishing.service.gov.uk/media/6877653439d0452326e28f1a/dft-spending-over-25000-april-2025.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2025-05	DfT	2025-05	https://assets.publishing.service.gov.uk/media/687794e62bad77c3dae4dc68/dft-spending-over-25000-may-2025.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2025-06	DfT	2025-06	https://assets.publishing.service.gov.uk/media/68f9f8c035dbb2bcedb5f903/dft-spending-24k-jun-25.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2025-07	DfT	2025-07	https://assets.publishing.service.gov.uk/media/68f9f98dc18f97edd2b636e4/dft-spending-25k-jul-25.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2025-08	DfT	2025-08	https://assets.publishing.service.gov.uk/media/696f68815b6060ca6736a08b/dft-spending-over-25000-august-2025.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2025-09	DfT	2025-09	https://assets.publishing.service.gov.uk/media/696f69abc0f4afaa9536a098/dft-spending-over-25000-september-2025.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2025-10	DfT	2025-10	https://assets.publishing.service.gov.uk/media/698da22a492ea446ea7f42e5/dft-spending-over-25000-october-2025.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2025-11	DfT	2025-11	https://assets.publishing.service.gov.uk/media/698da3d57da91680ad7f42e8/dft-spending-over-25000-november-2025.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2025-12	DfT	2025-12	https://assets.publishing.service.gov.uk/media/69e8aee6d36883a64473b821/dft-spending-over-25000-december-2025.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2026-01	DfT	2026-01	https://assets.publishing.service.gov.uk/media/6a06eb97ee62840dba48a32a/dft-spending-25k-jan-26.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2026-02	DfT	2026-02	https://assets.publishing.service.gov.uk/media/6a315e930ec8c2ef515a5c34/dft-spending-25k-feb-26.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dft-2026-03	DfT	2026-03	https://assets.publishing.service.gov.uk/media/6a635e9d9a419980593b2b9b/dft-spending-over-25000-march-2026.csv	github:PaddyGilliland1/applied-machine-learning-project dft_originals/MANIFEST.csv
+dhsc-2020-06	DHSC	2020-06	https://assets.publishing.service.gov.uk/media/6448de4d529eda00123b048a/dhsc-spending-over-25000-june_2020_updated-april-2023.csv	websearch
+dhsc-2021-02	DHSC	2021-02	https://assets.publishing.service.gov.uk/media/6447e9b1814c6600128d061c/DHSC-spending-over-25000-february_2021_updated-april-2023.csv	websearch
+dhsc-2022-01	DHSC	2022-01	https://assets.publishing.service.gov.uk/media/62444c31e90e075f07426e5b/January_2022_over_25k_spend_data_DHSC.csv	websearch
+dhsc-2022-02	DHSC	2022-02	https://assets.publishing.service.gov.uk/media/644803e0529eda00123b046b/DHSC_spending_over_25000_for_february_2022_updated-april-2023.csv	websearch
+dhsc-2022-11	DHSC	2022-11	https://assets.publishing.service.gov.uk/media/63d7f582e90e0773d35ef0ab/DHSC-spending-over-25000-November-2022.csv	websearch
+dhsc-2023-03	DHSC	2023-03	https://assets.publishing.service.gov.uk/media/6493034cb32b9e000ca96bb6/DHSC-spending-over-25000-March2023.csv	websearch
+dhsc-2023-10	DHSC	2023-10	https://assets.publishing.service.gov.uk/media/6585aebffc07f3000d8d4739/october-2023-dhsc-spending-over-25k.csv	websearch
+dhsc-2023-11	DHSC	2023-11	https://assets.publishing.service.gov.uk/media/65ca5568a7ded0000e79e4cd/dhsc-spending-over-25000-november-2023.csv	websearch
+dhsc-2024-02	DHSC	2024-02	https://assets.publishing.service.gov.uk/media/6644b280f34f9b5a56adc80f/DHSC-over-25000-spend-February-2024.csv	websearch
+dhsc-2024-04	DHSC	2024-04	https://assets.publishing.service.gov.uk/media/673220480d90eee304badb68/dhsc-spending-over-25000-april-2024.csv	websearch
+dwp-2019-12	DWP	2019-12	https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/943326/dwp-spending-over-25000-dec-2019-rev.csv	websearch
+dwp-2022-04	DWP	2022-04	https://assets.publishing.service.gov.uk/media/62eb9968e90e071438e8121b/dwp-spending-over-25000-for-april-2022.csv	websearch
+dwp-2022-10	DWP	2022-10	https://assets.publishing.service.gov.uk/media/63db791be90e0773d409b748/dwp-spending-over-25000-october-2022.csv	websearch
+dwp-2022-12	DWP	2022-12	https://assets.publishing.service.gov.uk/media/63db7897e90e0773d50c757a/dwp-spending-over-25000-december-2022.csv	websearch
+dwp-2023-02	DWP	2023-02	https://assets.publishing.service.gov.uk/media/6448df74814c6600128d0663/dwp-spending-over-25000-february-2023.csv	websearch
+dwp-2023-04	DWP	2023-04	https://assets.publishing.service.gov.uk/media/64c231bbc97353000d3e569e/dwp-spending-over-25000-april-2023.csv	websearch
+dwp-2023-06	DWP	2023-06	https://assets.publishing.service.gov.uk/media/64c23225c97353000d3e56a2/dwp-spending-over-25000-june-2023.csv	websearch
+dwp-2023-07	DWP	2023-07	https://assets.publishing.service.gov.uk/media/6543af5a9e05fd0014be7c45/dwp-spending-over-25000-july-2023.csv	websearch
+dwp-2023-08	DWP	2023-08	https://assets.publishing.service.gov.uk/media/6543b14dd36c91000d935ca3/dwp-spending-over-25000-august-2023.csv	websearch
+dwp-2023-09	DWP	2023-09	https://assets.publishing.service.gov.uk/media/6543b2f5d36c910012935ca0/dwp-spending-over-25000-september-2023.csv	websearch
+dwp-2023-10	DWP	2023-10	https://assets.publishing.service.gov.uk/media/65bba2cc21f73f000de0ba99/dwp-spending-over-25000-october-2023.csv	websearch
+dwp-2024-01	DWP	2024-01	https://assets.publishing.service.gov.uk/media/662910653b0122a378a7e619/dwp-spending-over-25000-january-2024.csv	websearch
+dwp-2024-02	DWP	2024-02	https://assets.publishing.service.gov.uk/media/662916983b0122a378a7e651/dwp-spending-over-25000-february-2024.csv	websearch
+dwp-2024-03	DWP	2024-03	https://assets.publishing.service.gov.uk/media/662918783b0122a378a7e6b5/dwp-spending-over-25000-march-2024.csv	websearch
+dwp-2024-04	DWP	2024-04	https://assets.publishing.service.gov.uk/media/66ab980e49b9c0597fdb099f/dwp-spending-over-25000-april-2024.csv	websearch
+dwp-2024-05	DWP	2024-05	https://assets.publishing.service.gov.uk/media/66ab9842fc8e12ac3edb096b/dwp-spending-over-25000-may-2024.csv	websearch
+dwp-2024-06	DWP	2024-06	https://assets.publishing.service.gov.uk/media/66ab987ea3c2a28abb50dbbc/dwp-spending-over-25000-june-2024.csv	websearch
+dwp-2024-09	DWP	2024-09	https://assets.publishing.service.gov.uk/media/67237681c3b359df50565567/dwp-spending-over-25000-september-2024.csv	websearch
+dwp-2024-10	DWP	2024-10	https://assets.publishing.service.gov.uk/media/679c9fe23bd16ee4b57adf09/dwp-spending-over-25000-october-2024.csv	websearch
+dwp-2025-01	DWP	2025-01	https://assets.publishing.service.gov.uk/media/68b84d92d723ba6f74dba95a/dwp-spending-over-25000-january-2025.csv	github:Dicklesworthstone/franken_accounting tools/public-data/sources.toml
+dwp-2025-02	DWP	2025-02	https://assets.publishing.service.gov.uk/media/680fa8ed56bc2cfe7f7f5c7e/dwp-spending-over-25000-february-2025.csv	websearch
+dwp-2026-07	DWP	2026-07	https://assets.publishing.service.gov.uk/media/6ae32d6882273a0adc7b82ed/dwp-spending-over-_25000-july-2026.csv	github:karankirtisharma/Profitlens scripts/datasets/dwp_refresh.py
+dwp-2026-08	DWP	2026-08	https://assets.publishing.service.gov.uk/media/6ae34d9983b993d8d93eb778/dwp-spending-over-_25000-august-2026.csv	github:karankirtisharma/Profitlens scripts/datasets/dwp_refresh.py
+dwp-2026-09	DWP	2026-09	https://assets.publishing.service.gov.uk/media/6ae34e81a5c2f99e3a7b832f/dwp-spending-over-_25000-september-2026.csv	github:karankirtisharma/Profitlens scripts/datasets/dwp_refresh.py
+fcdo-2022-07	FCDO	2022-07	https://assets.publishing.service.gov.uk/media/671a4b6c6018ea87ac85a5ee/FCDO_spend_25k_July_2022.csv	websearch
+fcdo-2023-06	FCDO	2023-06	https://assets.publishing.service.gov.uk/media/6720a6c110b0d582ee8c47a4/FCDO_spend_25k_June_2023.csv	websearch
+fcdo-2023-07	FCDO	2023-07	https://assets.publishing.service.gov.uk/media/671a5112593bb124be9c1458/FCDO_spend_25k_July_2023.csv	websearch
+fcdo-2023-08	FCDO	2023-08	https://assets.publishing.service.gov.uk/media/671a516e593bb124be9c145a/FCDO_spend_25k_August_2023.csv	websearch
+fcdo-2023-10	FCDO	2023-10	https://assets.publishing.service.gov.uk/media/671a4e496018ea87ac85a5f6/FCDO_spend_25k_October_2023.csv	websearch
+fcdo-2023-11	FCDO	2023-11	https://assets.publishing.service.gov.uk/media/671a5231da8fb5e23e65a4a5/FCDO_spend_25k_November_2023.csv	websearch
+fcdo-2023-12	FCDO	2023-12	https://assets.publishing.service.gov.uk/media/671a527fda8fb5e23e65a4a6/FCDO_spend_25k_December_2023.csv	websearch
+fcdo-2024-03	FCDO	2024-03	https://assets.publishing.service.gov.uk/media/671a543cf7c956b7d065a48d/FCDO_spend_25k_March_2024.csv	websearch
+fcdo-2024-06	FCDO	2024-06	https://assets.publishing.service.gov.uk/media/671a55c6f7c956b7d065a493/FCDO_spend_25k_June_2024.csv	websearch
+fcdo-2025-01	FCDO	2025-01	https://assets.publishing.service.gov.uk/media/67c03784b0bb6528ee866b78/FCDO_Spend_25k_January_2025.csv	websearch
+hmrc-2025-02	HMRC	2025-02	https://assets.publishing.service.gov.uk/media/67e07221c6194abe97358c70/HMRC_spending_over_25000_for_February_2025.csv	websearch
+hmrc-2025-03	HMRC	2025-03	https://assets.publishing.service.gov.uk/media/680fdb56b0d43971b07f5c76/HMRC_spending_over_25000_for_March_2025.csv	github:Dicklesworthstone/franken_accounting tools/public-data/sources.toml
+hmrc-2025-07	HMRC	2025-07	https://assets.publishing.service.gov.uk/media/68ad75af960e2d135b4c8dea/HMRC_spending_over_25000_for_July_2025.csv	github:amd/ai-pc-evals knowledgework/build_fixtures.py
+hmrc-2025-08	HMRC	2025-08	https://assets.publishing.service.gov.uk/media/68d692d54e830dd22fa1ceda/HMRC_spending_over_25000_for_August_2025.csv	github:amd/ai-pc-evals knowledgework/build_fixtures.py
+hmrc-2025-09	HMRC	2025-09	https://assets.publishing.service.gov.uk/media/6900c0c184b816d72cb9aa70/HMRC_spending_over_25000_for_September_2025.csv	github:amd/ai-pc-evals knowledgework/build_fixtures.py
+hmrc-2025-10	HMRC	2025-10	https://assets.publishing.service.gov.uk/media/692357fcb303fcb3352e538f/HMRC_spending_over_25000_for_October_2025.csv	github:amd/ai-pc-evals knowledgework/build_fixtures.py
+hmrc-2025-11	HMRC	2025-11	https://assets.publishing.service.gov.uk/media/694a90b52f02611393508a3e/HMRC_spending_over_25000_for_November_2025.csv	github:amd/ai-pc-evals knowledgework/build_fixtures.py
+hmrc-2025-12	HMRC	2025-12	https://assets.publishing.service.gov.uk/media/697bb11bf8f4a746d9572f63/HMRC_spending_over_25000_for_December_2025.csv	github:amd/ai-pc-evals knowledgework/build_fixtures.py
+hmrc-2026-01	HMRC	2026-01	https://assets.publishing.service.gov.uk/media/699f1e39532c9ad91ebbccea/HMRC_spending_over_25000_for_January_2026.csv	github:amd/ai-pc-evals knowledgework/build_fixtures.py
+hmrc-2026-02	HMRC	2026-02	https://assets.publishing.service.gov.uk/media/69bd391713101e9908704999/HMRC_spending_over_25000_for_February_2026.csv	github:amd/ai-pc-evals knowledgework/build_fixtures.py
+hmrc-2026-03	HMRC	2026-03	https://assets.publishing.service.gov.uk/media/69ef774508ecdb5c6f34aff4/HMRC_spending_over_25000_for_March_2026.csv	github:amd/ai-pc-evals knowledgework/build_fixtures.py
+hmrc-2026-04	HMRC	2026-04	https://assets.publishing.service.gov.uk/media/6a16e5775e28c5cac81cf17b/HMRC_spending_over_25000_for_April_2026.csv	github:amd/ai-pc-evals knowledgework/build_fixtures.py
+hmrc-2026-06	HMRC	2026-06	https://assets.publishing.service.gov.uk/media/6a6737d64ffe54a708aa3f43/HMRC_spending_over_25000_for_June_2026.csv	github:amd/ai-pc-evals knowledgework/build_fixtures.py
+hmrc-2026-07	HMRC	2026-07	https://assets.publishing.service.gov.uk/media/6a8d66225a0c25165ae46428/HMRC_spending_over_25000_for_July_2026.csv	github:amd/ai-pc-evals knowledgework/build_fixtures.py
+hmrc-2026-08	HMRC	2026-08	https://assets.publishing.service.gov.uk/media/6ab66da7997a4b2950ccef32/HMRC_spending_over_25000_for_August_2026.csv	github:amd/ai-pc-evals knowledgework/build_fixtures.py
+home-office-2010-05	Home Office	2010-05	https://assets.publishing.service.gov.uk/media/5a7966c0e5274a2acd18c89e/april-to-may-12th-2010.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2010-06	Home Office	2010-06	https://assets.publishing.service.gov.uk/media/5a79aea740f0b63d72fc7ab2/25k-spend-june-2010.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2010-07	Home Office	2010-07	https://assets.publishing.service.gov.uk/media/5a78c80c40f0b6324769a1ed/25k-spend-july-2010.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2010-08	Home Office	2010-08	https://assets.publishing.service.gov.uk/media/5a78a991e5274a277e68e7bd/25K-spend-august-2010.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2010-09	Home Office	2010-09	https://assets.publishing.service.gov.uk/media/5a79916bed915d04220696ff/25K-spend-september-2010.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2010-10	Home Office	2010-10	https://assets.publishing.service.gov.uk/media/5a797b90ed915d0422068d19/25K-spend-october-2010.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2010-11	Home Office	2010-11	https://assets.publishing.service.gov.uk/media/5a7572a7ed915d731495a07b/25K-spend-november-2010.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2010-12	Home Office	2010-12	https://assets.publishing.service.gov.uk/media/5a78d00a40f0b6324769a5ce/25K-spend-december-2010.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2011-01	Home Office	2011-01	https://assets.publishing.service.gov.uk/media/5a796d3ae5274a2acd18cbd6/january-2011.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2011-02	Home Office	2011-02	https://assets.publishing.service.gov.uk/media/5a78f91f40f0b6324769b9ce/february-2011.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2011-03	Home Office	2011-03	https://assets.publishing.service.gov.uk/media/5a79cc3ded915d042206b1a1/march-2011.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2011-05	Home Office	2011-05	https://assets.publishing.service.gov.uk/media/5a78f01a40f0b6324769b566/may-2011.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2011-06	Home Office	2011-06	https://assets.publishing.service.gov.uk/media/5a789615e5274a3b4807f05c/june-2011.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2011-07	Home Office	2011-07	https://assets.publishing.service.gov.uk/media/5a78d4e1e5274a2acd18a208/july-2011.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2011-08	Home Office	2011-08	https://assets.publishing.service.gov.uk/media/5a79eb42e5274a684690d0a1/august-2011.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2011-09	Home Office	2011-09	https://assets.publishing.service.gov.uk/media/5a78ca60e5274a2acd189cfc/september-2011.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2011-10	Home Office	2011-10	https://assets.publishing.service.gov.uk/media/5a798588ed915d04220691a1/october-2011.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2011-11	Home Office	2011-11	https://assets.publishing.service.gov.uk/media/5a7967e9e5274a3864fd6bb9/november-2011.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2011-12	Home Office	2011-12	https://assets.publishing.service.gov.uk/media/5a755c7de5274a59fa7178e5/december-2011.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2012-01	Home Office	2012-01	https://assets.publishing.service.gov.uk/media/5a78e43f40f0b62b22cbd9f3/january-2012.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2012-02	Home Office	2012-02	https://assets.publishing.service.gov.uk/media/5a78d0e9e5274a277e68fafa/february-2012.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2012-03	Home Office	2012-03	https://assets.publishing.service.gov.uk/media/5a7990cfed915d07d35b67dc/march-2012.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2012-04	Home Office	2012-04	https://assets.publishing.service.gov.uk/media/5a798fd7ed915d07d35b6772/april-2012.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2012-05	Home Office	2012-05	https://assets.publishing.service.gov.uk/media/5a79cf43e5274a684690c425/may-2012.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2012-06	Home Office	2012-06	https://assets.publishing.service.gov.uk/media/5a79016c40f0b676f4a7d1e9/june-2012.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2012-07	Home Office	2012-07	https://assets.publishing.service.gov.uk/media/5a7a255ae5274a319e7782ec/july-2012.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2012-08	Home Office	2012-08	https://assets.publishing.service.gov.uk/media/5a7b122940f0b66a2fc04f1d/august-2012.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2012-09	Home Office	2012-09	https://assets.publishing.service.gov.uk/media/5a75a5d9e5274a4368298e19/september-2012.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2012-10	Home Office	2012-10	https://assets.publishing.service.gov.uk/media/5a7a535aed915d1a6421cac8/october-2012.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2012-11	Home Office	2012-11	https://assets.publishing.service.gov.uk/media/5a74f370e5274a59fa7163b5/november-2012.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2012-12	Home Office	2012-12	https://assets.publishing.service.gov.uk/media/5a7af2c9e5274a319e77bddd/december-2012.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2013-01	Home Office	2013-01	https://assets.publishing.service.gov.uk/media/5a7c187be5274a1f5cc75c26/ho-spend-25k-jan-2013.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2013-02	Home Office	2013-02	https://assets.publishing.service.gov.uk/media/5a7ce280e5274a2c9a484b4d/ho-spend-25k-feb-2013.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2013-03	Home Office	2013-03	https://assets.publishing.service.gov.uk/media/5a7508f240f0b6397f35d285/ho-spend-25k-mar-2013.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2013-04	Home Office	2013-04	https://assets.publishing.service.gov.uk/media/5a7c127d40f0b645ba3c684e/ho-spend-25k-apr-2013.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2013-05	Home Office	2013-05	https://assets.publishing.service.gov.uk/media/5a7c6a57ed915d6969f44b3a/HO_Spend_25K_FY1314_AP2_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2013-06	Home Office	2013-06	https://assets.publishing.service.gov.uk/media/5a7c030440f0b63f7572acae/HO_Spend_25K_June_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2013-07	Home Office	2013-07	https://assets.publishing.service.gov.uk/media/5a7c814ee5274a559005a54b/HO_FY1314_AP4_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2013-08	Home Office	2013-08	https://assets.publishing.service.gov.uk/media/5a7c8af9ed915d6969f459cb/HO_FY1314_AP5_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2013-09	Home Office	2013-09	https://assets.publishing.service.gov.uk/media/5a7c9679ed915d12ab4bbc83/HO_FY1314_AP6_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2013-10	Home Office	2013-10	https://assets.publishing.service.gov.uk/media/5a7ce1a7e5274a2c9a484af5/HO_FY1314_AP7_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2013-11	Home Office	2013-11	https://assets.publishing.service.gov.uk/media/5a7b919640f0b645ba3c529b/HO_FY1314_AP8_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2013-12	Home Office	2013-12	https://assets.publishing.service.gov.uk/media/5a7c7a41e5274a5255bceebb/HO_FY1314_AP9_25K_Spend_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2014-01	Home Office	2014-01	https://assets.publishing.service.gov.uk/media/5a747ff6e5274a7f99028ac7/HO_FY1314_AP10_25K_Spend_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2014-02	Home Office	2014-02	https://assets.publishing.service.gov.uk/media/5a7f07f740f0b6230268d0e8/HO25KSpend.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2014-03	Home Office	2014-03	https://assets.publishing.service.gov.uk/media/5a74cb01e5274a3f93b48d6e/25KspendMar14CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2014-04	Home Office	2014-04	https://assets.publishing.service.gov.uk/media/5a7e09e5e5274a2e8ab45707/ProcSpend25KApr14CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2014-05	Home Office	2014-05	https://assets.publishing.service.gov.uk/media/5a74fc7aed915d3c7d529810/ProcSpendMay25KCSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2014-06	Home Office	2014-06	https://assets.publishing.service.gov.uk/media/5a7566e940f0b6360e473d55/ProcSpend25KJune14CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2014-07	Home Office	2014-07	https://assets.publishing.service.gov.uk/media/5a74acc0e5274a529406942d/HO_FY1415_AP4_Proc_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2014-08	Home Office	2014-08	https://assets.publishing.service.gov.uk/media/5a7e3679ed915d74e6224d67/ProcSpend25KAugCSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2014-09	Home Office	2014-09	https://assets.publishing.service.gov.uk/media/5a7de6b8e5274a2e8ab448cb/ProcSpend25KSep14CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2014-10	Home Office	2014-10	https://assets.publishing.service.gov.uk/media/5a74ce81ed915d3c7d5281c5/HO_FY1415_AP7_Proc_Spend_25K_CSV_RedactedUpdate.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2014-11	Home Office	2014-11	https://assets.publishing.service.gov.uk/media/5a7eeb8bed915d74e62274cb/HO_FY1415_AP8_Proc_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2014-12	Home Office	2014-12	https://assets.publishing.service.gov.uk/media/5a81b81640f0b62305b90766/HO_FY1415_AP9_Proc_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2015-01	Home Office	2015-01	https://assets.publishing.service.gov.uk/media/5a80616640f0b623026932a7/HO_FY1415_AP10_Proc_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2015-02	Home Office	2015-02	https://assets.publishing.service.gov.uk/media/5a7f604ced915d74e33f60d3/HO_FY1415_AP11_ProcSpend25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2015-03	Home Office	2015-03	https://assets.publishing.service.gov.uk/media/5a7f8fda40f0b623026903bc/HO_FY1415_AP12_Proc_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2015-04	Home Office	2015-04	https://assets.publishing.service.gov.uk/media/5a80104ded915d74e33f83b9/HO_FY1516_AP1_Proc_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2015-05	Home Office	2015-05	https://assets.publishing.service.gov.uk/media/5a7f5c0eed915d74e6229fc0/HO_FY1516_AP2_Proc_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2015-06	Home Office	2015-06	https://assets.publishing.service.gov.uk/media/5a7f28ef40f0b6230268dcd3/HO_FY1516_AP3_Proc_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2015-07	Home Office	2015-07	https://assets.publishing.service.gov.uk/media/5a7f3cd540f0b6230268e485/HO_FY1516_AP4_Proc_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2015-08	Home Office	2015-08	https://assets.publishing.service.gov.uk/media/5a80789f40f0b62305b8b595/HO_FY1516_AP5_Proc_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2015-09	Home Office	2015-09	https://assets.publishing.service.gov.uk/media/5a80cca8ed915d74e33fc7a1/HO_FY1516_AP6_Proc_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2015-10	Home Office	2015-10	https://assets.publishing.service.gov.uk/media/5a81abb940f0b62305b90350/HO_FY1516_AP7_Proc_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2015-11	Home Office	2015-11	https://assets.publishing.service.gov.uk/media/5a803673e5274a2e8ab4ed72/HO_FY1516_AP8_Proc_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2015-12	Home Office	2015-12	https://assets.publishing.service.gov.uk/media/5a815a31e5274a2e8ab53875/HO_FY1516_AP9_Proc_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2016-01	Home Office	2016-01	https://assets.publishing.service.gov.uk/media/5a817a1ee5274a2e87dbdd74/HO_FY1516_AP10_Proc_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2016-02	Home Office	2016-02	https://assets.publishing.service.gov.uk/media/5a75c2d540f0b67f59fcf66f/HO_FY1516_AP11_Proc_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2016-03	Home Office	2016-03	https://assets.publishing.service.gov.uk/media/5a80aae1e5274a2e87dbb23d/HO_FY1516_AP12_Proc_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2016-04	Home Office	2016-04	https://assets.publishing.service.gov.uk/media/5a80817aed915d74e33fad19/Home-Office-Spending-Over-25000-April-2016-CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2016-05	Home Office	2016-05	https://assets.publishing.service.gov.uk/media/5a808a16ed915d74e33fb01c/Home-Office-Spending-Over-25000-May-2016-CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2016-06	Home Office	2016-06	https://assets.publishing.service.gov.uk/media/5a803b6640f0b623026924bf/Home-Office-Spending-Over-25000-June-2016-CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2016-07	Home Office	2016-07	https://assets.publishing.service.gov.uk/media/5a749633ed915d0e8bf19831/Home-Office-Spending-Over-25000-July-2016-CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2016-08	Home Office	2016-08	https://assets.publishing.service.gov.uk/media/5a815aa440f0b62302696d95/Home-Office-Spending-Over-25000-August-2016-CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2016-09	Home Office	2016-09	https://assets.publishing.service.gov.uk/media/5a801d26e5274a2e87db7eeb/Home-Office-Spending-Over-25000-September-2016-CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2016-10	Home Office	2016-10	https://assets.publishing.service.gov.uk/media/5a74c2c5ed915d502d6cac71/Home-Office-Spending-Over-25000-October-2016-CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2016-11	Home Office	2016-11	https://assets.publishing.service.gov.uk/media/5b06996140f0b6370a94d69e/Home-Office-Spending-Over-25_000-November-2016-CSV-Update.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2016-12	Home Office	2016-12	https://assets.publishing.service.gov.uk/media/5ab8e39fed915d78b9a45c25/Home-Office-Spend-Over-25000-December-2016-CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2017-01	Home Office	2017-01	https://assets.publishing.service.gov.uk/media/5b069ac8e5274a1c5490ce5c/Home-Office-Spend-Over-25000-January-2017-CSV_Update.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2017-02	Home Office	2017-02	https://assets.publishing.service.gov.uk/media/5b71a19540f0b6139e05a43b/HO_FY1617_AP11_Feb_Proc_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2017-03	Home Office	2017-03	https://assets.publishing.service.gov.uk/media/5b71a242ed915d6cff1aa725/HO_FY1617_AP12_Mar_Proc_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2017-04	Home Office	2017-04	https://assets.publishing.service.gov.uk/media/5b71a28b40f0b61382cc1133/HO_FY1718_AP01_Apr_Proc_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2017-05	Home Office	2017-05	https://assets.publishing.service.gov.uk/media/5b71a2c7e5274a1d10097a32/HO_FY1718_AP02_May_Proc_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2017-06	Home Office	2017-06	https://assets.publishing.service.gov.uk/media/5b71a418ed915d6d1744a624/HO_FY1718_AP03_Jun_Proc_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2017-07	Home Office	2017-07	https://assets.publishing.service.gov.uk/media/5b71a46f40f0b6138595bad6/HO_FY1718_AP04_Jul_Proc_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2017-08	Home Office	2017-08	https://assets.publishing.service.gov.uk/media/5b71a4d340f0b61376d5e3d9/HO_FY1718_AP05_Aug_Proc_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2017-09	Home Office	2017-09	https://assets.publishing.service.gov.uk/media/5b71a50c40f0b6138c753f23/HO_FY1718_AP06_Sept_Proc_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2017-10	Home Office	2017-10	https://assets.publishing.service.gov.uk/media/5b71a57140f0b6138595bad7/HO_FY1718_AP07_Oct_Proc_Spend_25K_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2017-11	Home Office	2017-11	https://assets.publishing.service.gov.uk/media/5ba113f5ed915d2e2ea467d3/Home-Office-Spending-25000-November-2017-CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2017-12	Home Office	2017-12	https://assets.publishing.service.gov.uk/media/5ba11466ed915d2baae4dc77/Home-Office-Spending-25000-December-2017-CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2018-01	Home Office	2018-01	https://assets.publishing.service.gov.uk/media/5ba115dd40f0b605fb05de4c/Home-Office-Spending-25000-January-2018-CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2018-02	Home Office	2018-02	https://assets.publishing.service.gov.uk/media/5ba1162ced915d2c266f7e5c/Home-Office-Spending-25000-February-2018-CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2018-03	Home Office	2018-03	https://assets.publishing.service.gov.uk/media/5ba11650ed915d2c266f7e5d/Home-Office-Spending-25000-March-2018-CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2018-04	Home Office	2018-04	https://assets.publishing.service.gov.uk/media/5ba11672e5274a58047f863a/Home-Office-Spending-25000-April-2018-CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2018-05	Home Office	2018-05	https://assets.publishing.service.gov.uk/media/5ba11692ed915d2e31cb485e/Home-Office-Spending-25000-May-2018-CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2018-06	Home Office	2018-06	https://assets.publishing.service.gov.uk/media/5c094b40ed915d746f2e999f/HO_25K_Spend_FY1819_AP3June_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2018-07	Home Office	2018-07	https://assets.publishing.service.gov.uk/media/65785a39254aaa0010050b26/July+2018+incl+DBS+CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2018-08	Home Office	2018-08	https://assets.publishing.service.gov.uk/media/5c542592e5274a4923d1d3c6/HO_25K_FY1819_Aug_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2018-09	Home Office	2018-09	https://assets.publishing.service.gov.uk/media/65785a840467eb001355f5ea/Sep+2018+incl+DBS+CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2018-10	Home Office	2018-10	https://assets.publishing.service.gov.uk/media/5c8648e4e5274a2a5b0c3ee2/HO_spending_over_25K_Oct_2018_CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2018-11	Home Office	2018-11	https://assets.publishing.service.gov.uk/media/5cc04988e5274a467bc2f777/Home-Office-Spending-Over-25000-November-2018CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2018-12	Home Office	2018-12	https://assets.publishing.service.gov.uk/media/5d6e6e64ed915d53aa67db10/Home-Office-Spending-Over-25000-December-2018CVS.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2019-01	Home Office	2019-01	https://assets.publishing.service.gov.uk/media/5d72600ee5274a097aeb7a9e/Home-Office-Spending-Over-25000-January-2019CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2019-02	Home Office	2019-02	https://assets.publishing.service.gov.uk/media/5d726048ed915d08fb79703e/Home-Office-Spending-Over_25000-February-2019CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2019-03	Home Office	2019-03	https://assets.publishing.service.gov.uk/media/5f2bda11e90e0732e74424a1/Home-Office-Spending-Over_25000-March_2019.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2019-04	Home Office	2019-04	https://assets.publishing.service.gov.uk/media/5f2bd9bf8fa8f57acebf67d5/Home-Office-Spending-Over_25000-April_2019.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2019-05	Home Office	2019-05	https://assets.publishing.service.gov.uk/media/5f2bda298fa8f57ac7fb39eb/Home-Office-Spending-Over_25000-May_2019.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2019-06	Home Office	2019-06	https://assets.publishing.service.gov.uk/media/5f2bd9f6e90e0732e74424a0/Home-Office-Spending-Over_25000-June_2019.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2019-07	Home Office	2019-07	https://assets.publishing.service.gov.uk/media/5f2bd9dce90e0732dafc02fd/Home-Office-Spending-Over_25000-July_2019.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2019-08	Home Office	2019-08	https://assets.publishing.service.gov.uk/media/5f2bda79d3bf7f1b1b53e7e8/Home-Office-Spending-Over-25000-August-2019.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2019-09	Home Office	2019-09	https://assets.publishing.service.gov.uk/media/5f2bda5b8fa8f57ac14f6990/Home-Office-Spending-Over_25000-September_2019.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2019-10	Home Office	2019-10	https://assets.publishing.service.gov.uk/media/5f2bda41e90e0732df4dd1b4/Home-Office-Spending-Over_25000-October_2019.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2019-11	Home Office	2019-11	https://assets.publishing.service.gov.uk/media/5f2bdaaad3bf7f1b1c0d82bb/Home-Office-Spending-Over-25000-November-2019.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2019-12	Home Office	2019-12	https://assets.publishing.service.gov.uk/media/5f2bda91e90e0732dbca7a7b/Home-Office-Spending-Over-25000-December-2019.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2020-01	Home Office	2020-01	https://assets.publishing.service.gov.uk/media/5f2bdc1e8fa8f57acf2d20dd/Home-Office-Spending-Over-25000-January-2020.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2020-02	Home Office	2020-02	https://assets.publishing.service.gov.uk/media/5f2bdc6d8fa8f57ac5fbcea6/Home-Office-Spending-Over-25000-February-2020.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2020-03	Home Office	2020-03	https://assets.publishing.service.gov.uk/media/5f2bdc9dd3bf7f1b147267a3/Home-Office-Spending-Over-25000-March-2020.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2020-04	Home Office	2020-04	https://assets.publishing.service.gov.uk/media/60a22e9f8fa8f56a32f91ce4/Home-Office-Spending-Over-25000-April_2020.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2020-05	Home Office	2020-05	https://assets.publishing.service.gov.uk/media/60a23048d3bf7f2883267c4a/Home-Office-Spending-Over-25000-May-2020.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2020-06	Home Office	2020-06	https://assets.publishing.service.gov.uk/media/60a230b0d3bf7f2886e2a00c/Home-Office-Spending-Over-25000-Jun-_2020.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2020-07	Home Office	2020-07	https://assets.publishing.service.gov.uk/media/60a234de8fa8f56a34b10f9a/Home-Office-Spending-Over-25000-Jul_-2020.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2020-08	Home Office	2020-08	https://assets.publishing.service.gov.uk/media/60a23996d3bf7f2888d19069/Home-Office-Spending-Over-25000-Aug_-2020.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2020-09	Home Office	2020-09	https://assets.publishing.service.gov.uk/media/60a239e0e90e07356e2bbc29/Home-Office-Spending-Over-25000-Sep-2020.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2020-10	Home Office	2020-10	https://assets.publishing.service.gov.uk/media/60a23a21e90e07356e2bbc2a/Home-Office-Spending-Over-25000-Oct-2020.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2020-11	Home Office	2020-11	https://assets.publishing.service.gov.uk/media/60a24102e90e07357144dbb0/Home-Office-Spending-Over-25000-November_2020.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2020-12	Home Office	2020-12	https://assets.publishing.service.gov.uk/media/60a24150e90e07356e2bbc2b/Home-Office-Spending-Over-25000_December_2020.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2021-01	Home Office	2021-01	https://assets.publishing.service.gov.uk/media/60a245f7d3bf7f28855b8fcd/Home-Office-Spending-Over-25000-_January_2021-V1.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2021-02	Home Office	2021-02	https://assets.publishing.service.gov.uk/media/60a2462ad3bf7f288b4236f0/Home-Office-Spending-Over-25000_February_2021-V1.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2021-03	Home Office	2021-03	https://assets.publishing.service.gov.uk/media/60acba20d3bf7f737d5c52f5/Home-Office_Spending-Over_25000-March_2021.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2021-04	Home Office	2021-04	https://assets.publishing.service.gov.uk/media/60cc7f83d3bf7f4bcd473c61/Home-Office-Spending-Over-25000-April_2021.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2021-05	Home Office	2021-05	https://assets.publishing.service.gov.uk/media/614043358fa8f503b02d1eb2/home-office-spending-over-25000-may-2021.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2021-06	Home Office	2021-06	https://assets.publishing.service.gov.uk/media/611e552d8fa8f53dcf156583/Home-Office-Spending-Over-25000-June_2021.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2021-07	Home Office	2021-07	https://assets.publishing.service.gov.uk/media/614c9c8fe90e077a339fe0ce/Home-Office-Spending-Over-25000-Jul_2021.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2021-08	Home Office	2021-08	https://assets.publishing.service.gov.uk/media/6177fed2d3bf7f5604d83d5d/Home-Office-Spending-Over-25000-Aug_2021.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2021-09	Home Office	2021-09	https://assets.publishing.service.gov.uk/media/61a8d7118fa8f503764ed4d8/Home-Office-Spending-Over-25000-Sep_2021.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2021-10	Home Office	2021-10	https://assets.publishing.service.gov.uk/media/61e9514ee90e070375c2303f/Home-Office-Spending-Over-25000-October-2021.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2021-11	Home Office	2021-11	https://assets.publishing.service.gov.uk/media/61e995cdd3bf7f0540d10cc6/Home_Office-Spending-Over-25000-Nov_2021_.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2021-12	Home Office	2021-12	https://assets.publishing.service.gov.uk/media/6221eb44e90e0710ae791063/Home_Office-Spending-Over-25000-Dec_2021.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2022-01	Home Office	2022-01	https://assets.publishing.service.gov.uk/media/628c96948fa8f55624b69cb0/Home_Office-Spending-Over-25000-Jan_2022_.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2022-02	Home Office	2022-02	https://assets.publishing.service.gov.uk/media/62543f4fe90e072a02602235/Home_Office-Spending-Over-25000-Feb_2022.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2022-03	Home Office	2022-03	https://assets.publishing.service.gov.uk/media/628c9449e90e071f5b672440/Home-Office-Spending-Over-25000-March-2022.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2022-04	Home Office	2022-04	https://assets.publishing.service.gov.uk/media/65785d29095987001295ded8/April+2022+Incl+DBS+CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2022-05	Home Office	2022-05	https://assets.publishing.service.gov.uk/media/62d1746cd3bf7f28671e91d9/Home-Office-Spending-Over-25000-May-2022.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2022-06	Home Office	2022-06	https://assets.publishing.service.gov.uk/media/65785d14095987000d95ded2/June+2022+Incl+DBS+CSV.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2022-07	Home Office	2022-07	https://assets.publishing.service.gov.uk/media/632d8f3b8fa8f51d1f833923/Home-Office-Spending-Over-25000-Jul-2022.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2022-08	Home Office	2022-08	https://assets.publishing.service.gov.uk/media/637b4813e90e07284b829d3f/Home-Office-Spending-Over-25000-Aug-2022-V2.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2022-09	Home Office	2022-09	https://assets.publishing.service.gov.uk/media/637dffdad3bf7f153b8b320c/Home-Office-Spending-Over-25000-Sep-2022.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2022-10	Home Office	2022-10	https://assets.publishing.service.gov.uk/media/6399aad9d3bf7f7b6c988ece/Home-Office-Spending-Over-25000-Oct-2022.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2022-11	Home Office	2022-11	https://assets.publishing.service.gov.uk/media/63cf9b538fa8f53fe6b1b40f/Home-Office-Spending-Over-25000-Nov-2022.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2022-12	Home Office	2022-12	https://assets.publishing.service.gov.uk/media/63e373c18fa8f50e86ff1af9/Home-Office-Spending-Over-25000-Dec-2022.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2023-01	Home Office	2023-01	https://assets.publishing.service.gov.uk/media/641c4439ba5ac9000cb1a72b/Home-Office-Spending-Over-25000-Jan_23.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2023-02	Home Office	2023-02	https://assets.publishing.service.gov.uk/media/64468af9814c66000c8d0518/Home-Office-Spending-Over-25000-Feb_23.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2023-03	Home Office	2023-03	https://assets.publishing.service.gov.uk/media/646dc5198a71840012ae5006/Home-Office-Transparency_over_25000-Mar_23.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2023-04	Home Office	2023-04	https://assets.publishing.service.gov.uk/media/64aeb9bb8bc29f000d2ccc0e/Home-Office-Transparency_over_25000-Apr_23-AL1.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2023-05	Home Office	2023-05	https://assets.publishing.service.gov.uk/media/64c139d21e10bf000e17cf89/Home-Office-Transparency_over_25000-May_23.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2023-06	Home Office	2023-06	https://assets.publishing.service.gov.uk/media/64edd9fdda8451000d63233a/Home-Office-Transparency_over_25000-Jun_23.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2023-07	Home Office	2023-07	https://assets.publishing.service.gov.uk/media/6502e3d15b07380013029e9c/Home-Office-Transparency_over_25000-Jul_23.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2023-08	Home Office	2023-08	https://assets.publishing.service.gov.uk/media/652ead816b6fbf000db75848/Home-Office-Spending-Over-25000-August-2023.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2023-09	Home Office	2023-09	https://assets.publishing.service.gov.uk/media/655b6468046ed4000d8b9c29/Home-Office-Spending-Over-25000-September-2023.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2023-10	Home Office	2023-10	https://assets.publishing.service.gov.uk/media/65bb7873cc6fd6000d5dbe17/Home-Office-Spending-Over-25000-October-2023.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2023-11	Home Office	2023-11	https://assets.publishing.service.gov.uk/media/65d5fa682197b200117fa79e/Home+Office+Spending+Over+25000+November+2023.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2023-12	Home Office	2023-12	https://assets.publishing.service.gov.uk/media/65d7395a87005a001180f834/Home+Office+Spending+Over+25000+December+2023.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2024-01	Home Office	2024-01	https://assets.publishing.service.gov.uk/media/6601636f65ca2fc1fa7da78a/Home+Office+Spending+Over+25000+Janurary+2024.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2024-02	Home Office	2024-02	https://assets.publishing.service.gov.uk/media/662764f6838212a903a7e4fa/Home+Office+Spending+Over+25000+February+2024.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2024-03	Home Office	2024-03	https://assets.publishing.service.gov.uk/media/66559a8a0c8f88e868d33276/Home+Office+Spending+Over+25000+March+2024.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2024-04	Home Office	2024-04	https://assets.publishing.service.gov.uk/media/667be89faec8650b10090051/Home+Office+Spending+Over+25000+April+2024.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2024-05	Home Office	2024-05	https://assets.publishing.service.gov.uk/media/669a5a6dab418ab055592906/Home+Office+Spending+Over+25000+May+2024.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2024-06	Home Office	2024-06	https://assets.publishing.service.gov.uk/media/66cda145b0bac21caec708ec/Home+Office+Spending+Over+25000+June+2024.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2024-07	Home Office	2024-07	https://assets.publishing.service.gov.uk/media/66ed4102d82c72546b9a8c44/Home+Office+Spending+Over+25000+July+2024.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2024-08	Home Office	2024-08	https://assets.publishing.service.gov.uk/media/6720b29287df31a87d8c47b0/Home+Office+Spending+Over+25000+Aug++2024.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2024-09	Home Office	2024-09	https://assets.publishing.service.gov.uk/media/674445ef4a89e48361cb3515/Home+Office+Spending+Over+25000+September+2024.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2024-10	Home Office	2024-10	https://assets.publishing.service.gov.uk/media/6758247bf72b1d96e06bbfb9/Home+Office+Spending+Over+25000+October+2024.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2024-11	Home Office	2024-11	https://assets.publishing.service.gov.uk/media/6790bebf43f931eea1a34d9e/Home+Office+Spending+Over+25000+November+2024.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2024-12	Home Office	2024-12	https://assets.publishing.service.gov.uk/media/67bde5de89b4a58925ac6d38/Home_Office_Spending_Over_25000_December_2024.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2025-01	Home Office	2025-01	https://assets.publishing.service.gov.uk/media/683d77ca8e9bdf1409b90b48/Home+Office+Spending+Over+25000+January+2025-1.1.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2025-02	Home Office	2025-02	https://assets.publishing.service.gov.uk/media/680749cd90dd6a0497e28842/Home+Office+Spending+Over+25000+February+2025.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2025-03	Home Office	2025-03	https://assets.publishing.service.gov.uk/media/683d7c2ca9b2749a8095e02b/Home+Office+Spending+Over+25000+March+2025.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2025-04	Home Office	2025-04	https://assets.publishing.service.gov.uk/media/685d6969e44db4975be00af0/Home-Office-Spending-Over-25000-Apr-2025.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2025-05	Home Office	2025-05	https://assets.publishing.service.gov.uk/media/68837732cec9ccd515ae0954/Home+Office+Spending+Over+25000+May+2025.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2025-06	Home Office	2025-06	https://assets.publishing.service.gov.uk/media/68ad85512f18566482155813/Home+Office+Spending+Over+25000+Jun+2025.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2025-07	Home Office	2025-07	https://assets.publishing.service.gov.uk/media/68d54b869ce370a7e0a0fcde/Home_Office_Spending_Over_25000_Jul_2025-AL3_.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2025-08	Home Office	2025-08	https://assets.publishing.service.gov.uk/media/68ff4ccc49d08dd781b4834f/Home+Office+Spending+Over+25000+Aug+2025.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2025-09	Home Office	2025-09	https://assets.publishing.service.gov.uk/media/69bab278bfd6895605dad7fc/Home_Office_Spending_Over_25000_Sep_2025-AL1_-Reload.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2025-10	Home Office	2025-10	https://assets.publishing.service.gov.uk/media/69aed680671a8a924c83eeb9/Home_Office_Spending_Over_25000_Oct_2025-AL1_-_Reload_.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2025-11	Home Office	2025-11	https://assets.publishing.service.gov.uk/media/69aed676671a8a924c83eeb8/Home_Office_Spending_Over_25000_Nov_2025-AL1_-_Reload_.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2025-12	Home Office	2025-12	https://assets.publishing.service.gov.uk/media/69cd2d4e837d4b59e502d0bb/Home_Office_Spending_Over_25000_Dec_2025.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2026-01	Home Office	2026-01	https://assets.publishing.service.gov.uk/media/6a06f3a497000cb6073e4e93/Home_Office_Spending_Over_25000_Jan_2026.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2026-02	Home Office	2026-02	https://assets.publishing.service.gov.uk/media/6a06f3b9da82768016cb4013/Home_Office_Spending_Over_25000_Feb_2026.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2026-03	Home Office	2026-03	https://assets.publishing.service.gov.uk/media/6a1716a4916cd732dcdaac24/Home_Office_Spending_Over_25000_Mar_2026.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2026-04	Home Office	2026-04	https://assets.publishing.service.gov.uk/media/6a4cbdbbd200ca05e289e662/Home_Office_Spending_Over_25000_Apr__2026.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2026-05	Home Office	2026-05	https://assets.publishing.service.gov.uk/media/6a6b5948862aaf18d9c62a5d/Home_Office_Spending_Over_25000_May__2026.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2026-06	Home Office	2026-06	https://assets.publishing.service.gov.uk/media/6a8c130a042872d92384281a/Home_Office_Spending_Over_25000_Jun_2026.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2026-07	Home Office	2026-07	https://assets.publishing.service.gov.uk/media/6ab4d702997a4b2950ccee23/Home_Office_Spending_Over_25000_Jul_2026.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2026-08	Home Office	2026-08	https://assets.publishing.service.gov.uk/media/6b16d9d1b9dd7b976712406b/Home_Office_Spending_Over_25000_August_2026.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+home-office-2026-09	Home Office	2026-09	https://assets.publishing.service.gov.uk/media/6b16d9e1b9dd7b976712406c/Home_Office_Spending_Over_25000_September_2026.csv	github:tompickup23/asylumstats data/raw/ho_spend/_manifest.json
+mhclg-2025-01	MHCLG	2025-01	https://assets.publishing.service.gov.uk/media/67c06fe668a61757838d207c/MHCLG_T.P.Report_January_2025.csv	websearch
+mhra-2024-10	MHRA	2024-10	https://assets.publishing.service.gov.uk/media/675aadd54cbda57cacd3474e/02_MHRA_spending_over_25000_data_for_October_2024.csv	websearch
+mod-2011-05	MOD	2011-05	https://assets.publishing.service.gov.uk/media/5a7c25dae5274a25a9140c1f/20131212_Transparency_May2011.csv	websearch
+mod-2022-02	MOD	2022-02	https://assets.publishing.service.gov.uk/media/628f7f95e90e07039e31b731/MOD_s_Spending_Over__25_000_for_February_2022.csv	websearch
+mod-2022-04	MOD	2022-04	https://assets.publishing.service.gov.uk/media/62d53bd9d3bf7f2859357c07/MOD_s_Spending_Over__25_000_for_April_2022.csv	websearch
+mod-2023-01	MOD	2023-01	https://assets.publishing.service.gov.uk/media/650c0a8f27d43b000d375a82/20230921_MOD_Transparency_Report_-_January_2023__Republished_.csv	websearch
+mod-2023-02	MOD	2023-02	https://assets.publishing.service.gov.uk/media/6539039580884d0013f71ac0/MOD_s_spending_over__25_000_for_February_2023.csv	websearch
+mod-2023-03	MOD	2023-03	https://assets.publishing.service.gov.uk/media/64b1473507d4b800133472e2/MOD_s_Spending_Over__25_000_for_March_2023.csv	websearch
+mod-2023-04	MOD	2023-04	https://assets.publishing.service.gov.uk/media/64bf8a1ad4051a000d5a923e/MOD_s_Spending_over__25_000_for_April_2023.csv	websearch
+mod-2023-08	MOD	2023-08	https://assets.publishing.service.gov.uk/media/651bf859e4e658000d59d86a/MOD_s_Spending_Over__25_000_for_August_2023.csv	websearch
+mod-2023-09	MOD	2023-09	https://assets.publishing.service.gov.uk/media/657b0871095987000d95e127/20231214_MOD_Transparency_Report_-_September_2023.csv	websearch
+mod-2023-10	MOD	2023-10	https://assets.publishing.service.gov.uk/media/657b0893254aaa000d050d8a/20231214_MOD_Transparency_Report_-_October_2023.csv	websearch
+moj-2023-01	MOJ	2023-01	https://assets.publishing.service.gov.uk/media/660bea4767958c001f365a25/MOJ-spend-January-2023.csv	websearch
+moj-2023-02	MOJ	2023-02	https://assets.publishing.service.gov.uk/media/660bea10fb0f77001aec666b/MOJ-spend-February-2023.csv	websearch
+moj-2023-03	MOJ	2023-03	https://assets.publishing.service.gov.uk/media/660be9f538f66c001184a8f6/MOJ-spend-March-2023.csv	websearch
+phe-2014-08	PHE	2014-08	https://assets.publishing.service.gov.uk/media/5a7eac4f40f0b6230268acce/Over__25k_Aug_14_REDACTED.csv	websearch
+phe-2015-01	PHE	2015-01	https://assets.publishing.service.gov.uk/media/5a80c05940f0b62305b8cf21/Payments_over_25k_-_Jan_15_-_REDACTED.csv	websearch
+phe-2015-04	PHE	2015-04	https://assets.publishing.service.gov.uk/media/5a80673fe5274a2e87db99cb/PHE_Payments_over_25k_April_15.csv	websearch
+phe-2016-07	PHE	2016-07	https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/588765/Jul_over_25000.csv	websearch
+phe-2017-11	PHE	2017-11	https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/709650/Nov_Data_-_over25K.csv	websearch
+phe-2018-03	PHE	2018-03	https://assets.publishing.service.gov.uk/media/5b040742ed915d5b8c154e16/Mar_Data_-_over25K.csv	websearch
