@@ -40,7 +40,7 @@ meta = f"""# arXiv submission metadata
 
 **Authors:** Guy Freeman
 
-**Abstract** ({len(abstract)} characters; the limit is 1,920). Paste the ASCII form, which uses TeX accents:
+**Abstract** ({len(tex_abstract)} characters in the form below; the limit is 1,920). Paste the ASCII form, which uses TeX accents:
 
 ```
 {tex_abstract}
@@ -48,9 +48,9 @@ meta = f"""# arXiv submission metadata
 
 **Comments:** {pages} pages, 1 figure, {ntables} tables. Lean 4 proofs and the analysis scripts are ancillary files.
 
-**Primary category:** cs.AI. Possible cross-lists: cs.LO (the Lean proofs), stat.ME (the sequential tests).
+**Primary category:** cs.AI. **Cross-lists:** stat.ME (the sequential tests), cs.MA (institutions for agents).
 
-**Licence:** your choice; CC BY 4.0 lets anyone reuse the text with credit.
+**Licence:** CC BY 4.0. It lets anyone reuse the text with credit, and cannot be withdrawn.
 
 **Files:** upload `law-before-the-agent-arxiv.tar.gz`. It holds `paper.tex`, `figure.tex` and `anc/` (the Lean project, `sim_filtration.py`, `block_on_log.py`, `resolution_check.py` and `04-selfcheck.md`). arXiv builds it with pdflatex and needs no BibTeX run.
 """

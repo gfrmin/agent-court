@@ -280,6 +280,7 @@ doc = preamble + r"""
 \title{""" + title + r"""}
 \author{Guy Freeman\\[2pt]\normalsize Independent researcher, Hong Kong\\\normalsize\texttt{""" + EMAIL + r"""}}
 \date{""" + os.environ.get("CLAIM_DATE", "Draft, 26 November 2026") + r"""}
+\hypersetup{pdftitle={""" + title + r"""},pdfauthor={Guy Freeman}}
 \begin{document}
 \maketitle
 \begin{abstract}

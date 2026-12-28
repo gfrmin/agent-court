@@ -1,4 +1,4 @@
-# Self-check of draft 2 — every factual claim against its source
+# Self-check of the paper, drafts 2 to 39 — every factual claim against its source
 
 *Claim session, 25 November 2026. The sources were `renavondata/jack` at `origin/main` `e580b64` (log to seq 7809), gfrmin/agent-court at `007a007`, and the arXiv and Crossref records as fetched today. "✓" means checked against the source named. "Fixed" means the draft was wrong and has been corrected.*
 
@@ -466,3 +466,21 @@ The built PDF of draft 37 was read from start to finish, and its pages looked at
 | Web version | "two scripts", of three | corrected |
 
 The repositories `renavondata/jack` and `gfrmin/agent-court`, the commits `e580b64` and `007a007`, and gfrm.in/book opened without a login on 28 December.
+
+## Round 31 (28 December, draft 39)
+
+A cold read of draft 38, supplied by the author. Each point was checked against the text before it was taken.
+
+| Where | Point | Disposition |
+|---|---|---|
+| §1 | said that the regret bound "holds for the quantity tested"; §4.3 says that Proposition 3(b) bounds the size-weighted log loss and not the wealth | corrected |
+| §1 | the value test lacked the abstract's "once there are forecasts to aggregate" | added |
+| Figure 1 | "every act is an entry" read as a fact about the implementation | said to be the design, with §5.2 and §6 for where it falls short |
+| Proposition 5 | "the same prefix" was undefined, since W is indexed by blocks and M by items | a prefix of the log, each process read at its last block or item in it; the proof is unchanged |
+| §6 | α was not stated for the recomputation | 0.05, as `block_on_log.py` sets it (`ALPHA`) |
+| §2, §5.1 | pin, counsel, herald and the three secondary rules were used undefined | defined |
+| References | Bröcker, Pitt et al., Schneier and Kelsey, and Brier lacked pages or a DOI | completed from Crossref, 28 December |
+| PDF | no title or author metadata; repositories not linked | added |
+| This file | headed "draft 2" | corrected |
+
+The reader re-ran `sim_filtration.py` and reported 13.25% at n = 20, 50.35% at n = 50 and no crossing of the block form, as §4.3 says.
