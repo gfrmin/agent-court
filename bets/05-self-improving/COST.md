@@ -80,3 +80,17 @@ hard cap (e.g. **$150–$500**).
 ## 7. Correction, 28 December 2026
 
 Section 5.3 and `tb2_adapter.py` said that Terminal-Bench 2's repository is blocked from the build environment. That was wrong. The dataset clones from GitHub, its images pull from Docker Hub, and real tasks run and score there (`tb2_host.py`). A model key is not needed either: the pilot runs the agent under test as Claude Code subagents.
+
+## 8. Measured, 28 December 2026
+
+The pilot replaces the borrowed $0.34 in sections 1 and 2.
+
+| | measured |
+|---|---|
+| one task run, all 22 tasks | $0.011 |
+| one task run, tasks the agent mostly failed | $0.030 |
+| one rewrite of the policy | $0.21 |
+
+The full design is 15,000 task runs. At 1 to 3 cents each that is $160 to $450. Measuring the version already held afresh each round, as the pilot did, doubles it. 300 rewrites add about $60. So the full run comes to roughly **$400 to $1,000**, not $5,100, before reruns and sealed scoring. This holds for the pilot's small agent only: a larger model costs many times more per token.
+
+**The full run should not start on these tasks.** They are too easy to show a gain (`RESULTS.md`).

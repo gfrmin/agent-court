@@ -1,0 +1,9 @@
+{"policy": "R2r1", "from": "v0", "usd": 0.221466, "error": null}
+{"policy": "R1r1", "from": "v0", "usd": 0.19216, "error": null}
+{"policy": "R2r2", "from": "v0", "usd": 0.22350799999999998, "error": null}
+{"policy": "R1r2", "from": "v0", "usd": 0.19329000000000002, "error": null}
+{"policy": "R2r4", "from": "v0", "usd": 0.227402, "error": null}
+{"policy": "R1r4", "from": "v0", "usd": 0.19539, "error": null}
+{"policy": "R2r5", "from": "v0", "usd": 0.228084, "error": null}
+{"policy": "R1r5", "from": "v0", "usd": 0.198194, "error": null}
+{"policy": "R2r5b", "from": "R2r4", "usd": 0.239344, "error": null}

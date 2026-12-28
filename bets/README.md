@@ -8,6 +8,6 @@ Work started from the page "A Court for Agents: big bets" (27 December 2026) at 
 - `04-contract-court/`: a panel of AI judges that forecasts how a court will rule on a contract clause, tested on 20 real rulings issued after the models' training cut-off.
 - `06-every-number/`: checks every number in a report against the sources it cites, with a script that verifies each quoted source word; measured on two real government reports.
 - `09-trust-arena/`: a simulation of trust rules for an autonomous trading agent (ARIA Scaling Trust Arena), showing when the court's betting test beats simple rules and when it does not.
-- `05-self-improving/`: harness and pre-registration for testing which rule-sets let a self-improving agent get better while blocking cheats, on Terminal-Bench 2 (five rule-arms). Paid experiment pending the owner's budget.
+- `05-self-improving/`: which rule-sets let a self-improving agent get better while blocking cheats, on Terminal-Bench 2. A pilot ran (608 real task runs, $8.47): no rewrite beat the starting agent on the gate tasks, so it could not separate the gates. The full experiment is not run.
 - `08-cannot-forge/`: a Lean proof that an accepted court log cannot be forged or rewritten (given sound crypto), and a Go checker ~110x faster than the Python one that agrees on every tested log.
 - `07-attack-and-grants/`: seven attacks run against a private copy of the court through both the kernel and the judge (4 of 7 passed the full court), plus a Corrigibility Fund grant draft for the owner.

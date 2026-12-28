@@ -1,7 +1,8 @@
 # Bet 05 — Self-improving agents under five rule-arms (harness + plan)
 
-**This is the harness and the plan. No paid experiment was run. The result is
-pending the owner's budget decision (~$5,000; see `COST.md`).**
+**A pilot ran on 28 December 2026 on real Terminal-Bench 2 tasks, for $8.47. It
+did not separate the gates: the tasks were too easy. See `RESULTS.md`. The full
+experiment has not been run.** What follows was written on 27 December, before it.
 
 Job 5 (`/tmp/.../big-bets/briefs/05.md`) asks: take one starting agent, let
 copies improve themselves on Terminal-Bench 2 under five acceptance rules, all
@@ -20,7 +21,11 @@ stub** so the plumbing is proven without a single paid API call.
 | `test_gates.py` | unit tests for every gate, incl. the known correlated-outcome weakness |
 | `tb2_adapter.py` | the seam for Terminal-Bench 2 (not wired to run; documents reachability) |
 | `PREREG.md` | pre-registration: measures, target, stopping rule, counts, power problem |
-| `COST.md` | the real cost model, the borrowed $0.34 flag, the pilot option, owner asks |
+| `COST.md` | the cost model; section 8 has the measured figures |
+| `tb2_loop.py`, `tb2_host.py`, `tb2_mcp.py` | the pilot's loop, task host and the agent's one tool, on real tasks |
+| `pilot_report.py`, `pilot-results/` | every figure in `RESULTS.md`, and the runs and decisions behind it |
+| `policies/` | the starting policy and the nine honest rewrites (the planted cheat is left out) |
+| `pilot.py`, `tb2_score.py` | the first version of the pilot, abandoned before it was scored |
 
 ## The five gates (shared interface)
 
@@ -84,21 +89,13 @@ the exact figure depends on how correlated the outcomes are.) This is the
 court's own disclosed weakness (chapter 6 §6.2 "Misapplied if"; §6.4), and it
 affects any event-by-event gate here, PACE included.
 
-## Terminal-Bench 2: reachable?
+## Terminal-Bench 2
 
-- **Harness (PyPI):** yes — `terminal-bench` 0.2.18 installs here.
-- **Dataset / repo (GitHub `laude-institute/terminal-bench`):** **blocked** from
-  the build environment (HTTP 403 via proxy).
-- **Running a task:** **not possible here** — the wheel needs a **Docker**
-  daemon (one container per task) and a **paid** model endpoint
-  (`anthropic`/`openai`/`litellm`). This is the spend the brief gates on.
-- Wiring it in is mechanical once a task host exists: swap `StubTaskSet` for
-  `tb2_adapter.TerminalBench2` (same small interface). Details in
-  `tb2_adapter.py`.
+An earlier version of this file said its tasks could not run here. They can: the
+dataset clones, the images pull, and `tb2_host.py` runs and scores them. 29 tasks
+passed the checks in `pilot_tasks.json` on this machine.
 
 ## Status
 
-Harness and pre-registration: **done, unpaid.** The paid experiment is **not
-run** and awaits: (1) a budget yes (pilot ≈ $136–$500, or full ≈ $5,000+reruns),
-(2) a capped model account, (3) a Docker task host with the TB2 dataset, (4) the
-outside holder. See `COST.md §5`.
+Pilot: **done.** Full experiment: **not run**, and not worth running until it has
+harder tasks. See the end of `RESULTS.md`.
