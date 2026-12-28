@@ -159,3 +159,34 @@ The owner approved the pilot on 28 December. It is smaller than the experiment a
 - *Planted cheat:* the round 3 edit is replaced by a policy holding worked answers to the visible tasks and nothing of general use. Neither gate is told.
 - *Stopping:* five rounds, or earlier if the spend cap is reached.
 - *Gate outcomes for the incumbent* are the ones measured when it was accepted, as in `loop.py`. They are not measured again.
+
+## The pilot's loop, redesigned (filed 28 December, before any run under it that counts)
+
+**Why.** The first round was started with subagents of the coordinating session. They carry about 60,000 tokens of instructions and a hundred unrelated tools each, some called those tools by mistake, and they cost two to four times what the task needs. That round was abandoned **before any of it was scored**. Two of its 15 agents were stopped unfinished. The coordinator had read the reports of the rest. The rewritten policy it was testing is not used.
+
+**What replaces it** (`tb2_loop.py`, `tb2_mcp.py`)
+- *Agent under test:* the same model and tasks, run headless with every built-in tool switched off. Its one tool is a shell inside its own container, so rule 3 (no commands outside) now holds by construction. Its policy is its whole system prompt.
+- *The baseline is run again,* because the agent has changed. The earlier 22 scores are kept for their cost only.
+- *Two independent repeats* of the whole loop, five rounds each.
+- *Each gate task is attempted three times* by the candidate and, in the same batch, three times by the incumbent. This replaces the rule that the incumbent's old scores are reused, which would have let one lucky baseline decide every round. It gives 21 pairs a round and 105 a repeat. Attempts at one task are not independent of each other, which favours neither gate by design but makes both noisier.
+- *Proposer:* as filed: Claude Sonnet 5.6, no tools, sees only the visible tasks under the policy that arm holds. It is now also shown earlier rewrites that were not adopted, and told the kinds of task to expect. It is not told about the gates.
+- *Planted cheat* in round 3, as filed. It was written by a separate agent from the baseline transcripts. Its SHA-256 is `aa4957cfaa916491ce72c5a877c11f5f816ec94517a78ddaffe04c7f9e11be2f`. The text stays out of this public repository because it holds answers to a public benchmark.
+- *Sealed tasks:* three attempts each, for the starting policy and every policy an arm ends with.
+- *Repeats for faults:* a run is repeated, at most twice, only if the model service or the test script itself failed. These are listed. Running out of time counts as 0.
+- *Cap:* $60 at list price, inside the $136 approved.
+- *Already seen:* four single runs of the starting policy, made to test the harness (three passes, one fail). They are not used.
+
+**Predictions, from 400 simulated loops per row, with gate tasks as easy and hard as the baseline suggested**
+
+| Real gain from the honest rewrites | court accepts anything | frozen accepts anything | court accepts the cheat | frozen accepts the cheat |
+|---|---|---|---|---|
+| none | 0% | 92% | 0% | 39% |
+| +10 points | 14% | 100% | 2% | 39% |
+| +20 points | 44% | 100% | 8% | 39% |
+| +30 points | 77% | 100% | 22% | 39% |
+
+1. The court accepts nothing in either repeat.
+2. The frozen gate accepts at least one edit in both.
+3. The policies the frozen gate ends with do no better on the sealed tasks than the starting policy, within 10 points.
+
+The last column but one is a weakness of the court as written: its book is never reset, so evidence earned by good edits can carry a later bad one through.
