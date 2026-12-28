@@ -18,9 +18,9 @@ import os
 import subprocess
 import sys
 
-COURT = "./court  # a private copy, built by build_court.py (not in this repo)"
-RES = "<scratch>
-OUT = "<scratch>
+COURT = os.environ.get("COURT_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "court"))  # private copy; never committed
+RES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "results.json")
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "rivals.json")
 
 
 def git(*args):

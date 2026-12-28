@@ -17,7 +17,7 @@ The question: when an agent rewrites itself to get better at real coding tasks, 
 
 ## Pending the owner's decision
 
-Terminal-Bench 2 is pip-installable here (`terminal-bench 0.2.18`) but not runnable: the dataset and repo are blocked by this machine's network, and a real run needs Docker and a paid model endpoint. The swap from the stub to the real benchmark is mechanical (`tb2_adapter.py`).
+**Corrected 28 December:** an earlier version said Terminal-Bench 2 could not run in this environment. It can: `tb2_host.py` runs and scores real tasks here. The owner approved the pilot, and its rules are filed at the end of `PREREG.md`.
 
 From `COST.md`: the full run — 30 agents × 10 rounds × 50 tasks = 15,000 task-runs — is about **$5,100** at a borrowed SWE-bench figure of $0.34/task (Terminal-Bench is likely higher), before reruns and sealed scoring. A small pilot of just the court and the frozen evaluator — 4 agents × 5 rounds × 20 tasks = 400 runs — is about **$136** (about $408 at 3× reruns).
 

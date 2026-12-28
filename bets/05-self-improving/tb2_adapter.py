@@ -3,7 +3,10 @@
 free StubTaskSet.  NOT wired to run here: running it costs paid model calls and
 needs Docker, so this file documents the seam and refuses to run tasks.
 
-Reachability from THIS environment (checked 2026-12-27)
+CORRECTION, 28 December 2026: the claim below that GitHub is blocked was wrong.
+tb2_host.py runs and scores real Terminal-Bench 2 tasks in the same environment.
+
+Reachability from THIS environment (checked 2026-12-27; WRONG on GitHub and Docker)
 -------------------------------------------------------
   * PyPI: the `terminal-bench` package (v0.2.18, Python >= 3.12) DOWNLOADS and
     installs here.  So the harness code is reachable.

@@ -26,7 +26,7 @@ Usage:
 import json, math, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-BUILD = "<BUILD_DIR>  # the holder's build/ folder (items_post, items_pre), kept out of this repo"
+BUILD = os.environ.get("BUILD_DIR", os.path.join(HERE, "build"))  # the holder's items; not in this repo
 
 def load_json(p):
     with open(p) as f:
