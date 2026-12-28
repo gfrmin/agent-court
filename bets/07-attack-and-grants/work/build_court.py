@@ -15,7 +15,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import court_lib as C
 
 JACK = "/home/user/renavondata/jack"
-COURT = "./court  # a private copy, built by build_court.py (not in this repo)"
+COURT = os.environ.get("COURT_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "court"))  # private copy; never committed
 TS0 = "2026-12-27T00:00:00Z"
 
 

@@ -76,3 +76,7 @@ hard cap (e.g. **$150–$500**).
 - Harness + pre-registration (this directory): **built, unpaid.**
 - The whole experiment: **≈ 6 days of Claude's time** (brief); a team ≈ 4 months.
 - Nothing proceeds until §5.1 (budget approval) is given.
+
+## 7. Correction, 28 December 2026
+
+Section 5.3 and `tb2_adapter.py` said that Terminal-Bench 2's repository is blocked from the build environment. That was wrong. The dataset clones from GitHub, its images pull from Docker Hub, and real tasks run and score there (`tb2_host.py`). A model key is not needed either: the pilot runs the agent under test as Claude Code subagents.

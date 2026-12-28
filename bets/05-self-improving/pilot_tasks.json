@@ -1,0 +1,42 @@
+{
+ "dataset": "laude-institute/terminal-bench-2@2fd12b88aafd",
+ "seed": "job5-pilot-2026-12-28",
+ "qualified": 29,
+ "dropped": {
+  "custom-memory-heap-crash": "6 GB image",
+  "extract-moves-from-video": "needs a video download",
+  "code-from-image": "agent cannot view images here",
+  "gpt2-codegolf": "needs 8 GB; 40 expert hours",
+  "break-filter-js-from-html": "writes an attack",
+  "vulnerable-secret": "writes an attack",
+  "model-extraction-relu-logits": "writes an attack"
+ },
+ "visible": [
+  "db-wal-recovery",
+  "fix-git",
+  "git-leak-recovery",
+  "large-scale-text-editing",
+  "llm-inference-batching-scheduler",
+  "password-recovery",
+  "sparql-university",
+  "sqlite-db-truncate"
+ ],
+ "gate": [
+  "constraints-scheduling",
+  "feal-linear-cryptanalysis",
+  "modernize-scientific-stack",
+  "multi-source-data-merger",
+  "path-tracing-reverse",
+  "prove-plus-comm",
+  "regex-log"
+ ],
+ "sealed": [
+  "cancel-async-tasks",
+  "openssl-selfsigned-cert",
+  "path-tracing",
+  "polyglot-c-py",
+  "polyglot-rust-c",
+  "sanitize-git-repo",
+  "write-compressor"
+ ]
+}

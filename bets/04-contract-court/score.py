@@ -19,6 +19,7 @@ for f in os.listdir(key_dir):
         ans[d['id']] = int(d['answer'])
 # predictions
 rows = [json.loads(l) for l in open(preds_path) if l.strip()]
+rows = [{'id': r['id'], **r['forecasters']} if 'forecasters' in r else r for r in rows]
 by_id = {r['id']: r for r in rows}
 ids = sorted(i for i in ans if i in by_id)
 missing = sorted(set(ans) - set(by_id))

@@ -23,9 +23,9 @@ signature verifies, a throwaway key is not weak, the pubkey blob parses). The
 baseline is accepted by the kernel (5,567 entries) and by the judge self-check.
 
 Everything replays from one command: `python3 work/build_court.py` then
-`python3 work/attacks.py` (and `python3 work/rivals.py`). Scripts and the built
-court are under
-`<scratch>
+`python3 work/attacks.py` (and `python3 work/rivals.py`). The private court
+is built in `work/court/` (or `$COURT_DIR`) and is not committed. The attacks take
+about six minutes; a rebuild on 28 December gave identical results.
 
 ## The attack table
 
