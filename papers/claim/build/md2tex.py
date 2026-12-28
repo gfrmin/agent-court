@@ -9,6 +9,10 @@ import os, re, sys, subprocess, unicodedata, pathlib
 
 src, outdir = sys.argv[1], pathlib.Path(sys.argv[2])
 md = open(src, encoding="utf-8").read()
+# the author's email: CLAIM_EMAIL, or the one on the draft's author line; never a placeholder
+EMAIL = os.environ.get("CLAIM_EMAIL") or next(iter(re.findall(r"[\w.+-]+@[\w-]+\.[\w.]+", md[:600])), None)
+if not EMAIL:
+    sys.exit("no author email: set CLAIM_EMAIL or put it on the draft's author line")
 
 # ---------- split off parts ----------
 title = re.search(r"^# (.+)$", md, re.M).group(1).strip()
@@ -26,7 +30,7 @@ def surnames(authors):
     # "Jensen, M. C. & Meckling, W. H." -> ["Jensen","Meckling"]; et al. flagged
     etal = "et al." in authors
     a = authors.replace("et al.", "")
-    parts = re.split(r"\s*&\s*|,\s*(?=[A-Z][a-zäöüé\-]+(?: [A-Z][a-z]+)?,)", a)
+    parts = re.split(r"\s*&\s*|,\s*(?=[^\W\d_][\w\-]+(?: [^\W\d_][\w\-]+)?,)", a)
     names = []
     for p in parts:
         p = p.strip().strip(",")
@@ -177,6 +181,9 @@ for k, v in PH.items():
     tex = tex.replace(k, v)
     abstract_tex = abstract_tex.replace(k, v)
 assert "QQCITE" not in tex, re.findall(r"QQCITE\d+QQ", tex)[:5]
+# let long file paths break after a slash or a hyphen, so they stay inside the margin
+tex = re.sub(r"\\texttt\{((?:transcripts|tools|judge)/[^{}]*)\}",
+             lambda m: r"\texttt{" + re.sub(r"(?<=\w)([/-])(?=\w)", r"\1\\allowbreak{}", m.group(1)) + "}", tex)
 
 # propositions and proofs
 def props(t):
@@ -271,7 +278,7 @@ preamble = r"""\documentclass[11pt,a4paper]{article}
 """
 doc = preamble + r"""
 \title{""" + title + r"""}
-\author{Guy Freeman\\[2pt]\normalsize Independent researcher, Hong Kong\\\normalsize\texttt{""" + os.environ.get("CLAIM_EMAIL", "[email]") + r"""}}
+\author{Guy Freeman\\[2pt]\normalsize Independent researcher, Hong Kong\\\normalsize\texttt{""" + EMAIL + r"""}}
 \date{""" + os.environ.get("CLAIM_DATE", "Draft, 26 November 2026") + r"""}
 \begin{document}
 \maketitle

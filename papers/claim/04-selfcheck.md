@@ -451,3 +451,18 @@ Draft 37 removes the one citation of a private email. §4.4 and §7 now say of t
 
 No sentence now says the records are discarded or erased, and none says they are kept. No other text is changed. This round had no cold read.
 
+## Round 30 (28 December, draft 38)
+
+The built PDF of draft 37 was read from start to finish, and its pages looked at, which no earlier round had recorded.
+
+| Where | Fault | Correction |
+|---|---|---|
+| Title page | printed the placeholder `[email]` | the build takes the address from the draft's author line and stops if there is none |
+| §4.2 | "Perdomo, Zrnic and Hardt 2020" for a paper of four authors; the draft had it right, and the converter dropped "Mendler-Dünner" | converter fixed; the other 88 labels were read against their references and are right |
+| Figure 1 | "powers of the next layer, by promote", and a caption saying that a layer's powers grow only when both tests cross, against §5.1: promotion gates the order of the layers, and keys are the operator's grants | the arrow and the caption now speak of the next layer's window |
+| Figure 1 | two labels crossed by arrows | moved |
+| §5.2 | a file path ran into the margin | long paths may break |
+| Disclosure | cited the issue titles of a repository readers cannot open | says that it is private |
+| Web version | "two scripts", of three | corrected |
+
+The repositories `renavondata/jack` and `gfrmin/agent-court`, the commits `e580b64` and `007a007`, and gfrm.in/book opened without a login on 28 December.

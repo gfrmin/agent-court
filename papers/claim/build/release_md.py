@@ -12,7 +12,6 @@ title = d.splitlines()[0].lstrip("# ").strip()
 abstract = d[d.index("## Abstract\n") + len("## Abstract\n"):d.index("\n---\n\n## 1 Introduction")].strip()
 assert len(abstract) <= 1920, len(abstract)
 ntables = len(re.findall(r'^\*\*Table \d+\.', d, flags=re.M))
-email_note = '' if os.environ.get('CLAIM_EMAIL') else '- Put your email in the author block: `CLAIM_EMAIL=... ./release.sh` rebuilds with it.\n'
 
 # gfrm.in: front matter, a pointer to the preprint, then the paper from the reading note on
 start = d.index("- *Square brackets give")
@@ -25,7 +24,7 @@ math: true
 summary: "{abstract.split('. ')[0]}."
 ---
 
-*This is the web version of a preprint: arXiv:XXXX.XXXXX [cs.AI]. The Lean proofs and the two scripts it relies on are ancillary files there.*
+*This is the web version of a preprint: arXiv:XXXX.XXXXX [cs.AI]. The Lean proofs and the three scripts it relies on are ancillary files there.*
 
 '''
 (out / "law-before-the-agent.md").write_text(front + body, encoding="utf-8")
@@ -54,8 +53,5 @@ meta = f"""# arXiv submission metadata
 **Licence:** your choice; CC BY 4.0 lets anyone reuse the text with credit.
 
 **Files:** upload `law-before-the-agent-arxiv.tar.gz`. It holds `paper.tex`, `figure.tex` and `anc/` (the Lean project, `sim_filtration.py`, `block_on_log.py`, `resolution_check.py` and `04-selfcheck.md`). arXiv builds it with pdflatex and needs no BibTeX run.
-
-**Before submitting:**
-{email_note}- A first submission to cs.AI needs an endorsement from someone who has published there.
 """
 (out / "arxiv-metadata.md").write_text(meta, encoding="utf-8")

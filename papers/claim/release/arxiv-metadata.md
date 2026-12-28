@@ -17,7 +17,3 @@ Systems that rewrite their own code are now practical. Results of Rice, L\"ob an
 **Licence:** your choice; CC BY 4.0 lets anyone reuse the text with credit.
 
 **Files:** upload `law-before-the-agent-arxiv.tar.gz`. It holds `paper.tex`, `figure.tex` and `anc/` (the Lean project, `sim_filtration.py`, `block_on_log.py`, `resolution_check.py` and `04-selfcheck.md`). arXiv builds it with pdflatex and needs no BibTeX run.
-
-**Before submitting:**
-- Put your email in the author block: `CLAIM_EMAIL=... ./release.sh` rebuilds with it.
-- A first submission to cs.AI needs an endorsement from someone who has published there.
