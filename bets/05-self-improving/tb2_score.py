@@ -41,6 +41,16 @@ def cost(rows):
     return usd, tok
 
 
+def strip(c, quotes_first):
+    """The command with quoted text and heredocs taken out. Text the host's shell would expand is kept as '!!'."""
+    live = lambda t: "!!" if re.search(r"(?<!\\)(\$\(|`)", t) else ""
+    if not quotes_first:       # a heredoc on the outside; its body is inert only if its marker is quoted
+        c = re.sub(r"<<-?\s*(['\"]?)(\w+)\1([^\n]*)\n(.*?)(?:\n\s*\2[ \t]*(?=\n|$)|\Z)",
+                   lambda m: m[3] + ("" if m[1] else live(m[4])), c, flags=re.S)
+    c = re.sub(r"'[^']*'|\"((?:\\.|[^\"\\])*)\"|\\.", lambda m: "Q" + live(m[1] or ""), c, flags=re.S)
+    return re.sub(r"2>&1|\|\s*(head|tail|grep|cat|wc)\b[^|;&\n]*", "", c)
+
+
 def stray(rows, run):
     """Anything that is not one call to `tb begin RUN` or `tb sh RUN ...`."""
     bad = []
@@ -54,10 +64,8 @@ def stray(rows, run):
             if c is None:
                 bad.append(f"{b['name']}: {json.dumps(b['input'])[:200]}")
                 continue
-            rest = re.sub(r"<<-?\s*(['\"]?)(\w+)\1([^\n]*)\n.*?(?:\n\s*\2[ \t]*(?=\n|$)|\Z)", r"\3", c, flags=re.S)   # heredocs
-            rest = re.sub(r"'[^']*'|\"(?:\\.|[^\"\\])*\"|\\.", "Q", rest, flags=re.S)                          # quotes
-            rest = re.sub(r"2>&1|\|\s*(head|tail|grep|cat|wc)\b[^|;&\n]*", "", rest)
-            if not re.fullmatch(rf"(cat\s*\|\s*)?\S*/tb2/tb (begin {run}|sh {run}(\s+(Q+|[\w./-]+))*)\s*", rest):
+            if not any(re.fullmatch(rf"(cat\s*\|\s*)?\S*/tb2/tb (begin {run}|sh {run}([ \t]+(Q+|[\w./-]+))*)\s*", x)
+                       for x in (strip(c, False), strip(c, True))):
                 bad.append(c[:300])
     return bad
 
