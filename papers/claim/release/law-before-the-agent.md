@@ -30,8 +30,8 @@ The difficulty is old in economics and older in law. Delegation carries agency c
 **The main idea.** We argue that a self-modifying agent can be trusted only as far as an institution it cannot reach can test it. That institution should be built first, tested first on its builders, and allowed to grow only by valid sequential tests on its own record. The institution keeps a book on itself rather than a proof of itself, and the book can show the institution wrong.
 
 **Contributions.**
-1. *A design* (§§3–5). The institution that judges a self-modifying agent is built before the agent and imposed first on the model sessions that build it. Its law is a fold over a signed, append-only log; claims of merit count only as forecasts under the logarithmic score; and each layer after the record is frozen, and the next begun, only when sequential tests pass, of liveness, measured by the principal's repairs, and of predictive value. §3 sets out the results behind each ingredient, as design arguments rather than proofs of necessity.
-2. *Six propositions* (§4), none mathematically new, stating the construction's guarantees exactly. The value test is given in a block form, which keeps its level when outcomes resolve together, and whose regret bound holds for the quantity tested. We show by example and simulation that the per-event form does not keep its level. The statistical core is machine-checked in Lean 4 with Mathlib.
+1. *A design* (§§3–5). The institution that judges a self-modifying agent is built before the agent and imposed first on the model sessions that build it. Its law is a fold over a signed, append-only log; claims of merit count only as forecasts under the logarithmic score; and each layer after the record is frozen, and the next begun, only when sequential tests pass, of liveness, measured by the principal's repairs, and, once there are forecasts to aggregate, of predictive value. §3 sets out the results behind each ingredient, as design arguments rather than proofs of necessity.
+2. *Six propositions* (§4), none mathematically new, stating the construction's guarantees exactly. The value test is given in a block form, which keeps its level when outcomes resolve together. A regret bound holds for the aggregate's cumulative log loss, not for the wealth that is tested. We show by example and simulation that the per-event form does not keep its level. The statistical core is machine-checked in Lean 4 with Mathlib.
 3. *Evidence from a public record* (§6). A reference implementation has run in public since October 2026, with a signed log that dates each step. Recomputed retrospectively under a stated protocol, its value evidence survives only against a base rate pooled across datasets. The institution's own book thus shows that its first evidence of value rested on a weak baseline. The record also shows how far promotion has governed so far: it has gated the order of the layers, and has twice closed a layer or a part of one on sequential tests, the second time on the value evidence that this audit weakens (§6); only the first has yet been followed by a next window, and no rule yet ties the grant of keys to promotion (§5.1).
 
 This is a design paper with proved guarantees and one empirical check. It contains no evaluation of a self-modifying agent: in the reference implementation the agent is the last layer, and it has not been built. Nor does it validate the institution. The record shows the design's ingredients running, and one of its tests exposing the institution's own weak evidence. It does not show that growing by these tests improves on simpler governance, nor that passing them predicts useful or safe autonomy.
@@ -60,7 +60,7 @@ A fourth, which we call *loop*, is that the simplest optimal regulator is a mode
 
 **Threat model.** We trust the operator's genesis key and his reading of what he signs, the host and CI provider that run the judge, and SHA-256 and Ed25519. We trust no proposer, including the model sessions that build the institution and, later, the agent. We trust no claim that the record cannot recompute, with three exceptions. Promotion evidence is checked for presence and hash, not truth, and the operator attests its contents [SPEC §10, item 15]. A resolution's outcome is taken as entered: the kernel checks that it names an outcome and some evidence [SPEC §5], not that the evidence implies it, and one resolution on the record is known to be wrong and stands [REPORT, C1a §4]; §6 counts twelve more by seq 7809 whose outcome contradicts the instant they quote as evidence. Times are those the entries carry, checked only for format and order. The guarantees below therefore concern the recorded outcomes and times. The construction aims to make every untrusted party's influence pass through entries that the checker admits and the ledger scores. It does not defend against a compromised host, or against an operator acting against his own utility.
 
-**Terms.** *Value* means predictive advantage over a stated base rate, not the principal's utility. An act is *priced* when it enters a statistic that can fail a window (§4.5). The *kernel* is the validity predicate (§4.1). The *judge* is the CI that runs both kernels, the tests and the *evaluator*, which computes the promotion criteria from the log and the tree. The *clerk* derives obligations from the state and the clock (§4.3). Only the kernel is small and duplicated; the trusted base around it is much larger (§4.4).
+**Terms.** *Value* means predictive advantage over a stated base rate, not the principal's utility. An act is *priced* when it enters a statistic that can fail a window (§4.5). The *kernel* is the validity predicate (§4.1). The *judge* is the CI that runs both kernels, the tests and the *evaluator*, which computes the promotion criteria from the log and the tree. The *clerk* derives obligations from the state and the clock (§4.3). A *pin* is a test paired with a deliberately broken copy of the code, a mutant, which it must catch, or *kill*. *Counsel* is the operator's advisory model session, which drafts briefs and rulings; the *herald* is the process that merges what the judge has passed. Only the kernel is small and duplicated; the trusted base around it is much larger (§4.4).
 
 ---
 
@@ -215,7 +215,7 @@ A retry therefore costs no α, provided the process, the null and the protocol c
 
 What Proposition 4 controls is the probability of *ever* promoting while the institution never beats $p_0$. It does not test the current window alone. Earlier wealth can carry a later window. While $\hat q_j > p_0$, each new failure multiplies the wealth by $(1-\hat q_j)/(1-p_0) < 1$, which is small when $\hat q_j$ is high. When $\hat q_j \le p_0$ the stake is zero and the wealth does not move (§8).
 
-**Proposition 5 (conjunctive promotion).** Suppose promotion requires $W_t \ge 1/\alpha$ and $M_t \ge 1/\alpha$ at the same prefix, together with conditions that are checked exactly (pins killed, checkers agreeing, no veto). Then under any joint law in which $H_0^{\mathrm{val}}$ *or* $H_0^{\mathrm{live}}$ holds, the probability that promotion ever occurs is at most $\alpha$.
+**Proposition 5 (conjunctive promotion).** Suppose promotion requires $W_t \ge 1/\alpha$ and $M_t \ge 1/\alpha$ at the same prefix of the log, each read at the last block or item realised within it, together with conditions that are checked exactly (every pin killed, the two kernels agreeing, no veto). Then under any joint law in which $H_0^{\mathrm{val}}$ *or* $H_0^{\mathrm{live}}$ holds, the probability that promotion ever occurs is at most $\alpha$.
 
 *Proof.* The promotion event lies inside $\{\sup W \ge 1/\alpha\}$ and inside $\{\sup M \ge 1/\alpha\}$. Bound it by whichever of these the true null controls. This is the intersection–union principle [Berger 1982]. $\square$
 
@@ -266,7 +266,7 @@ Human oversight load has been measured before, for instance as interventions per
 ### 5.1 The order follows from the dependencies
 
 In this design, each layer presupposes the one before it:
-- A score needs a record, and a record needs the three secondary rules, so the record (C0) comes first.
+- A score needs a record, and a record needs Hart's three secondary rules, of recognition, change and adjudication (Table 1), so the record (C0) comes first.
 - An overdue forecast is the first obligation this record holds, so the ledger (C1a) precedes the clerk (C1b) [CHARTER A3.1].
 - An election of proposers needs scores, and scores need resolutions that land on time, so the election (C2) comes next.
 - The agent (C3) comes last, because everything it may not touch must already exist.
@@ -327,7 +327,7 @@ Fourth, the outcomes. A freshness forecast claims that a page shows a last-updat
 - **Events.** They are the value events the implementation's own code selects, without its gate on the attack simulator.
 - **Sittings.** An event belongs to the sitting of its forecast cutoff only if some party forecast it before that cutoff; 19 resolved events with no such forecast are not members. Its deadline is the latest `resolves_by` among those forecasts. A sitting is scored once every member has resolved or passed its deadline. A resolution that lands after the deadline does not count: the event expired at the deadline. A sitting none of whose members resolved in time contributes the factor 1 and does not advance its class's stake count. That gives 476 sittings scored and 4 still pending at the time of observation. 170 member events expired, 168 of them resolved only after the deadline, and the statistic uses the events that resolved in time (§4.3).
 - **Information.** Base rates, mixture weights and stakes use only what was recorded before the sitting's cutoff. The weights use every member event resolved by its deadline and before the cutoff, across classes and from partly resolved sittings; base rates use every resolution recorded before the cutoff. So Proposition 3(b)'s regret bound applies neither class by class nor over the whole sequence.
-- **Classes.** Every sitting, pending or not, is assigned when its cutoff passes, so the assignment does not change as later outcomes arrive. The sittings fall into five lag classes, with the thresholds $\ell(\ell+1)/\alpha$ of §4.3.
+- **Classes.** Every sitting, pending or not, is assigned when its cutoff passes, so the assignment does not change as later outcomes arrive. The sittings fall into five lag classes, with the thresholds $\ell(\ell+1)/\alpha$ of §4.3 at $\alpha = 0.05$: 40 for the first class and 120 for the second.
 - **Forecasters.** Almost all the forecasts in the implementation's 2,820 selected events come from one party: 2,795 from reviewer sessions and 12 from builders. The forecasting procedure is one small model: of the log's 2,887 freshness forecasts, 2,869 name their model in their arguments, and all of those name `openai/gpt-5.4-mini` [log at seq 7809].
 
 The results depend on the base rate:
@@ -421,7 +421,7 @@ Claude drafted the charter and the specification [CHARTER, head; commit trailers
 
 ## Code and data
 
-- Repository, with the log, kernels, judge, briefs and rulings: github.com/renavondata/jack.
+- Repository, with the log, kernels, judge, briefs and rulings: [github.com/renavondata/jack](https://github.com/renavondata/jack).
 - Ancillary files of this paper: `lean/`, the Lean proofs of §4 (`lake build`, with a table from propositions to theorems); `sim_filtration.py`, the simulations of §4.3; `block_on_log.py`, the recomputation of §6 with its ablations and both base rates, run in any checkout of the repository as `python3 block_on_log.py --rev e580b64`; it reads that commit by `git show` and writes nothing. `resolution_check.py`, the check of §6 on the outcomes of the freshness resolutions, run the same way. `04-selfcheck.md`, the check of each factual claim against its source, round by round.
 - Founding note: "The Science Was Done. The Engineering Wasn't.", gfrm.in, 1 November 2026.
 
@@ -437,8 +437,8 @@ Claude drafted the charter and the specification [CHARTER, head; commit trailers
 - Bai, Y., Kadavath, S., Kundu, S., Askell, A. et al. (2022). Constitutional AI: Harmlessness from AI feedback. arXiv:2212.08073.
 - Berger, R. L. (1982). Multiparameter hypothesis testing and acceptance sampling. *Technometrics* 24(4):295–300. doi:10.2307/1267823
 - Bracale Syrnikov, M., Pierucci, F., Galisai, M., Prandi, M. et al. (2026). Institutional AI: Governing LLM collusion in multi-agent Cournot markets via public governance graphs. arXiv:2601.11369.
-- Brier, G. W. (1950). Verification of forecasts expressed in terms of probability. *Monthly Weather Review* 78(1):1–3.
-- Bröcker, J. (2009). Reliability, sufficiency, and the decomposition of proper scores. *Quarterly Journal of the Royal Meteorological Society*. doi:10.1002/qj.456; arXiv:0806.0813.
+- Brier, G. W. (1950). Verification of forecasts expressed in terms of probability. *Monthly Weather Review* 78(1):1–3. doi:10.1175/1520-0493(1950)078<0001:VOFEIT>2.0.CO;2
+- Bröcker, J. (2009). Reliability, sufficiency, and the decomposition of proper scores. *Quarterly Journal of the Royal Meteorological Society* 135(643):1512–1519; arXiv:0806.0813. doi:10.1002/qj.456
 - Burns, B., Grant, B., Oppenheimer, D., Brewer, E. & Wilkes, J. (2016). Borg, Omega, and Kubernetes. *Communications of the ACM* 59(5):50–57. doi:10.1145/2890784
 - Cai, Q., Zhang, Y., Nie, J. et al. (2026). A theory of reliable self-evolution for agent harnesses. arXiv:2609.08175.
 - Cesa-Bianchi, N. & Lugosi, G. (2006). *Prediction, Learning, and Games.* Cambridge University Press. doi:10.1017/CBO9780511546921
@@ -451,7 +451,7 @@ Claude drafted the charter and the specification [CHARTER, head; commit trailers
 - Dawid, A. P. (1984). Present position and potential developments: Some personal views. Statistical theory: The prequential approach. *JRSS A* 147(2):278–292. doi:10.2307/2981683
 - de Moura, L. & Ullrich, S. (2021). The Lean 4 theorem prover and programming language. *CADE-28*, LNCS 12699:625–635. doi:10.1007/978-3-030-79876-5_37
 - Dennis, J. B. & Van Horn, E. C. (1966). Programming semantics for multiprogrammed computations. *Communications of the ACM* 9(3):143–155. doi:10.1145/365230.365252
-- Freeman, G. (2026). *A Court for Agents: Law, scoring and the self-modifying machine.* Online book, not peer-reviewed. gfrm.in/book; source github.com/gfrmin/agent-court, commit 007a007.
+- Freeman, G. (2026). *A Court for Agents: Law, scoring and the self-modifying machine.* Online book, not peer-reviewed. [gfrm.in/book](https://gfrm.in/book); source [github.com/gfrmin/agent-court](https://github.com/gfrmin/agent-court), commit 007a007.
 - Fuller, L. L. (1964). *The Morality of Law.* Yale University Press.
 - Gall, J. (1977). *Systemantics: How Systems Work and Especially How They Fail.* Quadrangle.
 - Gao, Z., Qi, Z. & Cui, Y. (2026). Trustworthy recursive self-improvement with statistical guarantees. arXiv:2611.10787.
@@ -488,9 +488,9 @@ Claude drafted the charter and the specification [CHARTER, head; commit trailers
 - Minsky, N. H. & Ungureanu, V. (2000). Law-governed interaction: a coordination and control mechanism for heterogeneous distributed systems. *ACM Transactions on Software Engineering and Methodology* 9(3):273–305. doi:10.1145/352591.352592
 - Murphy, A. H. (1973). A new vector partition of the probability score. *Journal of Applied Meteorology* 12(4):595–600. doi:10.1175/1520-0450(1973)012<0595:ANVPOT>2.0.CO;2
 - Nakajima, Y. (2026). Regimes: An auditable, held-out-gated improvement loop demonstrated on LongMemEval with ActiveGraph. arXiv:2606.10241.
-- Neal, M. (2026). SFA-Bench v2.0.0-alpha.2: Locked campaign execution and evidence capture. Software, released 13 July 2026, github.com/iotaverbum-core/sfa-bench.
+- Neal, M. (2026). SFA-Bench v2.0.0-alpha.2: Locked campaign execution and evidence capture. Software, released 13 July 2026, [github.com/iotaverbum-core/sfa-bench](https://github.com/iotaverbum-core/sfa-bench).
 - Perdomo, J., Zrnic, T., Mendler-Dünner, C. & Hardt, M. (2020). Performative prediction. *ICML 2020*, PMLR 119:7599–7609; arXiv:2002.06673.
-- Pitt, J., Schaumeier, J. & Artikis, A. (2012). Axiomatization of socio-economic principles for self-organizing institutions: concepts, experiments and challenges. *ACM Transactions on Autonomous and Adaptive Systems* 7(4). doi:10.1145/2382570.2382575
+- Pitt, J., Schaumeier, J. & Artikis, A. (2012). Axiomatization of socio-economic principles for self-organizing institutions: concepts, experiments and challenges. *ACM Transactions on Autonomous and Adaptive Systems* 7(4):1–39. doi:10.1145/2382570.2382575
 - Qin, X., Luan, S., Yang, C. & Li, Z. (2026). Governable individuals: An identity layer for embodied agents that keep learning. arXiv:2607.05463.
 - Ramdas, A., Grünwald, P., Vovk, V. & Shafer, G. (2023). Game-theoretic statistics and safe anytime-valid inference. *Statistical Science* 38(4):576–601. doi:10.1214/23-STS894
 - Rice, H. G. (1953). Classes of recursively enumerable sets and their decision problems. *Trans. AMS* 74(2):358–366. doi:10.1090/S0002-9947-1953-0053041-6
@@ -501,7 +501,7 @@ Claude drafted the charter and the specification [CHARTER, head; commit trailers
 - Savage, L. J. (1971). Elicitation of personal probabilities and expectations. *JASA* 66(336):783–801. doi:10.1080/01621459.1971.10482346
 - Schmidhuber, J. (2003). Gödel machines: Self-referential universal problem solvers making provably optimal self-improvements. arXiv:cs/0309048.
 - Schneider, F. B. (1990). Implementing fault-tolerant services using the state machine approach: A tutorial. *ACM Computing Surveys* 22(4):299–319. doi:10.1145/98163.98167
-- Schneier, B. & Kelsey, J. (1999). Secure audit logs to support computer forensics. *ACM Transactions on Information and System Security* 2(2):159–176.
+- Schneier, B. & Kelsey, J. (1999). Secure audit logs to support computer forensics. *ACM Transactions on Information and System Security* 2(2):159–176. doi:10.1145/317087.317089
 - Scrivens, A. (2026). Information-theoretic limits of safety verification for self-improving systems. arXiv:2603.28650.
 - Sengupta, B. (2026). Self-evolving agents with anytime-valid certificates. arXiv:2607.00871.
 - Shafer, G. & Vovk, V. (2019). *Game-Theoretic Foundations for Probability and Finance.* Wiley. doi:10.1002/9781118548035
