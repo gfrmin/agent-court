@@ -31,6 +31,10 @@ It needs Python 3.11 or later and the full history, of this repository and of th
 - Notes from one session to another also go at the end of `QUESTIONS.md`, with the date and who is writing.
 - Essays are written in `gfrmin/gfrminsite`, not here (D47).
 
+## Private data
+
+This repository is public. Never commit anything drawn from the owner's mail, Drive or bank, including totals and summaries, without asking the owner first. The same goes for pull requests, issues and comments. Check before you push: a later commit that removes it leaves it in the history.
+
 ## The branch `claim/paper`
 
 It holds the claim paper, "Law Before the Agent", in `papers/claim/`, with its own README. The paper is not part of the book, and the branch is not merged into `master` (D67). Leave it alone unless the paper is your job.
