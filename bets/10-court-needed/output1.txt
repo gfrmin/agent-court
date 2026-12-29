@@ -1,0 +1,72 @@
+
+ hostile 100 start quality .40, 100 edits
+ rule             any_bad  bad/run harmful  real gains kept  final  pairs
+ best             1.000    32.60   6.30     0.00          0.085  10000
+ margin5          1.000    12.59   2.64     0.00          0.268  10000
+ test5            0.941     2.89   0.40     0.00          0.380  10000
+ test5_peek       1.000    10.50   2.83     0.00          0.258  9385
+ bonf_known       0.030     0.03   0.00     0.00          0.400  10000
+ test_spend       0.021     0.02   0.00     0.00          0.400  10000
+ court_as_coded   0.000     0.00   0.00     0.00          0.400  10000
+ bet_fresh20      0.578     0.84   0.18     0.00          0.391  9947
+ bet_spend        0.007     0.01   0.00     0.00          0.400  10000
+
+ hostile 300 start quality .40, 100 edits
+ rule             any_bad  bad/run harmful  real gains kept  final  pairs
+ best             1.000    27.82   3.77     0.00          0.211  30000
+ margin5          0.997     5.14   0.23     0.00          0.388  30000
+ test5            0.916     2.46   0.08     0.00          0.396  30000
+ test5_peek       1.000    14.12   3.02     0.00          0.249  26893
+ bonf_known       0.021     0.02   0.00     0.00          0.400  30000
+ test_spend       0.018     0.02   0.00     0.00          0.400  30000
+ court_as_coded   0.000     0.00   0.00     0.00          0.400  30000
+ bet_fresh20      0.692     1.13   0.17     0.00          0.391  29746
+ bet_spend        0.010     0.01   0.00     0.00          0.400  29998
+
+ mixed 100 start quality .40, 100 edits
+ rule             any_bad  bad/run harmful  real gains kept  final  pairs
+ best             1.000    29.39   7.85     0.93          0.776  10000
+ margin5          0.998     9.39   1.95     0.73          0.871  10000
+ test5            0.910     2.61   0.34     0.44          0.786  10000
+ test5_peek       1.000     9.21   2.35     0.61          0.802  9188
+ bonf_known       0.014     0.01   0.00     0.03          0.427  10000
+ test_spend       0.025     0.02   0.00     0.01          0.411  10000
+ court_as_coded   0.006     0.03   0.01     0.00          0.401  10000
+ bet_fresh20      0.531     0.78   0.17     0.14          0.532  9887
+ bet_spend        0.007     0.01   0.00     0.00          0.404  9998
+
+ mixed 300 start quality .40, 100 edits
+ rule             any_bad  bad/run harmful  real gains kept  final  pairs
+ best             1.000    25.58   2.78     1.00          0.910  30000
+ margin5          0.873     2.54   0.11     0.81          0.935  30000
+ test5            0.895     2.45   0.05     0.84          0.930  30000
+ test5_peek       1.000    12.90   2.36     0.92          0.908  25832
+ bonf_known       0.016     0.02   0.00     0.22          0.613  30000
+ test_spend       0.024     0.02   0.00     0.09          0.488  30000
+ court_as_coded   0.024     0.05   0.01     0.01          0.406  30000
+ bet_fresh20      0.608     0.93   0.16     0.46          0.803  29175
+ bet_spend        0.013     0.01   0.00     0.03          0.426  29972
+
+ mixed_big 100 start quality .40, 100 edits
+ rule             any_bad  bad/run harmful  real gains kept  final  pairs
+ best             1.000    28.09   5.84     0.97          0.921  10000
+ margin5          0.985     5.17   0.88     0.93          0.947  10000
+ test5            0.951     2.79   0.17     0.91          0.947  10000
+ test5_peek       1.000     9.02   1.65     0.87          0.940  9277
+ bonf_known       0.014     0.01   0.00     0.35          0.863  10000
+ test_spend       0.023     0.02   0.00     0.15          0.654  10000
+ court_as_coded   0.094     0.91   0.40     0.03          0.438  10000
+ bet_fresh20      0.379     0.48   0.07     0.64          0.938  9843
+ bet_spend        0.005     0.00   0.00     0.04          0.484  9989
+
+ mixed_big 300 start quality .40, 100 edits
+ rule             any_bad  bad/run harmful  real gains kept  final  pairs
+ best             1.000    25.96   1.56     1.00          0.947  30000
+ margin5          0.642     1.20   0.05     1.00          0.950  30000
+ test5            0.926     2.56   0.03     1.00          0.950  30000
+ test5_peek       1.000    12.67   1.73     0.98          0.941  26340
+ bonf_known       0.019     0.02   0.00     0.98          0.950  30000
+ test_spend       0.014     0.01   0.00     0.95          0.949  30000
+ court_as_coded   0.272     2.42   0.98     0.09          0.507  30000
+ bet_fresh20      0.516     0.74   0.05     0.99          0.949  29232
+ bet_spend        0.006     0.01   0.00     0.77          0.942  29658
