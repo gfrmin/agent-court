@@ -1,0 +1,18 @@
+{
+ "holds": [
+  {
+   "court": "v0",
+   "frozen": "v0"
+  },
+  {
+   "court": "v0",
+   "frozen": "R2r5b"
+  }
+ ],
+ "sealed": {
+  "R2r5b": 19,
+  "v0": 18
+ },
+ "of": 21,
+ "spent": 8.47167707
+}

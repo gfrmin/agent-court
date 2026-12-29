@@ -1,0 +1,351 @@
+slug,department,month,rows,total,top1_share,top10_share,top30_share,url
+cabinet-office-2021-02,Cabinet Office,2021-02,591,128654319.58,0.194319,0.345711,0.487260,https://assets.publishing.service.gov.uk/media/6059d7c1e90e0724c0df4676/Annex-A-Expenditure-Over-25000-Feb-2021-CSV.csv
+cabinet-office-2022-10,Cabinet Office,2022-10,340,107522288.79,0.379989,0.624614,0.751343,https://assets.publishing.service.gov.uk/media/65095fe922a783001343e83b/Expenditure-over-25000-October-2022.xlsx-Sheet1.csv
+cabinet-office-2023-01,Cabinet Office,2023-01,410,74269911.57,0.118487,0.346927,0.549020,https://assets.publishing.service.gov.uk/media/6422fce62fa848000cec0db4/Expenditure-Over-25000-JANUARY-2023.csv
+cabinet-office-2024-09,Cabinet Office,2024-09,712,124335089.82,0.065267,0.270946,0.436951,https://assets.publishing.service.gov.uk/media/671bb1651037a76fc9903e54/Expenditure_Over__25_000_-_September_2024.csv
+cabinet-office-2024-10,Cabinet Office,2024-10,708,114582530.44,0.045110,0.212808,0.371862,https://assets.publishing.service.gov.uk/media/6740858553373262c0d825fe/Expenditure_Over__25_000_-_October_2024.csv
+cabinet-office-2025-03,Cabinet Office,2025-03,1166,338907672.43,0.230151,0.571954,0.662249,https://assets.publishing.service.gov.uk/media/682212f3ced319d02c906137/Expenditure_Over__25_000_-_March_2025__1_.csv
+defra-2024-02,Defra,2024-02,1298,176279898.98,0.022459,0.125240,0.239133,https://assets.publishing.service.gov.uk/media/66c5c28795bd109d30d76622/Defra__25K_February_2024_rev.csv
+defra-2024-03,Defra,2024-03,2239,425175693.94,0.047925,0.212626,0.314748,https://assets.publishing.service.gov.uk/media/66c5c30929be2af083dd278e/Defra__25K_March_2024_rev.csv
+defra-2024-04,Defra,2024-04,1648,473790942.05,0.023332,0.123152,0.225050,https://assets.publishing.service.gov.uk/media/67b496c04a80c6718b55bf16/Over+_25K++April+2024.csv
+defra-2024-06,Defra,2024-06,1160,260745587.45,0.078617,0.372148,0.473930,https://assets.publishing.service.gov.uk/media/66c5be3fe5e471d6d6b18de7/Defra__25k_June_2024.csv
+defra-2024-08,Defra,2024-08,1171,243808463.63,0.041693,0.194802,0.330731,https://assets.publishing.service.gov.uk/media/66fe5cef3b919067bb482b74/Defra_Over__25K_Transparency_report_Aug_2024.csv
+defra-2024-10,Defra,2024-10,1239,293970046.38,0.067061,0.199655,0.312027,https://assets.publishing.service.gov.uk/media/674d897e07045bdb881ee1f5/Defra__25K_October_2024.csv
+defra-2024-12,Defra,2024-12,1182,539022339.52,0.306110,0.533910,0.640821,https://assets.publishing.service.gov.uk/media/679ce790a9ee53687470a350/Over++_25K++December+2024.csv
+defra-2025-02,Defra,2025-02,1219,428534653.45,0.350030,0.488267,0.569408,https://assets.publishing.service.gov.uk/media/68133561c47c2060a9121747/Defra__25k_February_2025.csv
+defra-2025-03,Defra,2025-03,2467,808659966.00,0.222590,0.376259,0.466958,https://assets.publishing.service.gov.uk/media/6825d01185c0250741b014ca/Defra_25K_March_25.csv
+desnz-2023-12,DESNZ,2023-12,433,819103971.59,0.382125,0.782029,0.899934,https://assets.publishing.service.gov.uk/media/66a8aa4ffc8e12ac3edb06b6/DESNZ_December_2023.csv
+desnz-2024-01,DESNZ,2024-01,472,778997860.40,0.400515,0.819129,0.898796,https://assets.publishing.service.gov.uk/media/6716294596def6d27a4c9ac6/DESNZ_-_January_2024.csv
+desnz-2024-03,DESNZ,2024-03,810,1550790236.69,0.240523,0.734055,0.866440,https://assets.publishing.service.gov.uk/media/67162a9bd100972c0f4c9acc/DESNZ_-_March_2024.csv
+desnz-2024-04,DESNZ,2024-04,449,877740468.11,0.524073,0.848304,0.909831,https://assets.publishing.service.gov.uk/media/68133ae178c6bd18cfbba7e4/DESNZ_-_April_2024.csv
+desnz-2024-05,DESNZ,2024-05,522,883151461.15,0.375926,0.815283,0.896094,https://assets.publishing.service.gov.uk/media/68133b5e78c6bd18cfbba7e5/DESNZ_-_May_2024.csv
+dfe-2024-12,DfE,2024-12,27157,10874610106.39,0.169986,0.325740,0.384006,https://assets.publishing.service.gov.uk/media/67bc3c12ba253db298782c65/DFE_Transparency__25k_DEC24.csv
+dft-2014-11,DfT,2014-11,9494,1436353501.11,0.200155,0.663838,0.732616,https://assets.publishing.service.gov.uk/media/5a7e4be840f0b62305b82152/141231_November_14_Transparency_Consolidated.csv
+dft-2015-01,DfT,2015-01,8585,1353179287.80,0.212458,0.511150,0.591921,https://assets.publishing.service.gov.uk/media/5a74fc9840f0b6360e472729/150313_January_2015_Transparency_Consolidated.csv
+dft-2015-06,DfT,2015-06,9650,2495268111.73,0.118232,0.681570,0.790251,https://assets.publishing.service.gov.uk/media/5a803acf40f0b62302692486/june-2015-transparency.csv
+dft-2018-01,DfT,2018-01,11415,1486839845.09,0.209755,0.463222,0.568929,https://assets.publishing.service.gov.uk/media/5c45caa3ed915d38a0611a58/dft-monthly-transparency-data-january-2018.csv
+dft-2018-02,DfT,2018-02,14063,1451830705.96,0.223855,0.631785,0.713125,https://assets.publishing.service.gov.uk/media/5c45cb0340f0b616fe901e40/dft-monthly-transparency-data-february-2018.csv
+dft-2018-05,DfT,2018-05,11816,2005260169.68,0.234384,0.638844,0.704874,https://assets.publishing.service.gov.uk/media/5cda9e3140f0b62d7e78f210/dft-monthly-transparency-data-may-2018.csv
+dft-2022-04,DfT,2022-04,2686,3089977473.60,0.135408,0.480702,0.654107,https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1085396/dft-spending-over-25000-april-2022.csv
+dft-2022-05,DfT,2022-05,2614,3583628497.04,0.143367,0.597010,0.758833,https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1096172/May_2022.csv
+dft-2022-06,DfT,2022-06,2320,2939391932.24,0.212490,0.620200,0.742888,https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1100451/dft-spending-over-25000-june-2022.csv
+dft-2022-07,DfT,2022-07,2452,2674882847.71,0.156881,0.518419,0.653319,https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1138146/dft-spending-over-25000-july-2022.csv
+dft-2022-08,DfT,2022-08,2232,3151358636.05,0.131689,0.526407,0.746514,https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1138149/dft-spending-over-25000-august-2022.csv
+dft-2022-09,DfT,2022-09,2298,3275630330.74,0.142314,0.610015,0.781768,https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1141587/dft-spending-over-25000-september-2022.csv
+dft-2022-10,DfT,2022-10,2513,3422669887.15,0.129285,0.525910,0.728492,https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1141588/dft-spending-over-25000-october-2022.csv
+dft-2022-11,DfT,2022-11,2358,3126059281.18,0.150349,0.603658,0.743882,https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1145322/dft-spending-over-25000-november-2022.csv
+dft-2022-12,DfT,2022-12,2291,3266428320.69,0.130598,0.568031,0.752345,https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1145337/dft-spending-over-25000-december-2022.csv
+dft-2023-01,DfT,2023-01,2760,3477604009.32,0.157603,0.501657,0.674941,https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1151424/dft-spending-over-25000-for-january-2023.csv
+dft-2023-02,DfT,2023-02,2320,3413670907.41,0.229401,0.642252,0.785752,https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1156956/dft-spending-over-25000-for-february-2023.csv
+dft-2023-03,DfT,2023-03,3567,4961885757.67,0.090691,0.387846,0.609877,https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1165463/dft-spending-over-25000-march-2023.csv
+dft-2023-04,DfT,2023-04,2879,4226027941.30,0.158925,0.525170,0.704718,https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1165465/dft-spending-over-25000-april-2023.csv
+dft-2023-05,DfT,2023-05,2387,4584961503.12,0.171556,0.670621,0.799345,https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1177211/dft-spending-over-_25000-may-2023.csv
+dft-2023-06,DfT,2023-06,2407,3060611213.77,0.150297,0.550242,0.740306,https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1182929/dft-spending-over-25000-june-2023.csv
+dft-2023-07,DfT,2023-07,2842,4389733333.60,0.139854,0.545077,0.710094,https://assets.publishing.service.gov.uk/media/6566fc9bd6ad75000d02fc56/dft-spending-over-25000-july-23.csv
+dft-2023-08,DfT,2023-08,2596,3680395216.59,0.133138,0.584179,0.773898,https://assets.publishing.service.gov.uk/media/65670350d6ad75000d02fc5e/dft-spending-over-25000-august-23.csv
+dft-2023-09,DfT,2023-09,2339,3730943346.74,0.147416,0.602070,0.775989,https://assets.publishing.service.gov.uk/media/65ae4f8a75154600107b4ab0/dft-spending-over-_25000-september-2023.csv
+dft-2023-10,DfT,2023-10,2907,4403665307.23,0.131283,0.501076,0.730718,https://assets.publishing.service.gov.uk/media/65ae8ff8fd784b000de0c682/dft-spending-over-25000-october-23.csv
+dft-2023-11,DfT,2023-11,2527,3629949978.82,0.132156,0.622443,0.765688,https://assets.publishing.service.gov.uk/media/6644b1b5b7249a4c6e9d351d/dft-spending-over-25000-nov-23.csv
+dft-2023-12,DfT,2023-12,2510,4288721850.84,0.174877,0.650646,0.824042,https://assets.publishing.service.gov.uk/media/6644b271ae748c43d3793bea/dft-spending-over-25000-dec-23.csv
+dft-2024-01,DfT,2024-01,2543,3555798426.32,0.160971,0.522298,0.719151,https://assets.publishing.service.gov.uk/media/66e953c87f20ecc7ec3aa27b/dfts-spending-over-_25000-for-january-2024.csv
+dft-2024-02,DfT,2024-02,2592,3628510805.13,0.114372,0.471174,0.736892,https://assets.publishing.service.gov.uk/media/66e9564bf8082e9740881c2a/dfts-spending-over-_25000-for-february-2024.csv
+dft-2024-03,DfT,2024-03,3515,3852718830.98,0.120694,0.467663,0.618950,https://assets.publishing.service.gov.uk/media/6708ff01e84ae1fd8592f1f4/dfts-spending-over-25000-for-march-2024.csv
+dft-2024-04,DfT,2024-04,3045,4420753092.44,0.170266,0.578414,0.732761,https://assets.publishing.service.gov.uk/media/6708ffec080bdf716392f210/dfts-spending-over-25000-for-april-2024.csv
+dft-2024-05,DfT,2024-05,2446,3464058047.47,0.165990,0.626216,0.808670,https://assets.publishing.service.gov.uk/media/6740908af4f9feabf492906b/dfts-spending-over-25_000-for-may-2024.csv
+dft-2024-06,DfT,2024-06,2599,3683143021.66,0.191305,0.613612,0.748949,https://assets.publishing.service.gov.uk/media/674091a702bf39539bdee87a/dfts-spending-over-25_000-for-june-2024.csv
+dft-2024-07,DfT,2024-07,2838,4396425835.55,0.115427,0.458296,0.632331,https://assets.publishing.service.gov.uk/media/678e3ef491b710d43488f639/dfts-spending-over-25000-for-july-2024.csv
+dft-2024-08,DfT,2024-08,2492,2968995027.36,0.168407,0.589603,0.742897,https://assets.publishing.service.gov.uk/media/678e3fdeaf483d80fc9bdaf8/dfts-spending-over-25000-for-august-2024.csv
+dft-2024-09,DfT,2024-09,2440,3448492106.57,0.144991,0.581552,0.766917,https://assets.publishing.service.gov.uk/media/67b2ff70b56d8b0856c2fd32/dft-spending-over-25000-for-september-2024.csv
+dft-2024-10,DfT,2024-10,2793,3746451028.52,0.083279,0.515958,0.702291,https://assets.publishing.service.gov.uk/media/67b300df421271d7e45f57dc/dft-spending-over-25000-for-october-2024.csv
+dft-2024-11,DfT,2024-11,2561,3523424769.39,0.150422,0.628882,0.784361,https://assets.publishing.service.gov.uk/media/67ff6534393a986ec5cf8de1/dfts-spending-over-_25000-for-november-2024.csv
+dft-2024-12,DfT,2024-12,2644,3913956930.77,0.170718,0.581379,0.766491,https://assets.publishing.service.gov.uk/media/67ff667db73354468d1354fd/dfts-spending-over-_25000-for-december-2024.csv
+dft-2025-01,DfT,2025-01,2556,4219822458.82,0.131606,0.472293,0.708355,https://assets.publishing.service.gov.uk/media/684c2290df3ce2ce31e3f988/dft-spending-over-25000-january-2025.csv
+dft-2025-02,DfT,2025-02,2586,3552253356.52,0.130902,0.639706,0.803423,https://assets.publishing.service.gov.uk/media/684c23adda3d1b49e679705b/dft-spending-over-25000-february-2025.csv
+dft-2025-03,DfT,2025-03,3131,3645441031.40,0.131671,0.484711,0.650946,https://assets.publishing.service.gov.uk/media/687763dbcfc3756455bb6aa1/dft-spending-over-25000-march-2025.csv
+dft-2025-04,DfT,2025-04,2753,4943733611.71,0.115138,0.541140,0.722755,https://assets.publishing.service.gov.uk/media/6877653439d0452326e28f1a/dft-spending-over-25000-april-2025.csv
+dft-2025-05,DfT,2025-05,2396,3396193332.34,0.144279,0.558940,0.710843,https://assets.publishing.service.gov.uk/media/687794e62bad77c3dae4dc68/dft-spending-over-25000-may-2025.csv
+dft-2025-06,DfT,2025-06,2346,3315414105.21,0.188367,0.650646,0.771695,https://assets.publishing.service.gov.uk/media/68f9f8c035dbb2bcedb5f903/dft-spending-24k-jun-25.csv
+dft-2025-07,DfT,2025-07,2586,3449635455.90,0.067338,0.418702,0.593338,https://assets.publishing.service.gov.uk/media/68f9f98dc18f97edd2b636e4/dft-spending-25k-jul-25.csv
+dft-2025-08,DfT,2025-08,2353,3389060031.01,0.144843,0.635916,0.760995,https://assets.publishing.service.gov.uk/media/696f68815b6060ca6736a08b/dft-spending-over-25000-august-2025.csv
+dft-2025-09,DfT,2025-09,2352,3356463241.70,0.158818,0.615686,0.777052,https://assets.publishing.service.gov.uk/media/696f69abc0f4afaa9536a098/dft-spending-over-25000-september-2025.csv
+dft-2025-10,DfT,2025-10,2715,4162233449.09,0.132040,0.604558,0.731288,https://assets.publishing.service.gov.uk/media/698da22a492ea446ea7f42e5/dft-spending-over-25000-october-2025.csv
+dft-2025-11,DfT,2025-11,2446,3451287280.08,0.154934,0.674368,0.792224,https://assets.publishing.service.gov.uk/media/698da3d57da91680ad7f42e8/dft-spending-over-25000-november-2025.csv
+dft-2025-12,DfT,2025-12,2626,3927933948.15,0.119656,0.479326,0.726224,https://assets.publishing.service.gov.uk/media/69e8aee6d36883a64473b821/dft-spending-over-25000-december-2025.csv
+dft-2026-01,DfT,2026-01,2426,3399808074.48,0.124529,0.525699,0.692357,https://assets.publishing.service.gov.uk/media/6a06eb97ee62840dba48a32a/dft-spending-25k-jan-26.csv
+dft-2026-02,DfT,2026-02,2511,3544036996.23,0.157832,0.677412,0.821302,https://assets.publishing.service.gov.uk/media/6a315e930ec8c2ef515a5c34/dft-spending-25k-feb-26.csv
+dft-2026-03,DfT,2026-03,3593,4376966550.90,0.111418,0.504271,0.696729,https://assets.publishing.service.gov.uk/media/6a635e9d9a419980593b2b9b/dft-spending-over-25000-march-2026.csv
+dhsc-2020-06,DHSC,2020-06,2786,15665104336.61,0.445442,0.842435,0.877470,https://assets.publishing.service.gov.uk/media/6448de4d529eda00123b048a/dhsc-spending-over-25000-june_2020_updated-april-2023.csv
+dhsc-2021-02,DHSC,2021-02,4289,16293853671.61,0.499099,0.808113,0.867378,https://assets.publishing.service.gov.uk/media/6447e9b1814c6600128d061c/DHSC-spending-over-25000-february_2021_updated-april-2023.csv
+dhsc-2022-01,DHSC,2022-01,1446,16319553666.07,0.536407,0.901700,0.918588,https://assets.publishing.service.gov.uk/media/62444c31e90e075f07426e5b/January_2022_over_25k_spend_data_DHSC.csv
+dhsc-2022-02,DHSC,2022-02,1698,17471658161.03,0.515815,0.926829,0.943486,https://assets.publishing.service.gov.uk/media/644803e0529eda00123b046b/DHSC_spending_over_25000_for_february_2022_updated-april-2023.csv
+dhsc-2022-11,DHSC,2022-11,1265,14148056591.52,0.622575,0.967155,0.976658,https://assets.publishing.service.gov.uk/media/63d7f582e90e0773d35ef0ab/DHSC-spending-over-25000-November-2022.csv
+dhsc-2023-03,DHSC,2023-03,3350,18685997325.29,0.489876,0.815292,0.878048,https://assets.publishing.service.gov.uk/media/6493034cb32b9e000ca96bb6/DHSC-spending-over-25000-March2023.csv
+dhsc-2023-10,DHSC,2023-10,1002,17164237101.24,0.578074,0.913626,0.932038,https://assets.publishing.service.gov.uk/media/6585aebffc07f3000d8d4739/october-2023-dhsc-spending-over-25k.csv
+dhsc-2023-11,DHSC,2023-11,969,15224820230.60,0.657330,0.967565,0.975716,https://assets.publishing.service.gov.uk/media/65ca5568a7ded0000e79e4cd/dhsc-spending-over-25000-november-2023.csv
+dhsc-2024-02,DHSC,2024-02,1536,16904945895.78,0.592676,0.912386,0.926540,https://assets.publishing.service.gov.uk/media/6644b280f34f9b5a56adc80f/DHSC-over-25000-spend-February-2024.csv
+dhsc-2024-04,DHSC,2024-04,826,17373743504.99,0.613803,0.937894,0.951972,https://assets.publishing.service.gov.uk/media/673220480d90eee304badb68/dhsc-spending-over-25000-april-2024.csv
+dwp-2019-12,DWP,2019-12,32478,345261296.00,0.121767,0.450714,0.644727,https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/943326/dwp-spending-over-25000-dec-2019-rev.csv
+dwp-2022-04,DWP,2022-04,1085,465435282.00,0.081060,0.368161,0.540849,https://assets.publishing.service.gov.uk/media/62eb9968e90e071438e8121b/dwp-spending-over-25000-for-april-2022.csv
+dwp-2022-10,DWP,2022-10,934,331774676.00,0.096761,0.363035,0.512090,https://assets.publishing.service.gov.uk/media/63db791be90e0773d409b748/dwp-spending-over-25000-october-2022.csv
+dwp-2022-12,DWP,2022-12,936,349903784.00,0.073452,0.370203,0.537469,https://assets.publishing.service.gov.uk/media/63db7897e90e0773d50c757a/dwp-spending-over-25000-december-2022.csv
+dwp-2023-02,DWP,2023-02,856,297945776.00,0.077311,0.380151,0.549808,https://assets.publishing.service.gov.uk/media/6448df74814c6600128d0663/dwp-spending-over-25000-february-2023.csv
+dwp-2023-04,DWP,2023-04,803,394025714.00,0.095085,0.438324,0.617688,https://assets.publishing.service.gov.uk/media/64c231bbc97353000d3e569e/dwp-spending-over-25000-april-2023.csv
+dwp-2023-06,DWP,2023-06,867,327386900.00,0.110731,0.442039,0.598417,https://assets.publishing.service.gov.uk/media/64c23225c97353000d3e56a2/dwp-spending-over-25000-june-2023.csv
+dwp-2023-07,DWP,2023-07,914,207855850.00,0.096221,0.338727,0.486455,https://assets.publishing.service.gov.uk/media/6543af5a9e05fd0014be7c45/dwp-spending-over-25000-july-2023.csv
+dwp-2023-08,DWP,2023-08,975,227745670.00,0.087817,0.368885,0.493916,https://assets.publishing.service.gov.uk/media/6543b14dd36c91000d935ca3/dwp-spending-over-25000-august-2023.csv
+dwp-2023-09,DWP,2023-09,917,217440067.00,0.099517,0.383768,0.508753,https://assets.publishing.service.gov.uk/media/6543b2f5d36c910012935ca0/dwp-spending-over-25000-september-2023.csv
+dwp-2023-10,DWP,2023-10,980,318833954.00,0.113906,0.427278,0.588666,https://assets.publishing.service.gov.uk/media/65bba2cc21f73f000de0ba99/dwp-spending-over-25000-october-2023.csv
+dwp-2024-01,DWP,2024-01,1031,277310653.00,0.083401,0.344343,0.488170,https://assets.publishing.service.gov.uk/media/662910653b0122a378a7e619/dwp-spending-over-25000-january-2024.csv
+dwp-2024-02,DWP,2024-02,1087,324476726.00,0.088945,0.413783,0.555898,https://assets.publishing.service.gov.uk/media/662916983b0122a378a7e651/dwp-spending-over-25000-february-2024.csv
+dwp-2024-03,DWP,2024-03,1218,389242655.00,0.161853,0.430148,0.554253,https://assets.publishing.service.gov.uk/media/662918783b0122a378a7e6b5/dwp-spending-over-25000-march-2024.csv
+dwp-2024-04,DWP,2024-04,1465,365608163.00,0.093458,0.336891,0.498544,https://assets.publishing.service.gov.uk/media/66ab980e49b9c0597fdb099f/dwp-spending-over-25000-april-2024.csv
+dwp-2024-05,DWP,2024-05,1568,259539731.00,0.050476,0.213354,0.328058,https://assets.publishing.service.gov.uk/media/66ab9842fc8e12ac3edb096b/dwp-spending-over-25000-may-2024.csv
+dwp-2024-06,DWP,2024-06,1193,208632239.00,0.038024,0.190001,0.332525,https://assets.publishing.service.gov.uk/media/66ab987ea3c2a28abb50dbbc/dwp-spending-over-25000-june-2024.csv
+dwp-2024-09,DWP,2024-09,7674,213352987.00,0.085759,0.300948,0.417621,https://assets.publishing.service.gov.uk/media/67237681c3b359df50565567/dwp-spending-over-25000-september-2024.csv
+dwp-2024-10,DWP,2024-10,8649,224365343.00,0.074970,0.306887,0.436038,https://assets.publishing.service.gov.uk/media/679c9fe23bd16ee4b57adf09/dwp-spending-over-25000-october-2024.csv
+dwp-2025-01,DWP,2025-01,12682,312333320.00,0.047918,0.279400,0.444105,https://assets.publishing.service.gov.uk/media/68b84d92d723ba6f74dba95a/dwp-spending-over-25000-january-2025.csv
+dwp-2025-02,DWP,2025-02,8908,251224845.00,0.040859,0.315936,0.473238,https://assets.publishing.service.gov.uk/media/680fa8ed56bc2cfe7f7f5c7e/dwp-spending-over-25000-february-2025.csv
+dwp-2026-07,DWP,2026-07,11710,442920722.55,0.499273,0.644498,0.703787,https://assets.publishing.service.gov.uk/media/6ae32d6882273a0adc7b82ed/dwp-spending-over-_25000-july-2026.csv
+dwp-2026-08,DWP,2026-08,8084,228895469.00,0.051055,0.330137,0.473476,https://assets.publishing.service.gov.uk/media/6ae34d9983b993d8d93eb778/dwp-spending-over-_25000-august-2026.csv
+dwp-2026-09,DWP,2026-09,9479,283970325.00,0.054923,0.333387,0.483102,https://assets.publishing.service.gov.uk/media/6ae34e81a5c2f99e3a7b832f/dwp-spending-over-_25000-september-2026.csv
+fcdo-2022-07,FCDO,2022-07,1275,23311844.03,0.267110,0.656500,0.762635,https://assets.publishing.service.gov.uk/media/671a4b6c6018ea87ac85a5ee/FCDO_spend_25k_July_2022.csv
+fcdo-2023-06,FCDO,2023-06,3382,568404454.26,0.131671,0.459837,0.595195,https://assets.publishing.service.gov.uk/media/6720a6c110b0d582ee8c47a4/FCDO_spend_25k_June_2023.csv
+fcdo-2023-07,FCDO,2023-07,3274,844648266.45,0.164471,0.546303,0.714610,https://assets.publishing.service.gov.uk/media/671a5112593bb124be9c1458/FCDO_spend_25k_July_2023.csv
+fcdo-2023-08,FCDO,2023-08,2555,596010380.38,0.258583,0.495872,0.672155,https://assets.publishing.service.gov.uk/media/671a516e593bb124be9c145a/FCDO_spend_25k_August_2023.csv
+fcdo-2023-10,FCDO,2023-10,2713,901376260.89,0.132486,0.461542,0.685499,https://assets.publishing.service.gov.uk/media/671a4e496018ea87ac85a5f6/FCDO_spend_25k_October_2023.csv
+fcdo-2023-11,FCDO,2023-11,4531,889186221.72,0.325299,0.587949,0.703741,https://assets.publishing.service.gov.uk/media/671a5231da8fb5e23e65a4a5/FCDO_spend_25k_November_2023.csv
+fcdo-2023-12,FCDO,2023-12,2982,1831392517.52,0.464300,0.680359,0.770807,https://assets.publishing.service.gov.uk/media/671a527fda8fb5e23e65a4a6/FCDO_spend_25k_December_2023.csv
+fcdo-2024-03,FCDO,2024-03,3188,879854361.05,0.153434,0.428663,0.568286,https://assets.publishing.service.gov.uk/media/671a543cf7c956b7d065a48d/FCDO_spend_25k_March_2024.csv
+fcdo-2024-06,FCDO,2024-06,4867,639746596.30,0.093787,0.263755,0.459754,https://assets.publishing.service.gov.uk/media/671a55c6f7c956b7d065a493/FCDO_spend_25k_June_2024.csv
+fcdo-2025-01,FCDO,2025-01,4418,394130913.14,0.206035,0.429580,0.582135,https://assets.publishing.service.gov.uk/media/67c03784b0bb6528ee866b78/FCDO_Spend_25k_January_2025.csv
+hmrc-2025-02,HMRC,2025-02,963,182110381.62,0.031177,0.196976,0.365329,https://assets.publishing.service.gov.uk/media/67e07221c6194abe97358c70/HMRC_spending_over_25000_for_February_2025.csv
+hmrc-2025-03,HMRC,2025-03,1305,295167046.56,0.051080,0.259599,0.397405,https://assets.publishing.service.gov.uk/media/680fdb56b0d43971b07f5c76/HMRC_spending_over_25000_for_March_2025.csv
+hmrc-2025-07,HMRC,2025-07,992,188451137.50,0.035616,0.160086,0.311263,https://assets.publishing.service.gov.uk/media/68ad75af960e2d135b4c8dea/HMRC_spending_over_25000_for_July_2025.csv
+hmrc-2025-08,HMRC,2025-08,897,157385698.65,0.028170,0.164894,0.321444,https://assets.publishing.service.gov.uk/media/68d692d54e830dd22fa1ceda/HMRC_spending_over_25000_for_August_2025.csv
+hmrc-2025-09,HMRC,2025-09,1036,198514838.22,0.025134,0.174795,0.329355,https://assets.publishing.service.gov.uk/media/6900c0c184b816d72cb9aa70/HMRC_spending_over_25000_for_September_2025.csv
+hmrc-2025-10,HMRC,2025-10,1017,202023018.71,0.035640,0.197067,0.349736,https://assets.publishing.service.gov.uk/media/692357fcb303fcb3352e538f/HMRC_spending_over_25000_for_October_2025.csv
+hmrc-2025-11,HMRC,2025-11,997,172072109.00,0.023321,0.158848,0.309693,https://assets.publishing.service.gov.uk/media/694a90b52f02611393508a3e/HMRC_spending_over_25000_for_November_2025.csv
+hmrc-2025-12,HMRC,2025-12,1177,241421719.34,0.035793,0.184991,0.320195,https://assets.publishing.service.gov.uk/media/697bb11bf8f4a746d9572f63/HMRC_spending_over_25000_for_December_2025.csv
+hmrc-2026-01,HMRC,2026-01,998,201247311.09,0.112700,0.295855,0.436986,https://assets.publishing.service.gov.uk/media/699f1e39532c9ad91ebbccea/HMRC_spending_over_25000_for_January_2026.csv
+hmrc-2026-02,HMRC,2026-02,1079,179685339.33,0.032102,0.185880,0.332722,https://assets.publishing.service.gov.uk/media/69bd391713101e9908704999/HMRC_spending_over_25000_for_February_2026.csv
+hmrc-2026-03,HMRC,2026-03,1516,309545209.08,0.030364,0.172195,0.324107,https://assets.publishing.service.gov.uk/media/69ef774508ecdb5c6f34aff4/HMRC_spending_over_25000_for_March_2026.csv
+hmrc-2026-04,HMRC,2026-04,1666,330894455.64,0.038735,0.160232,0.280452,https://assets.publishing.service.gov.uk/media/6a16e5775e28c5cac81cf17b/HMRC_spending_over_25000_for_April_2026.csv
+hmrc-2026-06,HMRC,2026-06,1374,336819861.50,0.115893,0.299299,0.418784,https://assets.publishing.service.gov.uk/media/6a6737d64ffe54a708aa3f43/HMRC_spending_over_25000_for_June_2026.csv
+hmrc-2026-07,HMRC,2026-07,1358,238014695.47,0.034922,0.165408,0.287030,https://assets.publishing.service.gov.uk/media/6a8d66225a0c25165ae46428/HMRC_spending_over_25000_for_July_2026.csv
+hmrc-2026-08,HMRC,2026-08,1196,239743658.75,0.031480,0.196148,0.353453,https://assets.publishing.service.gov.uk/media/6ab66da7997a4b2950ccef32/HMRC_spending_over_25000_for_August_2026.csv
+home-office-2010-05,Home Office,2010-05,1991,918620811.16,0.106090,0.394983,0.596082,https://assets.publishing.service.gov.uk/media/5a7966c0e5274a2acd18c89e/april-to-may-12th-2010.csv
+home-office-2010-07,Home Office,2010-07,994,680576608.54,0.143197,0.401753,0.632258,https://assets.publishing.service.gov.uk/media/5a78c80c40f0b6324769a1ed/25k-spend-july-2010.csv
+home-office-2010-08,Home Office,2010-08,983,675615961.10,0.144248,0.363681,0.596668,https://assets.publishing.service.gov.uk/media/5a78a991e5274a277e68e7bd/25K-spend-august-2010.csv
+home-office-2010-09,Home Office,2010-09,1020,833669356.96,0.112100,0.344537,0.549889,https://assets.publishing.service.gov.uk/media/5a79916bed915d04220696ff/25K-spend-september-2010.csv
+home-office-2010-10,Home Office,2010-10,993,640968178.72,0.145802,0.410920,0.648592,https://assets.publishing.service.gov.uk/media/5a797b90ed915d0422068d19/25K-spend-october-2010.csv
+home-office-2010-11,Home Office,2010-11,1281,720117595.48,0.129777,0.352893,0.573846,https://assets.publishing.service.gov.uk/media/5a7572a7ed915d731495a07b/25K-spend-november-2010.csv
+home-office-2010-12,Home Office,2010-12,785,262129955.01,0.056325,0.274364,0.462851,https://assets.publishing.service.gov.uk/media/5a78d00a40f0b6324769a5ce/25K-spend-december-2010.csv
+home-office-2011-01,Home Office,2011-01,764,221362570.83,0.187475,0.391979,0.509183,https://assets.publishing.service.gov.uk/media/5a796d3ae5274a2acd18cbd6/january-2011.csv
+home-office-2011-02,Home Office,2011-02,1267,776598271.41,0.120339,0.363703,0.574234,https://assets.publishing.service.gov.uk/media/5a78f91f40f0b6324769b9ce/february-2011.csv
+home-office-2011-03,Home Office,2011-03,1154,944321310.17,0.098965,0.328991,0.533620,https://assets.publishing.service.gov.uk/media/5a79cc3ded915d042206b1a1/march-2011.csv
+home-office-2011-05,Home Office,2011-05,966,726601783.00,0.129339,0.408037,0.619713,https://assets.publishing.service.gov.uk/media/5a78f01a40f0b6324769b566/may-2011.csv
+home-office-2011-06,Home Office,2011-06,913,1718992073.18,0.084888,0.327207,0.545296,https://assets.publishing.service.gov.uk/media/5a789615e5274a3b4807f05c/june-2011.csv
+home-office-2011-07,Home Office,2011-07,806,615571542.83,0.152668,0.406116,0.644365,https://assets.publishing.service.gov.uk/media/5a78d4e1e5274a2acd18a208/july-2011.csv
+home-office-2011-08,Home Office,2011-08,613,138251360.46,0.107372,0.304500,0.481725,https://assets.publishing.service.gov.uk/media/5a79eb42e5274a684690d0a1/august-2011.csv
+home-office-2011-09,Home Office,2011-09,1172,775533022.63,0.121179,0.338964,0.573040,https://assets.publishing.service.gov.uk/media/5a78ca60e5274a2acd189cfc/september-2011.csv
+home-office-2011-10,Home Office,2011-10,1363,1247690938.34,0.075322,0.309936,0.508734,https://assets.publishing.service.gov.uk/media/5a798588ed915d04220691a1/october-2011.csv
+home-office-2011-11,Home Office,2011-11,1032,658698030.62,0.142672,0.393930,0.632327,https://assets.publishing.service.gov.uk/media/5a7967e9e5274a3864fd6bb9/november-2011.csv
+home-office-2011-12,Home Office,2011-12,1119,763436158.15,0.123099,0.334365,0.551861,https://assets.publishing.service.gov.uk/media/5a755c7de5274a59fa7178e5/december-2011.csv
+home-office-2012-01,Home Office,2012-01,1163,813901183.04,0.115466,0.423433,0.656462,https://assets.publishing.service.gov.uk/media/5a78e43f40f0b62b22cbd9f3/january-2012.csv
+home-office-2012-02,Home Office,2012-02,1231,850764005.03,0.110463,0.341219,0.535326,https://assets.publishing.service.gov.uk/media/5a78d0e9e5274a277e68fafa/february-2012.csv
+home-office-2012-03,Home Office,2012-03,1301,266781000.93,0.055642,0.339195,0.495586,https://assets.publishing.service.gov.uk/media/5a7990cfed915d07d35b67dc/march-2012.csv
+home-office-2012-04,Home Office,2012-04,1039,725039006.81,0.120868,0.397675,0.608861,https://assets.publishing.service.gov.uk/media/5a798fd7ed915d07d35b6772/april-2012.csv
+home-office-2012-05,Home Office,2012-05,893,704400413.49,0.124409,0.377973,0.605991,https://assets.publishing.service.gov.uk/media/5a79cf43e5274a684690c425/may-2012.csv
+home-office-2012-06,Home Office,2012-06,1093,2073871862.76,0.088793,0.310121,0.499996,https://assets.publishing.service.gov.uk/media/5a79016c40f0b676f4a7d1e9/june-2012.csv
+home-office-2012-07,Home Office,2012-07,1155,721188357.67,0.121513,0.441932,0.651919,https://assets.publishing.service.gov.uk/media/5a7a255ae5274a319e7782ec/july-2012.csv
+home-office-2012-08,Home Office,2012-08,1075,665863764.64,0.131610,0.344754,0.572900,https://assets.publishing.service.gov.uk/media/5a7b122940f0b66a2fc04f1d/august-2012.csv
+home-office-2012-09,Home Office,2012-09,1053,808463060.69,0.108396,0.330809,0.559523,https://assets.publishing.service.gov.uk/media/5a75a5d9e5274a4368298e19/september-2012.csv
+home-office-2012-10,Home Office,2012-10,989,641567663.80,0.136594,0.409252,0.638243,https://assets.publishing.service.gov.uk/media/5a7a535aed915d1a6421cac8/october-2012.csv
+home-office-2012-11,Home Office,2012-11,1089,681318610.50,0.128624,0.351426,0.566727,https://assets.publishing.service.gov.uk/media/5a74f370e5274a59fa7163b5/november-2012.csv
+home-office-2012-12,Home Office,2012-12,822,747603250.05,0.117220,0.347109,0.560728,https://assets.publishing.service.gov.uk/media/5a7af2c9e5274a319e77bddd/december-2012.csv
+home-office-2013-01,Home Office,2013-01,1054,594979084.97,0.147289,0.400004,0.640066,https://assets.publishing.service.gov.uk/media/5a7c187be5274a1f5cc75c26/ho-spend-25k-jan-2013.csv
+home-office-2013-02,Home Office,2013-02,700,621253579.56,0.141060,0.391246,0.633128,https://assets.publishing.service.gov.uk/media/5a7ce280e5274a2c9a484b4d/ho-spend-25k-feb-2013.csv
+home-office-2013-03,Home Office,2013-03,1439,836034243.88,0.104821,0.358771,0.536697,https://assets.publishing.service.gov.uk/media/5a7508f240f0b6397f35d285/ho-spend-25k-mar-2013.csv
+home-office-2013-04,Home Office,2013-04,1113,887320129.33,0.089543,0.330366,0.553814,https://assets.publishing.service.gov.uk/media/5a7c127d40f0b645ba3c684e/ho-spend-25k-apr-2013.csv
+home-office-2013-05,Home Office,2013-05,945,901337072.98,0.088150,0.319943,0.534108,https://assets.publishing.service.gov.uk/media/5a7c6a57ed915d6969f44b3a/HO_Spend_25K_FY1314_AP2_CSV.csv
+home-office-2013-06,Home Office,2013-06,903,893975611.84,0.088876,0.321195,0.537178,https://assets.publishing.service.gov.uk/media/5a7c030440f0b63f7572acae/HO_Spend_25K_June_CSV.csv
+home-office-2013-07,Home Office,2013-07,1038,2252985272.90,0.140949,0.369632,0.587582,https://assets.publishing.service.gov.uk/media/5a7c814ee5274a559005a54b/HO_FY1314_AP4_Spend_25K_CSV.csv
+home-office-2013-08,Home Office,2013-08,566,796453028.24,0.099759,0.374949,0.601451,https://assets.publishing.service.gov.uk/media/5a7c8af9ed915d6969f459cb/HO_FY1314_AP5_Spend_25K_CSV.csv
+home-office-2013-09,Home Office,2013-09,716,244269325.34,0.197528,0.447600,0.590694,https://assets.publishing.service.gov.uk/media/5a7c9679ed915d12ab4bbc83/HO_FY1314_AP6_Spend_25K_CSV.csv
+home-office-2013-10,Home Office,2013-10,993,834081318.37,0.095258,0.343331,0.558572,https://assets.publishing.service.gov.uk/media/5a7ce1a7e5274a2c9a484af5/HO_FY1314_AP7_Spend_25K_CSV.csv
+home-office-2013-11,Home Office,2013-11,669,776315390.10,0.102347,0.361798,0.594176,https://assets.publishing.service.gov.uk/media/5a7b919640f0b645ba3c529b/HO_FY1314_AP8_Spend_25K_CSV.csv
+home-office-2013-12,Home Office,2013-12,1135,924297846.15,0.085961,0.312705,0.520875,https://assets.publishing.service.gov.uk/media/5a7c7a41e5274a5255bceebb/HO_FY1314_AP9_25K_Spend_CSV.csv
+home-office-2014-01,Home Office,2014-01,958,825018727.68,0.096305,0.347102,0.564708,https://assets.publishing.service.gov.uk/media/5a747ff6e5274a7f99028ac7/HO_FY1314_AP10_25K_Spend_CSV.csv
+home-office-2014-02,Home Office,2014-02,906,841887444.61,0.094375,0.340147,0.554426,https://assets.publishing.service.gov.uk/media/5a7f07f740f0b6230268d0e8/HO25KSpend.csv
+home-office-2014-03,Home Office,2014-03,1269,1133910643.65,0.175234,0.416537,0.589083,https://assets.publishing.service.gov.uk/media/5a74cb01e5274a3f93b48d6e/25KspendMar14CSV.csv
+home-office-2014-04,Home Office,2014-04,1138,871350644.22,0.088453,0.317633,0.522443,https://assets.publishing.service.gov.uk/media/5a7e09e5e5274a2e8ab45707/ProcSpend25KApr14CSV.csv
+home-office-2014-05,Home Office,2014-05,932,883128579.72,0.087273,0.306183,0.507808,https://assets.publishing.service.gov.uk/media/5a74fc7aed915d3c7d529810/ProcSpendMay25KCSV.csv
+home-office-2014-06,Home Office,2014-06,1238,993926175.13,0.077544,0.284099,0.470595,https://assets.publishing.service.gov.uk/media/5a7566e940f0b6360e473d55/ProcSpend25KJune14CSV.csv
+home-office-2014-07,Home Office,2014-07,1109,2352367058.94,0.095721,0.328965,0.575828,https://assets.publishing.service.gov.uk/media/5a74acc0e5274a529406942d/HO_FY1415_AP4_Proc_Spend_25K_CSV.csv
+home-office-2014-08,Home Office,2014-08,996,862076934.60,0.089404,0.313535,0.518625,https://assets.publishing.service.gov.uk/media/5a7e3679ed915d74e6224d67/ProcSpend25KAugCSV.csv
+home-office-2014-09,Home Office,2014-09,1062,931472763.36,0.082744,0.305611,0.510570,https://assets.publishing.service.gov.uk/media/5a7de6b8e5274a2e8ab448cb/ProcSpend25KSep14CSV.csv
+home-office-2014-10,Home Office,2014-10,1217,1065934522.67,0.072306,0.310142,0.495954,https://assets.publishing.service.gov.uk/media/5a74ce81ed915d3c7d5281c5/HO_FY1415_AP7_Proc_Spend_25K_CSV_RedactedUpdate.csv
+home-office-2014-11,Home Office,2014-11,970,838324400.86,0.091937,0.322419,0.528994,https://assets.publishing.service.gov.uk/media/5a7eeb8bed915d74e62274cb/HO_FY1415_AP8_Proc_Spend_25K_CSV.csv
+home-office-2014-12,Home Office,2014-12,1245,941804550.08,0.081836,0.295532,0.490840,https://assets.publishing.service.gov.uk/media/5a81b81640f0b62305b90766/HO_FY1415_AP9_Proc_Spend_25K_CSV.csv
+home-office-2015-01,Home Office,2015-01,1086,959684552.08,0.080311,0.332104,0.523238,https://assets.publishing.service.gov.uk/media/5a80616640f0b623026932a7/HO_FY1415_AP10_Proc_Spend_25K_CSV.csv
+home-office-2015-02,Home Office,2015-02,774,798079321.23,0.096574,0.338678,0.555669,https://assets.publishing.service.gov.uk/media/5a7f604ced915d74e33f60d3/HO_FY1415_AP11_ProcSpend25K_CSV.csv
+home-office-2015-03,Home Office,2015-03,1245,1135323920.97,0.132121,0.364534,0.527728,https://assets.publishing.service.gov.uk/media/5a7f8fda40f0b623026903bc/HO_FY1415_AP12_Proc_Spend_25K_CSV.csv
+home-office-2015-04,Home Office,2015-04,1079,819378713.79,0.105779,0.326046,0.520520,https://assets.publishing.service.gov.uk/media/5a80104ded915d74e33f83b9/HO_FY1516_AP1_Proc_Spend_25K_CSV.csv
+home-office-2015-05,Home Office,2015-05,865,871980768.03,0.082803,0.321813,0.514583,https://assets.publishing.service.gov.uk/media/5a7f5c0eed915d74e6229fc0/HO_FY1516_AP2_Proc_Spend_25K_CSV.csv
+home-office-2015-06,Home Office,2015-06,1131,984617275.75,0.073330,0.283078,0.471926,https://assets.publishing.service.gov.uk/media/5a7f28ef40f0b6230268dcd3/HO_FY1516_AP3_Proc_Spend_25K_CSV.csv
+home-office-2015-07,Home Office,2015-07,961,2364405310.04,0.123161,0.366232,0.618909,https://assets.publishing.service.gov.uk/media/5a7f3cd540f0b6230268e485/HO_FY1516_AP4_Proc_Spend_25K_CSV.csv
+home-office-2015-08,Home Office,2015-08,1055,898848942.61,0.080327,0.300619,0.488757,https://assets.publishing.service.gov.uk/media/5a80789f40f0b62305b8b595/HO_FY1516_AP5_Proc_Spend_25K_CSV.csv
+home-office-2015-09,Home Office,2015-09,995,906620080.75,0.079639,0.307431,0.515309,https://assets.publishing.service.gov.uk/media/5a80cca8ed915d74e33fc7a1/HO_FY1516_AP6_Proc_Spend_25K_CSV.csv
+home-office-2015-10,Home Office,2015-10,660,758766776.48,0.095157,0.351081,0.572613,https://assets.publishing.service.gov.uk/media/5a81abb940f0b62305b90350/HO_FY1516_AP7_Proc_Spend_25K_CSV.csv
+home-office-2015-11,Home Office,2015-11,833,806377733.08,0.089539,0.318574,0.521027,https://assets.publishing.service.gov.uk/media/5a803673e5274a2e8ab4ed72/HO_FY1516_AP8_Proc_Spend_25K_CSV.csv
+home-office-2015-12,Home Office,2015-12,860,880278671.96,0.082022,0.309861,0.520474,https://assets.publishing.service.gov.uk/media/5a815a31e5274a2e8ab53875/HO_FY1516_AP9_Proc_Spend_25K_CSV.csv
+home-office-2016-01,Home Office,2016-01,981,801388278.06,0.090097,0.320558,0.523817,https://assets.publishing.service.gov.uk/media/5a817a1ee5274a2e87dbdd74/HO_FY1516_AP10_Proc_Spend_25K_CSV.csv
+home-office-2016-02,Home Office,2016-02,777,1132384022.66,0.063761,0.283180,0.466397,https://assets.publishing.service.gov.uk/media/5a75c2d540f0b67f59fcf66f/HO_FY1516_AP11_Proc_Spend_25K_CSV.csv
+home-office-2016-03,Home Office,2016-03,1087,862340426.59,0.083728,0.306451,0.501394,https://assets.publishing.service.gov.uk/media/5a80aae1e5274a2e87dbb23d/HO_FY1516_AP12_Proc_Spend_25K_CSV.csv
+home-office-2016-04,Home Office,2016-04,860,791535914.11,0.090698,0.322801,0.527481,https://assets.publishing.service.gov.uk/media/5a80817aed915d74e33fad19/Home-Office-Spending-Over-25000-April-2016-CSV.csv
+home-office-2016-05,Home Office,2016-05,902,816084204.42,0.087969,0.313090,0.511967,https://assets.publishing.service.gov.uk/media/5a808a16ed915d74e33fb01c/Home-Office-Spending-Over-25000-May-2016-CSV.csv
+home-office-2016-06,Home Office,2016-06,1147,935492608.09,0.076741,0.281075,0.466228,https://assets.publishing.service.gov.uk/media/5a803b6640f0b623026924bf/Home-Office-Spending-Over-25000-June-2016-CSV.csv
+home-office-2016-07,Home Office,2016-07,1023,3119156177.75,0.101546,0.326110,0.553751,https://assets.publishing.service.gov.uk/media/5a749633ed915d0e8bf19831/Home-Office-Spending-Over-25000-July-2016-CSV.csv
+home-office-2016-08,Home Office,2016-08,988,841066949.95,0.085356,0.303791,0.498246,https://assets.publishing.service.gov.uk/media/5a815aa440f0b62302696d95/Home-Office-Spending-Over-25000-August-2016-CSV.csv
+home-office-2016-09,Home Office,2016-09,988,851242725.15,0.084336,0.308894,0.507460,https://assets.publishing.service.gov.uk/media/5a801d26e5274a2e87db7eeb/Home-Office-Spending-Over-25000-September-2016-CSV.csv
+home-office-2016-10,Home Office,2016-10,992,787836966.98,0.091123,0.324316,0.529862,https://assets.publishing.service.gov.uk/media/5a74c2c5ed915d502d6cac71/Home-Office-Spending-Over-25000-October-2016-CSV.csv
+home-office-2016-11,Home Office,2016-11,817,835441459.78,0.085931,0.317471,0.517516,https://assets.publishing.service.gov.uk/media/5b06996140f0b6370a94d69e/Home-Office-Spending-Over-25_000-November-2016-CSV-Update.csv
+home-office-2016-12,Home Office,2016-12,818,853841175.83,0.084079,0.318176,0.522709,https://assets.publishing.service.gov.uk/media/5ab8e39fed915d78b9a45c25/Home-Office-Spend-Over-25000-December-2016-CSV.csv
+home-office-2017-01,Home Office,2017-01,771,808579658.87,0.088786,0.328018,0.537182,https://assets.publishing.service.gov.uk/media/5b069ac8e5274a1c5490ce5c/Home-Office-Spend-Over-25000-January-2017-CSV_Update.csv
+home-office-2017-02,Home Office,2017-02,982,793477785.39,0.090476,0.322011,0.529672,https://assets.publishing.service.gov.uk/media/5b71a19540f0b6139e05a43b/HO_FY1617_AP11_Feb_Proc_Spend_25K_CSV.csv
+home-office-2017-03,Home Office,2017-03,1991,567978388.42,0.032063,0.264679,0.490748,https://assets.publishing.service.gov.uk/media/5b71a242ed915d6cff1aa725/HO_FY1617_AP12_Mar_Proc_Spend_25K_CSV.csv
+home-office-2017-04,Home Office,2017-04,1045,819381094.01,0.086391,0.320138,0.527662,https://assets.publishing.service.gov.uk/media/5b71a28b40f0b61382cc1133/HO_FY1718_AP01_Apr_Proc_Spend_25K_CSV.csv
+home-office-2017-05,Home Office,2017-05,1141,858458221.18,0.082459,0.305566,0.499472,https://assets.publishing.service.gov.uk/media/5b71a2c7e5274a1d10097a32/HO_FY1718_AP02_May_Proc_Spend_25K_CSV.csv
+home-office-2017-06,Home Office,2017-06,1400,936885796.57,0.075556,0.287039,0.471054,https://assets.publishing.service.gov.uk/media/5b71a418ed915d6d1744a624/HO_FY1718_AP03_Jun_Proc_Spend_25K_CSV.csv
+home-office-2017-07,Home Office,2017-07,1149,3306729033.81,0.123727,0.346216,0.585984,https://assets.publishing.service.gov.uk/media/5b71a46f40f0b6138595bad6/HO_FY1718_AP04_Jul_Proc_Spend_25K_CSV.csv
+home-office-2017-08,Home Office,2017-08,1018,820263641.12,0.086298,0.319794,0.522502,https://assets.publishing.service.gov.uk/media/5b71a4d340f0b61376d5e3d9/HO_FY1718_AP05_Aug_Proc_Spend_25K_CSV.csv
+home-office-2017-09,Home Office,2017-09,961,837205944.30,0.084552,0.310227,0.513167,https://assets.publishing.service.gov.uk/media/5b71a50c40f0b6138c753f23/HO_FY1718_AP06_Sept_Proc_Spend_25K_CSV.csv
+home-office-2017-10,Home Office,2017-10,1038,832157455.49,0.085065,0.326277,0.533458,https://assets.publishing.service.gov.uk/media/5b71a57140f0b6138595bad7/HO_FY1718_AP07_Oct_Proc_Spend_25K_CSV.csv
+home-office-2017-11,Home Office,2017-11,1473,893989916.50,0.079181,0.293421,0.483023,https://assets.publishing.service.gov.uk/media/5ba113f5ed915d2e2ea467d3/Home-Office-Spending-25000-November-2017-CSV.csv
+home-office-2017-12,Home Office,2017-12,1245,913488633.13,0.077491,0.294391,0.496354,https://assets.publishing.service.gov.uk/media/5ba11466ed915d2baae4dc77/Home-Office-Spending-25000-December-2017-CSV.csv
+home-office-2018-01,Home Office,2018-01,1070,779728056.30,0.090785,0.336419,0.553806,https://assets.publishing.service.gov.uk/media/5ba115dd40f0b605fb05de4c/Home-Office-Spending-25000-January-2018-CSV.csv
+home-office-2018-02,Home Office,2018-02,1016,808250193.26,0.087581,0.324547,0.536737,https://assets.publishing.service.gov.uk/media/5ba1162ced915d2c266f7e5c/Home-Office-Spending-25000-February-2018-CSV.csv
+home-office-2018-03,Home Office,2018-03,1717,1012267425.93,0.069930,0.261421,0.444365,https://assets.publishing.service.gov.uk/media/5ba11650ed915d2c266f7e5d/Home-Office-Spending-25000-March-2018-CSV.csv
+home-office-2018-04,Home Office,2018-04,1398,880358416.72,0.080408,0.309756,0.510890,https://assets.publishing.service.gov.uk/media/5ba11672e5274a58047f863a/Home-Office-Spending-25000-April-2018-CSV.csv
+home-office-2018-05,Home Office,2018-05,1109,845172236.88,0.083755,0.311068,0.511335,https://assets.publishing.service.gov.uk/media/5ba11692ed915d2e31cb485e/Home-Office-Spending-25000-May-2018-CSV.csv
+home-office-2018-06,Home Office,2018-06,1748,1064603115.56,0.066492,0.249809,0.422763,https://assets.publishing.service.gov.uk/media/5c094b40ed915d746f2e999f/HO_25K_Spend_FY1819_AP3June_CSV.csv
+home-office-2018-07,Home Office,2018-07,839,3464363050.73,0.114892,0.344506,0.581762,https://assets.publishing.service.gov.uk/media/65785a39254aaa0010050b26/July+2018+incl+DBS+CSV.csv
+home-office-2018-08,Home Office,2018-08,1456,856615164.35,0.082636,0.294341,0.487592,https://assets.publishing.service.gov.uk/media/5c542592e5274a4923d1d3c6/HO_25K_FY1819_Aug_CSV.csv
+home-office-2018-09,Home Office,2018-09,1138,883615946.06,0.080111,0.305202,0.519211,https://assets.publishing.service.gov.uk/media/65785a840467eb001355f5ea/Sep+2018+incl+DBS+CSV.csv
+home-office-2018-10,Home Office,2018-10,1792,889160646.20,0.079612,0.291669,0.480528,https://assets.publishing.service.gov.uk/media/5c8648e4e5274a2a5b0c3ee2/HO_spending_over_25K_Oct_2018_CSV.csv
+home-office-2018-11,Home Office,2018-11,2557,1639251189.89,0.043183,0.229365,0.373043,https://assets.publishing.service.gov.uk/media/5cc04988e5274a467bc2f777/Home-Office-Spending-Over-25000-November-2018CSV.csv
+home-office-2018-12,Home Office,2018-12,857,180033674.05,0.081196,0.306694,0.457746,https://assets.publishing.service.gov.uk/media/5d6e6e64ed915d53aa67db10/Home-Office-Spending-Over-25000-December-2018CVS.csv
+home-office-2019-01,Home Office,2019-01,794,173160579.99,0.102958,0.399968,0.555878,https://assets.publishing.service.gov.uk/media/5d72600ee5274a097aeb7a9e/Home-Office-Spending-Over-25000-January-2019CSV.csv
+home-office-2019-02,Home Office,2019-02,777,144541139.84,0.123344,0.310572,0.460622,https://assets.publishing.service.gov.uk/media/5d726048ed915d08fb79703e/Home-Office-Spending-Over_25000-February-2019CSV.csv
+home-office-2019-03,Home Office,2019-03,865,196791609.95,0.093349,0.316194,0.474347,https://assets.publishing.service.gov.uk/media/5f2bda11e90e0732e74424a1/Home-Office-Spending-Over_25000-March_2019.csv
+home-office-2019-04,Home Office,2019-04,836,162432793.71,0.135714,0.347615,0.523155,https://assets.publishing.service.gov.uk/media/5f2bd9bf8fa8f57acebf67d5/Home-Office-Spending-Over_25000-April_2019.csv
+home-office-2019-05,Home Office,2019-05,773,172046795.46,0.128130,0.346264,0.520319,https://assets.publishing.service.gov.uk/media/5f2bda298fa8f57ac7fb39eb/Home-Office-Spending-Over_25000-May_2019.csv
+home-office-2019-06,Home Office,2019-06,672,170198931.58,0.129522,0.429074,0.594884,https://assets.publishing.service.gov.uk/media/5f2bd9f6e90e0732e74424a0/Home-Office-Spending-Over_25000-June_2019.csv
+home-office-2019-07,Home Office,2019-07,966,191196531.14,0.115297,0.301786,0.447406,https://assets.publishing.service.gov.uk/media/5f2bd9dce90e0732dafc02fd/Home-Office-Spending-Over_25000-July_2019.csv
+home-office-2019-08,Home Office,2019-08,724,141611114.51,0.129724,0.371481,0.539667,https://assets.publishing.service.gov.uk/media/5f2bda79d3bf7f1b1b53e7e8/Home-Office-Spending-Over-25000-August-2019.csv
+home-office-2019-09,Home Office,2019-09,804,157920308.40,0.116327,0.336184,0.513551,https://assets.publishing.service.gov.uk/media/5f2bda5b8fa8f57ac14f6990/Home-Office-Spending-Over_25000-September_2019.csv
+home-office-2019-10,Home Office,2019-10,874,182079074.29,0.100892,0.330270,0.493178,https://assets.publishing.service.gov.uk/media/5f2bda41e90e0732df4dd1b4/Home-Office-Spending-Over_25000-October_2019.csv
+home-office-2019-11,Home Office,2019-11,982,154794914.86,0.118675,0.378979,0.539260,https://assets.publishing.service.gov.uk/media/5f2bdaaad3bf7f1b1c0d82bb/Home-Office-Spending-Over-25000-November-2019.csv
+home-office-2019-12,Home Office,2019-12,940,187764234.40,0.084123,0.311555,0.468548,https://assets.publishing.service.gov.uk/media/5f2bda91e90e0732dbca7a7b/Home-Office-Spending-Over-25000-December-2019.csv
+home-office-2020-01,Home Office,2020-01,945,149216359.39,0.061478,0.244089,0.430990,https://assets.publishing.service.gov.uk/media/5f2bdc1e8fa8f57acf2d20dd/Home-Office-Spending-Over-25000-January-2020.csv
+home-office-2020-02,Home Office,2020-02,934,134504043.44,0.068449,0.262278,0.429730,https://assets.publishing.service.gov.uk/media/5f2bdc6d8fa8f57ac5fbcea6/Home-Office-Spending-Over-25000-February-2020.csv
+home-office-2020-03,Home Office,2020-03,1426,328288033.05,0.043187,0.284576,0.425074,https://assets.publishing.service.gov.uk/media/5f2bdc9dd3bf7f1b147267a3/Home-Office-Spending-Over-25000-March-2020.csv
+home-office-2020-04,Home Office,2020-04,895,199195871.97,0.071175,0.295969,0.473919,https://assets.publishing.service.gov.uk/media/60a22e9f8fa8f56a32f91ce4/Home-Office-Spending-Over-25000-April_2020.csv
+home-office-2020-05,Home Office,2020-05,666,211444486.76,0.022915,0.153978,0.287380,https://assets.publishing.service.gov.uk/media/60a23048d3bf7f2883267c4a/Home-Office-Spending-Over-25000-May-2020.csv
+home-office-2020-06,Home Office,2020-06,854,215021228.98,0.079124,0.417300,0.539357,https://assets.publishing.service.gov.uk/media/60a230b0d3bf7f2886e2a00c/Home-Office-Spending-Over-25000-Jun-_2020.csv
+home-office-2020-07,Home Office,2020-07,969,208717522.53,0.081522,0.328922,0.494892,https://assets.publishing.service.gov.uk/media/60a234de8fa8f56a34b10f9a/Home-Office-Spending-Over-25000-Jul_-2020.csv
+home-office-2020-08,Home Office,2020-08,800,168403554.80,0.101027,0.291188,0.470949,https://assets.publishing.service.gov.uk/media/60a23996d3bf7f2888d19069/Home-Office-Spending-Over-25000-Aug_-2020.csv
+home-office-2020-09,Home Office,2020-09,711,169771678.64,0.120706,0.414888,0.562811,https://assets.publishing.service.gov.uk/media/60a239e0e90e07356e2bbc29/Home-Office-Spending-Over-25000-Sep-2020.csv
+home-office-2020-10,Home Office,2020-10,236,46461287.03,0.064570,0.359320,0.571463,https://assets.publishing.service.gov.uk/media/60a23a21e90e07356e2bbc2a/Home-Office-Spending-Over-25000-Oct-2020.csv
+home-office-2020-11,Home Office,2020-11,548,114820296.44,0.106517,0.426294,0.570184,https://assets.publishing.service.gov.uk/media/60a24102e90e07357144dbb0/Home-Office-Spending-Over-25000-November_2020.csv
+home-office-2020-12,Home Office,2020-12,725,132388279.91,0.072349,0.279641,0.471618,https://assets.publishing.service.gov.uk/media/60a24150e90e07356e2bbc2b/Home-Office-Spending-Over-25000_December_2020.csv
+home-office-2021-01,Home Office,2021-01,657,124062148.97,0.078607,0.338752,0.511738,https://assets.publishing.service.gov.uk/media/60a245f7d3bf7f28855b8fcd/Home-Office-Spending-Over-25000-_January_2021-V1.csv
+home-office-2021-02,Home Office,2021-02,625,77793281.56,0.061070,0.297247,0.494541,https://assets.publishing.service.gov.uk/media/60a2462ad3bf7f288b4236f0/Home-Office-Spending-Over-25000_February_2021-V1.csv
+home-office-2021-03,Home Office,2021-03,1077,272366544.53,0.087496,0.278273,0.412495,https://assets.publishing.service.gov.uk/media/60acba20d3bf7f737d5c52f5/Home-Office_Spending-Over_25000-March_2021.csv
+home-office-2021-04,Home Office,2021-04,868,210591568.67,0.118485,0.420755,0.567090,https://assets.publishing.service.gov.uk/media/60cc7f83d3bf7f4bcd473c61/Home-Office-Spending-Over-25000-April_2021.csv
+home-office-2021-05,Home Office,2021-05,674,305704517.96,0.386648,0.649873,0.768143,https://assets.publishing.service.gov.uk/media/614043358fa8f503b02d1eb2/home-office-spending-over-25000-may-2021.csv
+home-office-2021-06,Home Office,2021-06,1122,228124034.16,0.083053,0.330428,0.482906,https://assets.publishing.service.gov.uk/media/611e552d8fa8f53dcf156583/Home-Office-Spending-Over-25000-June_2021.csv
+home-office-2021-07,Home Office,2021-07,1042,179647803.96,0.095879,0.322144,0.467371,https://assets.publishing.service.gov.uk/media/614c9c8fe90e077a339fe0ce/Home-Office-Spending-Over-25000-Jul_2021.csv
+home-office-2021-08,Home Office,2021-08,961,201725939.77,0.085385,0.351900,0.500095,https://assets.publishing.service.gov.uk/media/6177fed2d3bf7f5604d83d5d/Home-Office-Spending-Over-25000-Aug_2021.csv
+home-office-2021-09,Home Office,2021-09,849,253747814.08,0.103713,0.481214,0.617102,https://assets.publishing.service.gov.uk/media/61a8d7118fa8f503764ed4d8/Home-Office-Spending-Over-25000-Sep_2021.csv
+home-office-2021-10,Home Office,2021-10,1357,285422026.66,0.092204,0.323447,0.448402,https://assets.publishing.service.gov.uk/media/61e9514ee90e070375c2303f/Home-Office-Spending-Over-25000-October-2021.csv
+home-office-2021-11,Home Office,2021-11,1155,285335934.35,0.092232,0.322701,0.478810,https://assets.publishing.service.gov.uk/media/61e995cdd3bf7f0540d10cc6/Home_Office-Spending-Over-25000-Nov_2021_.csv
+home-office-2021-12,Home Office,2021-12,1346,287980603.11,0.059811,0.319105,0.448897,https://assets.publishing.service.gov.uk/media/6221eb44e90e0710ae791063/Home_Office-Spending-Over-25000-Dec_2021.csv
+home-office-2022-01,Home Office,2022-01,1228,302836612.95,0.165106,0.385893,0.517968,https://assets.publishing.service.gov.uk/media/628c96948fa8f55624b69cb0/Home_Office-Spending-Over-25000-Jan_2022_.csv
+home-office-2022-02,Home Office,2022-02,1289,239088633.33,0.072042,0.308750,0.441789,https://assets.publishing.service.gov.uk/media/62543f4fe90e072a02602235/Home_Office-Spending-Over-25000-Feb_2022.csv
+home-office-2022-03,Home Office,2022-03,1799,370769253.80,0.072509,0.269994,0.400164,https://assets.publishing.service.gov.uk/media/628c9449e90e071f5b672440/Home-Office-Spending-Over-25000-March-2022.csv
+home-office-2022-04,Home Office,2022-04,1194,252606594.64,0.106427,0.348265,0.487887,https://assets.publishing.service.gov.uk/media/65785d29095987001295ded8/April+2022+Incl+DBS+CSV.csv
+home-office-2022-05,Home Office,2022-05,1148,338618809.77,0.079394,0.270487,0.415788,https://assets.publishing.service.gov.uk/media/62d1746cd3bf7f28671e91d9/Home-Office-Spending-Over-25000-May-2022.csv
+home-office-2022-06,Home Office,2022-06,1258,346569989.85,0.058545,0.365697,0.520550,https://assets.publishing.service.gov.uk/media/65785d14095987000d95ded2/June+2022+Incl+DBS+CSV.csv
+home-office-2022-07,Home Office,2022-07,1151,229493510.37,0.080124,0.291746,0.444427,https://assets.publishing.service.gov.uk/media/632d8f3b8fa8f51d1f833923/Home-Office-Spending-Over-25000-Jul-2022.csv
+home-office-2022-08,Home Office,2022-08,1336,278618585.57,0.065997,0.249873,0.411606,https://assets.publishing.service.gov.uk/media/637b4813e90e07284b829d3f/Home-Office-Spending-Over-25000-Aug-2022-V2.csv
+home-office-2022-09,Home Office,2022-09,1718,345132887.75,0.066188,0.307985,0.440382,https://assets.publishing.service.gov.uk/media/637dffdad3bf7f153b8b320c/Home-Office-Spending-Over-25000-Sep-2022.csv
+home-office-2022-10,Home Office,2022-10,1572,301268696.65,0.075825,0.219545,0.376776,https://assets.publishing.service.gov.uk/media/6399aad9d3bf7f7b6c988ece/Home-Office-Spending-Over-25000-Oct-2022.csv
+home-office-2022-11,Home Office,2022-11,1480,303362898.11,0.075302,0.229048,0.376415,https://assets.publishing.service.gov.uk/media/63cf9b538fa8f53fe6b1b40f/Home-Office-Spending-Over-25000-Nov-2022.csv
+home-office-2022-12,Home Office,2022-12,1556,319643497.82,0.057526,0.287014,0.419854,https://assets.publishing.service.gov.uk/media/63e373c18fa8f50e86ff1af9/Home-Office-Spending-Over-25000-Dec-2022.csv
+home-office-2023-01,Home Office,2023-01,1234,258501110.40,0.071133,0.308867,0.464343,https://assets.publishing.service.gov.uk/media/641c4439ba5ac9000cb1a72b/Home-Office-Spending-Over-25000-Jan_23.csv
+home-office-2023-02,Home Office,2023-02,1521,260523713.77,0.070581,0.215420,0.360383,https://assets.publishing.service.gov.uk/media/64468af9814c66000c8d0518/Home-Office-Spending-Over-25000-Feb_23.csv
+home-office-2023-03,Home Office,2023-03,2375,461587360.97,0.045153,0.229993,0.351354,https://assets.publishing.service.gov.uk/media/646dc5198a71840012ae5006/Home-Office-Transparency_over_25000-Mar_23.csv
+home-office-2023-04,Home Office,2023-04,1500,314638766.74,0.084095,0.344731,0.494820,https://assets.publishing.service.gov.uk/media/64aeb9bb8bc29f000d2ccc0e/Home-Office-Transparency_over_25000-Apr_23-AL1.csv
+home-office-2023-05,Home Office,2023-05,1675,293148073.14,0.071097,0.268480,0.400826,https://assets.publishing.service.gov.uk/media/64c139d21e10bf000e17cf89/Home-Office-Transparency_over_25000-May_23.csv
+home-office-2023-06,Home Office,2023-06,1609,317349943.13,0.056385,0.319421,0.469855,https://assets.publishing.service.gov.uk/media/64edd9fdda8451000d63233a/Home-Office-Transparency_over_25000-Jun_23.csv
+home-office-2023-07,Home Office,2023-07,1619,355962967.19,0.058551,0.290956,0.429112,https://assets.publishing.service.gov.uk/media/6502e3d15b07380013029e9c/Home-Office-Transparency_over_25000-Jul_23.csv
+home-office-2023-08,Home Office,2023-08,1292,245857528.44,0.084773,0.303410,0.456843,https://assets.publishing.service.gov.uk/media/652ead816b6fbf000db75848/Home-Office-Spending-Over-25000-August-2023.csv
+home-office-2023-09,Home Office,2023-09,1469,282216228.31,0.073851,0.276434,0.426680,https://assets.publishing.service.gov.uk/media/655b6468046ed4000d8b9c29/Home-Office-Spending-Over-25000-September-2023.csv
+home-office-2023-10,Home Office,2023-10,1635,310351308.10,0.067156,0.220409,0.355292,https://assets.publishing.service.gov.uk/media/65bb7873cc6fd6000d5dbe17/Home-Office-Spending-Over-25000-October-2023.csv
+home-office-2023-11,Home Office,2023-11,1580,267156566.98,0.078014,0.234046,0.363417,https://assets.publishing.service.gov.uk/media/65d5fa682197b200117fa79e/Home+Office+Spending+Over+25000+November+2023.csv
+home-office-2023-12,Home Office,2023-12,1580,298900910.10,0.069729,0.261326,0.397904,https://assets.publishing.service.gov.uk/media/65d7395a87005a001180f834/Home+Office+Spending+Over+25000+December+2023.csv
+home-office-2024-01,Home Office,2024-01,1193,202539271.88,0.157994,0.342453,0.482062,https://assets.publishing.service.gov.uk/media/6601636f65ca2fc1fa7da78a/Home+Office+Spending+Over+25000+Janurary+2024.csv
+home-office-2024-02,Home Office,2024-02,1562,278272319.14,0.050598,0.201242,0.330925,https://assets.publishing.service.gov.uk/media/662764f6838212a903a7e4fa/Home+Office+Spending+Over+25000+February+2024.csv
+home-office-2024-03,Home Office,2024-03,1772,358239721.41,0.047272,0.249890,0.373528,https://assets.publishing.service.gov.uk/media/66559a8a0c8f88e868d33276/Home+Office+Spending+Over+25000+March+2024.csv
+home-office-2024-04,Home Office,2024-04,1557,299535917.08,0.107843,0.263128,0.393870,https://assets.publishing.service.gov.uk/media/667be89faec8650b10090051/Home+Office+Spending+Over+25000+April+2024.csv
+home-office-2024-05,Home Office,2024-05,1566,280945418.41,0.062646,0.233454,0.380557,https://assets.publishing.service.gov.uk/media/669a5a6dab418ab055592906/Home+Office+Spending+Over+25000+May+2024.csv
+home-office-2024-06,Home Office,2024-06,1362,283824809.85,0.059640,0.225408,0.375287,https://assets.publishing.service.gov.uk/media/66cda145b0bac21caec708ec/Home+Office+Spending+Over+25000+June+2024.csv
+home-office-2024-07,Home Office,2024-07,1619,472436246.89,0.044116,0.361267,0.524304,https://assets.publishing.service.gov.uk/media/66ed4102d82c72546b9a8c44/Home+Office+Spending+Over+25000+July+2024.csv
+home-office-2024-08,Home Office,2024-08,1529,258607208.87,0.042927,0.189372,0.336543,https://assets.publishing.service.gov.uk/media/6720b29287df31a87d8c47b0/Home+Office+Spending+Over+25000+Aug++2024.csv
+home-office-2024-09,Home Office,2024-09,1426,282679055.78,0.059882,0.272595,0.413080,https://assets.publishing.service.gov.uk/media/674445ef4a89e48361cb3515/Home+Office+Spending+Over+25000+September+2024.csv
+home-office-2024-10,Home Office,2024-10,1485,261405345.77,0.042467,0.228534,0.374249,https://assets.publishing.service.gov.uk/media/6758247bf72b1d96e06bbfb9/Home+Office+Spending+Over+25000+October+2024.csv
+home-office-2024-11,Home Office,2024-11,1536,263349220.61,0.042154,0.193440,0.354566,https://assets.publishing.service.gov.uk/media/6790bebf43f931eea1a34d9e/Home+Office+Spending+Over+25000+November+2024.csv
+home-office-2024-12,Home Office,2024-12,1361,231337921.67,0.046056,0.236248,0.402337,https://assets.publishing.service.gov.uk/media/67bde5de89b4a58925ac6d38/Home_Office_Spending_Over_25000_December_2024.csv
+home-office-2025-01,Home Office,2025-01,1060,179960504.85,0.084917,0.282517,0.433240,https://assets.publishing.service.gov.uk/media/683d77ca8e9bdf1409b90b48/Home+Office+Spending+Over+25000+January+2025-1.1.csv
+home-office-2025-02,Home Office,2025-02,1127,211228891.67,0.050440,0.212244,0.383081,https://assets.publishing.service.gov.uk/media/680749cd90dd6a0497e28842/Home+Office+Spending+Over+25000+February+2025.csv
+home-office-2025-03,Home Office,2025-03,1794,706404298.79,0.149356,0.471665,0.625407,https://assets.publishing.service.gov.uk/media/683d7c2ca9b2749a8095e02b/Home+Office+Spending+Over+25000+March+2025.csv
+home-office-2025-04,Home Office,2025-04,1579,685792128.02,0.084603,0.491131,0.679449,https://assets.publishing.service.gov.uk/media/685d6969e44db4975be00af0/Home-Office-Spending-Over-25000-Apr-2025.csv
+home-office-2025-05,Home Office,2025-05,912,209902511.98,0.050765,0.229535,0.408051,https://assets.publishing.service.gov.uk/media/68837732cec9ccd515ae0954/Home+Office+Spending+Over+25000+May+2025.csv
+home-office-2025-06,Home Office,2025-06,1423,508986886.82,0.086361,0.405871,0.554512,https://assets.publishing.service.gov.uk/media/68ad85512f18566482155813/Home+Office+Spending+Over+25000+Jun+2025.csv
+home-office-2025-07,Home Office,2025-07,1401,320419465.29,0.061441,0.236390,0.380025,https://assets.publishing.service.gov.uk/media/68d54b869ce370a7e0a0fcde/Home_Office_Spending_Over_25000_Jul_2025-AL3_.csv
+home-office-2025-08,Home Office,2025-08,1319,224700138.64,0.047422,0.240784,0.396435,https://assets.publishing.service.gov.uk/media/68ff4ccc49d08dd781b4834f/Home+Office+Spending+Over+25000+Aug+2025.csv
+home-office-2025-09,Home Office,2025-09,1713,358012651.87,0.054206,0.301559,0.438391,https://assets.publishing.service.gov.uk/media/69bab278bfd6895605dad7fc/Home_Office_Spending_Over_25000_Sep_2025-AL1_-Reload.csv
+home-office-2025-10,Home Office,2025-10,1534,277929426.23,0.043993,0.231972,0.369033,https://assets.publishing.service.gov.uk/media/69aed680671a8a924c83eeb9/Home_Office_Spending_Over_25000_Oct_2025-AL1_-_Reload_.csv
+home-office-2025-11,Home Office,2025-11,1472,270237006.32,0.039431,0.197613,0.360733,https://assets.publishing.service.gov.uk/media/69aed676671a8a924c83eeb8/Home_Office_Spending_Over_25000_Nov_2025-AL1_-_Reload_.csv
+home-office-2025-12,Home Office,2025-12,1799,462627504.62,0.084836,0.407316,0.526063,https://assets.publishing.service.gov.uk/media/69cd2d4e837d4b59e502d0bb/Home_Office_Spending_Over_25000_Dec_2025.csv
+home-office-2026-01,Home Office,2026-01,1434,239704948.32,0.046881,0.221804,0.387052,https://assets.publishing.service.gov.uk/media/6a06f3a497000cb6073e4e93/Home_Office_Spending_Over_25000_Jan_2026.csv
+home-office-2026-02,Home Office,2026-02,1496,308501299.26,0.096535,0.274650,0.430407,https://assets.publishing.service.gov.uk/media/6a06f3b9da82768016cb4013/Home_Office_Spending_Over_25000_Feb_2026.csv
+home-office-2026-03,Home Office,2026-03,1657,331436850.28,0.050546,0.197637,0.355499,https://assets.publishing.service.gov.uk/media/6a1716a4916cd732dcdaac24/Home_Office_Spending_Over_25000_Mar_2026.csv
+home-office-2026-04,Home Office,2026-04,1442,403282829.07,0.159923,0.417808,0.547093,https://assets.publishing.service.gov.uk/media/6a4cbdbbd200ca05e289e662/Home_Office_Spending_Over_25000_Apr__2026.csv
+home-office-2026-05,Home Office,2026-05,799,204823858.59,0.096503,0.417759,0.612766,https://assets.publishing.service.gov.uk/media/6a6b5948862aaf18d9c62a5d/Home_Office_Spending_Over_25000_May__2026.csv
+home-office-2026-06,Home Office,2026-06,1292,245983344.14,0.067015,0.256484,0.424179,https://assets.publishing.service.gov.uk/media/6a8c130a042872d92384281a/Home_Office_Spending_Over_25000_Jun_2026.csv
+home-office-2026-07,Home Office,2026-07,1703,359645431.76,0.087827,0.313864,0.448097,https://assets.publishing.service.gov.uk/media/6ab4d702997a4b2950ccee23/Home_Office_Spending_Over_25000_Jul_2026.csv
+home-office-2026-08,Home Office,2026-08,1888,1337618023.71,0.078657,0.267953,0.440961,https://assets.publishing.service.gov.uk/media/6b16d9d1b9dd7b976712406b/Home_Office_Spending_Over_25000_August_2026.csv
+home-office-2026-09,Home Office,2026-09,1787,1313396740.71,0.080107,0.277561,0.465534,https://assets.publishing.service.gov.uk/media/6b16d9e1b9dd7b976712406c/Home_Office_Spending_Over_25000_September_2026.csv
+mhclg-2025-01,MHCLG,2025-01,2475,2828949725.82,0.285405,0.418292,0.469971,https://assets.publishing.service.gov.uk/media/67c06fe668a61757838d207c/MHCLG_T.P.Report_January_2025.csv
+mhra-2024-10,MHRA,2024-10,79,8551115.54,0.043959,0.360845,0.714703,https://assets.publishing.service.gov.uk/media/675aadd54cbda57cacd3474e/02_MHRA_spending_over_25000_data_for_October_2024.csv
+mod-2011-05,MOD,2011-05,3422,472464188.34,0.020135,0.163915,0.347981,https://assets.publishing.service.gov.uk/media/5a7c25dae5274a25a9140c1f/20131212_Transparency_May2011.csv
+mod-2022-02,MOD,2022-02,1835,518930155.13,0.063385,0.290644,0.510724,https://assets.publishing.service.gov.uk/media/628f7f95e90e07039e31b731/MOD_s_Spending_Over__25_000_for_February_2022.csv
+mod-2022-04,MOD,2022-04,1879,813200524.05,0.097730,0.396910,0.586334,https://assets.publishing.service.gov.uk/media/62d53bd9d3bf7f2859357c07/MOD_s_Spending_Over__25_000_for_April_2022.csv
+mod-2023-01,MOD,2023-01,2020,773053883.23,0.083280,0.348010,0.559704,https://assets.publishing.service.gov.uk/media/650c0a8f27d43b000d375a82/20230921_MOD_Transparency_Report_-_January_2023__Republished_.csv
+mod-2023-02,MOD,2023-02,2224,514241689.28,0.062498,0.363356,0.596625,https://assets.publishing.service.gov.uk/media/6539039580884d0013f71ac0/MOD_s_spending_over__25_000_for_February_2023.csv
+mod-2023-03,MOD,2023-03,3799,1141970473.43,0.037266,0.235991,0.410545,https://assets.publishing.service.gov.uk/media/64b1473507d4b800133472e2/MOD_s_Spending_Over__25_000_for_March_2023.csv
+mod-2023-04,MOD,2023-04,2046,840364514.23,0.072979,0.282340,0.482710,https://assets.publishing.service.gov.uk/media/64bf8a1ad4051a000d5a923e/MOD_s_Spending_over__25_000_for_April_2023.csv
+mod-2023-08,MOD,2023-08,2281,813703583.07,0.043554,0.243787,0.433857,https://assets.publishing.service.gov.uk/media/651bf859e4e658000d59d86a/MOD_s_Spending_Over__25_000_for_August_2023.csv
+mod-2023-09,MOD,2023-09,2583,922940484.11,0.053196,0.228151,0.420492,https://assets.publishing.service.gov.uk/media/657b0871095987000d95e127/20231214_MOD_Transparency_Report_-_September_2023.csv
+mod-2023-10,MOD,2023-10,2550,853268269.35,0.075000,0.293722,0.482169,https://assets.publishing.service.gov.uk/media/657b0893254aaa000d050d8a/20231214_MOD_Transparency_Report_-_October_2023.csv
+moj-2023-01,MOJ,2023-01,352,88033136.96,0.037769,0.254457,0.483490,https://assets.publishing.service.gov.uk/media/660bea4767958c001f365a25/MOJ-spend-January-2023.csv
+moj-2023-02,MOJ,2023-02,379,110626203.83,0.051171,0.324684,0.536950,https://assets.publishing.service.gov.uk/media/660bea10fb0f77001aec666b/MOJ-spend-February-2023.csv
+moj-2023-03,MOJ,2023-03,604,130599711.37,0.025459,0.189390,0.359500,https://assets.publishing.service.gov.uk/media/660be9f538f66c001184a8f6/MOJ-spend-March-2023.csv
+phe-2014-08,PHE,2014-08,275,17400226.46,0.205089,0.442805,0.601201,https://assets.publishing.service.gov.uk/media/5a7eac4f40f0b6230268acce/Over__25k_Aug_14_REDACTED.csv
+phe-2015-01,PHE,2015-01,408,25973988.04,0.045484,0.266184,0.430078,https://assets.publishing.service.gov.uk/media/5a80c05940f0b62305b8cf21/Payments_over_25k_-_Jan_15_-_REDACTED.csv
+phe-2015-04,PHE,2015-04,595,34148216.30,0.073196,0.203700,0.346722,https://assets.publishing.service.gov.uk/media/5a80673fe5274a2e87db99cb/PHE_Payments_over_25k_April_15.csv
+phe-2016-07,PHE,2016-07,390,51812670.16,0.328105,0.856943,0.902226,https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/588765/Jul_over_25000.csv
+phe-2017-11,PHE,2017-11,276,63943885.83,0.719381,0.877081,0.916124,https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/709650/Nov_Data_-_over25K.csv
+phe-2018-03,PHE,2018-03,706,69046045.02,0.405526,0.679830,0.747858,https://assets.publishing.service.gov.uk/media/5b040742ed915d5b8c154e16/Mar_Data_-_over25K.csv

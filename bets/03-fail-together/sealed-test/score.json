@@ -1,0 +1,302 @@
+{
+ "setup": {
+  "n_systems": 59,
+  "n_unseen_jobs": 200,
+  "n_known_jobs": 300,
+  "draws": 2000,
+  "n": 20,
+  "k": 20,
+  "blocks": "10 job blocks of 20 x 2 system halves (29, 30)",
+  "pmf_floor": 1e-12,
+  "bootstrap_reps": 1000,
+  "seconds": 142.2
+ },
+ "observed": {
+  "draws_mean_failure_share": 0.3791725,
+  "whole_book_failures": 4466,
+  "whole_book_failure_share": 0.3784745762711864,
+  "whole_book_share_of_jobs_where_90pct_fail": 0.17
+ },
+ "forecasters": {
+  "model": {
+   "draws": {
+    "log_loss": 2.7306632646667137,
+    "ceiling_held_share": 0.8765,
+    "mean_ceiling_share_of_nk": 0.46523375,
+    "log_loss_ratio_to_independence": 0.3394003462035134,
+    "log_loss_ratio_to_hard_jobs": 0.9991833798647033,
+    "share_of_job_forecasts_at_floor": 0.0,
+    "max_seconds_per_call": 0.3919212818145752,
+    "log_loss_ci95": [
+     2.6088091555612167,
+     2.8611673933069635
+    ],
+    "ceiling_held_share_ci95": [
+     0.7430657062499999,
+     1.0
+    ],
+    "log_loss_ratio_to_independence_ci95": [
+     0.29933304498679203,
+     0.38917170894592384
+    ],
+    "log_loss_ratio_to_hard_jobs_ci95": [
+     0.994739561939507,
+     1.0036310340864267
+    ],
+    "log_loss_of_total": 4.9665279561450815
+   },
+   "blocks": {
+    "books": 20,
+    "log_loss": 3.0641217336396442,
+    "log_loss_ci95": [
+     2.9751915040819763,
+     3.1418603344035834
+    ],
+    "log_loss_ratio_to_independence": 0.28743565935139076,
+    "log_loss_ratio_to_independence_ci95": [
+     0.2691342715178659,
+     0.3079611084038876
+    ],
+    "ceiling_held": 18,
+    "ceiling_held_share": 0.9,
+    "ceiling_held_share_ci95": [
+     0.75,
+     1.0
+    ],
+    "mean_ceiling_share_of_nk": 0.4634770114942529
+   },
+   "whole_book": {
+    "log_loss": 3.7034353380382767,
+    "log_loss_ci95_over_jobs": [
+     3.5896560028046114,
+     3.827452540688413
+    ],
+    "log_loss_ratio_to_independence": 0.24257776236437698,
+    "log_loss_ratio_to_independence_ci95_over_jobs": [
+     0.22315632639037647,
+     0.26845748248033907
+    ],
+    "ceiling": 4487.0,
+    "ceiling_share_of_nk": 0.38025423728813557,
+    "ceiling_held": true,
+    "seconds": 0.09086060523986816
+   },
+   "targets": {
+    "log_loss_at_least_20pct_below_independence": true,
+    "ceiling_held_90_to_98pct": false,
+    "every_call_under_10s": true
+   }
+  },
+  "independence": {
+   "draws": {
+    "log_loss": 8.045552384408401,
+    "ceiling_held_share": 0.4855,
+    "mean_ceiling_share_of_nk": 0.37482750000000004,
+    "log_loss_ratio_to_independence": 1.0,
+    "log_loss_ratio_to_hard_jobs": 2.943966884658293,
+    "share_of_job_forecasts_at_floor": 0.0,
+    "max_seconds_per_call": 0.056957244873046875,
+    "log_loss_ci95": [
+     7.051630744971828,
+     8.988390814380422
+    ],
+    "ceiling_held_share_ci95": [
+     0.249538375,
+     0.7201526187499998
+    ],
+    "log_loss_ratio_to_independence_ci95": [
+     1.0,
+     1.0
+    ],
+    "log_loss_ratio_to_hard_jobs_ci95": [
+     2.5630498898522487,
+     3.344601165856606
+    ],
+    "log_loss_of_total": 9.389372899374424
+   },
+   "blocks": {
+    "books": 20,
+    "log_loss": 10.660200409907207,
+    "log_loss_ci95": [
+     9.98323305211019,
+     11.389969852569635
+    ],
+    "log_loss_ratio_to_independence": 1.0,
+    "log_loss_ratio_to_independence_ci95": [
+     1.0,
+     1.0
+    ],
+    "ceiling_held": 6,
+    "ceiling_held_share": 0.3,
+    "ceiling_held_share_ci95": [
+     0.1,
+     0.5
+    ],
+    "mean_ceiling_share_of_nk": 0.36686781609195407
+   },
+   "whole_book": {
+    "log_loss": 15.267002638417171,
+    "log_loss_ci95_over_jobs": [
+     13.996971319490129,
+     16.418776402937745
+    ],
+    "log_loss_ratio_to_independence": 1.0,
+    "log_loss_ratio_to_independence_ci95_over_jobs": [
+     1.0,
+     1.0
+    ],
+    "ceiling": 4051.0,
+    "ceiling_share_of_nk": 0.3433050847457627,
+    "ceiling_held": false,
+    "seconds": 0.0364987850189209
+   },
+   "targets": {
+    "log_loss_at_least_20pct_below_independence": false,
+    "ceiling_held_90_to_98pct": false,
+    "every_call_under_10s": true
+   }
+  },
+  "hard_jobs": {
+   "draws": {
+    "log_loss": 2.7328950017527966,
+    "ceiling_held_share": 0.874,
+    "mean_ceiling_share_of_nk": 0.46440875,
+    "log_loss_ratio_to_independence": 0.33967773388051214,
+    "log_loss_ratio_to_hard_jobs": 1.0,
+    "share_of_job_forecasts_at_floor": 0.0,
+    "max_seconds_per_call": 0.3736567497253418,
+    "log_loss_ci95": [
+     2.6059343459049376,
+     2.8707168798326745
+    ],
+    "ceiling_held_share_ci95": [
+     0.7390056,
+     1.0
+    ],
+    "log_loss_ratio_to_independence_ci95": [
+     0.29898933931361743,
+     0.39016020379936817
+    ],
+    "log_loss_ratio_to_hard_jobs_ci95": [
+     1.0,
+     1.0
+    ],
+    "log_loss_of_total": 4.968236607462511
+   },
+   "blocks": {
+    "books": 20,
+    "log_loss": 3.070434696145562,
+    "log_loss_ci95": [
+     2.9753872498314697,
+     3.1545299137326834
+    ],
+    "log_loss_ratio_to_independence": 0.2880278585843481,
+    "log_loss_ratio_to_independence_ci95": [
+     0.26955476383195054,
+     0.30927319543258885
+    ],
+    "ceiling_held": 18,
+    "ceiling_held_share": 0.9,
+    "ceiling_held_share_ci95": [
+     0.75,
+     1.0
+    ],
+    "mean_ceiling_share_of_nk": 0.4626436781609195
+   },
+   "whole_book": {
+    "log_loss": 3.730061716379694,
+    "log_loss_ci95_over_jobs": [
+     3.6093504749394163,
+     3.8583355921168376
+    ],
+    "log_loss_ratio_to_independence": 0.24432180990088656,
+    "log_loss_ratio_to_independence_ci95_over_jobs": [
+     0.2244843255478147,
+     0.2705194719991793
+    ],
+    "ceiling": 4423.0,
+    "ceiling_share_of_nk": 0.3748305084745763,
+    "ceiling_held": false,
+    "seconds": 0.0579988956451416
+   },
+   "targets": {
+    "log_loss_at_least_20pct_below_independence": true,
+    "ceiling_held_90_to_98pct": false,
+    "every_call_under_10s": true
+   }
+  },
+  "three_scenarios": {
+   "draws": {
+    "log_loss": 5.015175526769689,
+    "ceiling_held_share": 0.999,
+    "mean_ceiling_share_of_nk": 0.62103125,
+    "log_loss_ratio_to_independence": 0.6233475698310876,
+    "log_loss_ratio_to_hard_jobs": 1.8351146032149448,
+    "share_of_job_forecasts_at_floor": 0.0,
+    "max_seconds_per_call": 0.07337379455566406,
+    "log_loss_ci95": [
+     4.717120769139379,
+     5.32757738015187
+    ],
+    "ceiling_held_share_ci95": [
+     0.9905934875,
+     1.0
+    ],
+    "log_loss_ratio_to_independence_ci95": [
+     0.5666186988260805,
+     0.6878466412730606
+    ],
+    "log_loss_ratio_to_hard_jobs_ci95": [
+     1.6846252612849562,
+     2.006629485338564
+    ],
+    "log_loss_of_total": 8.923454116244605
+   },
+   "blocks": {
+    "books": 20,
+    "log_loss": 6.635066634479054,
+    "log_loss_ci95": [
+     6.3603586268714825,
+     6.884598111639034
+    ],
+    "log_loss_ratio_to_independence": 0.6224148120435581,
+    "log_loss_ratio_to_independence_ci95": [
+     0.5858874032761121,
+     0.6614197079492712
+    ],
+    "ceiling_held": 20,
+    "ceiling_held_share": 1.0,
+    "ceiling_held_share_ci95": [
+     1.0,
+     1.0
+    ],
+    "mean_ceiling_share_of_nk": 0.6226724137931035
+   },
+   "whole_book": {
+    "log_loss": 11.723658666302063,
+    "log_loss_ci95_over_jobs": [
+     10.703306753944346,
+     12.737772328771827
+    ],
+    "log_loss_ratio_to_independence": 0.7679083408816081,
+    "log_loss_ratio_to_independence_ci95_over_jobs": [
+     0.7136458132980936,
+     0.8262563974960936
+    ],
+    "ceiling": 7486.0,
+    "ceiling_share_of_nk": 0.634406779661017,
+    "ceiling_held": true,
+    "seconds": 0.04797244071960449
+   },
+   "targets": {
+    "log_loss_at_least_20pct_below_independence": true,
+    "ceiling_held_90_to_98pct": false,
+    "every_call_under_10s": true
+   }
+  }
+ },
+ "info": {
+  "model_hash_list_sha256": "cd0afd5ea05a06abcd4b89ef28a0e3de137b25f7c9f9238b1e8b206bed9dabaa",
+  "mode": "sealed: new systems x unseen jobs"
+ }
+}

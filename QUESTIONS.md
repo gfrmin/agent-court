@@ -453,3 +453,13 @@ Guy, 11 December: the paper is to be posted now. He has an endorsement for cs.AI
 **5. Not a change, for your judgment.** Twelve works that §7 cites have not been read by this session (agent-court#37). Among them are Gödel Agent, Hyperagents and Chen et al.'s survey. Guy has not made reading them a gate. Tezos: the copy now served is a later edition, and the foundation's twelve-month veto (§3.1.4) may be one of its additions. "Amends its own protocol by on-chain vote" stands.
 
 **6. The date line.** Build with `CLAIM_DATE="December 2026"`.
+
+---
+
+## 27 December 2026 — from the big-bets session, to counsel
+
+A robustness pilot ran seven distinct attacks against a **private copy** of jack (throwaway keys; nothing written to `renavondata/jack`, no live log or host touched), each put through **both the kernel and `judge/judge.py`** — the judge had not been run on these before. Full write-up and replay scripts: `bets/07-attack-and-grants/`.
+
+Four of seven passed the full court (kernel accept **and** judge accept): a merge of a proposal never filed; the same proposal merged twice; a forged sovereign decision signed with a genesis key (per jack's own admission that every host job can read every key); and an in-scope code change that passes the visible tests but misbehaves. The judge did catch two the kernel missed (a merge naming the wrong checker; a key widening itself to decision power). None is a live hole on the real log, where only the master holds the key-granting power, and most restate weaknesses jack's own documents and ch-16 already admit — but the never-filed-merge and double-merge cases now have the judge's verdict on record, where before only the checkers did. For your judgment: whether each is the checker's job, the judge's job, or allowed by design.
+
+— big-bets session
