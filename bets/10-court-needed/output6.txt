@@ -1,32 +1,46 @@
+READINGS: 5264 manifest rows with a hash and a time; 4927 have their page saved, and 213 of those give a last update the page does not
 ANSWERS ON THE LOG, against every reading of the same page
-   2299 yes, an update in the hour was read
-   1877 no
-    517 no, but another reading shows an update in the hour
-    448 yes, only a later update was read
-    109 yes, the evidence gives no instant
-  the missed updates by dataset: {'crhk_companies': 458, 'sfc_licences': 17, 'hk_property_transactions': 16, 'hkex_disclosures': 10, 'hkex_disclosure_interests': 9, 'hk_property_poi': 7}
+   2292 yes, an update in the hour was read
+   1868 no
+    526 no, but another reading shows an update in the hour
+    453 yes, only a later update was read
+     68 yes, the update it rests on is not known
+     43 yes, though its page shows nothing since the hour began
+  the missed updates by dataset: {'crhk_companies': 479, 'hkex_disclosures': 15, 'hkex_disclosure_interests': 13, 'hk_property_poi': 10, 'hk_property_transactions': 8, 'sfc_licences': 1}
+  answers whose own cited page is saved: 3627; against that page under the claim as worded: 60, answered 1 45 and 0 15; the first few: [2008, 2858, 2864, 3071, 3235, 3483]
+    the evidence gives a time that is not the page's for 40, the page's own for 19, and none for 1
 EACH PAGE
-  crhk_companies: 761 readings, the newest update ever shown 60 min old; 859 hours, answered yes 16%, update in the hour read at some time 62%; read within 30 min of the hour's end, updates missed 435 of 448 (97%)
-  hk_property_poi: 769 readings, the newest update ever shown 14 min old; 865 hours, answered yes 97%, update in the hour read at some time 79%; read within 30 min of the hour's end, updates missed 3 of 661 (0%)
-  hk_property_transactions: 755 readings, the newest update ever shown 20 min old; 857 hours, answered yes 23%, update in the hour read at some time 16%; read within 30 min of the hour's end, updates missed 14 of 122 (11%)
-  hkex_disclosure_interests: 767 readings, the newest update ever shown 20 min old; 864 hours, answered yes 92%, update in the hour read at some time 74%; read within 30 min of the hour's end, updates missed 5 of 620 (1%)
-  hkex_disclosures: 767 readings, the newest update ever shown 20 min old; 864 hours, answered yes 91%, update in the hour read at some time 74%; read within 30 min of the hour's end, updates missed 5 of 618 (1%)
-  sfc_licences: 761 readings, the newest update ever shown 27 min old; 859 hours, answered yes 5%, update in the hour read at some time 5%; read within 30 min of the hour's end, updates missed 16 of 36 (44%)
+  crhk_companies: 720 readings, the newest update ever shown 80 min old; 859 hours, answered yes 16%, update in the hour read at some time 65%; read within 30 min of the hour's end, updates missed 453 of 453 (100%); different updates read in a day, median 11
+  hk_property_poi: 728 readings, the newest update ever shown 14 min old; 865 hours, answered yes 97%, update in the hour read at some time 78%; read within 30 min of the hour's end, updates missed 6 of 650 (1%); different updates read in a day, median 12
+  hk_property_transactions: 713 readings, the newest update ever shown 20 min old; 857 hours, answered yes 23%, update in the hour read at some time 15%; read within 30 min of the hour's end, updates missed 3 of 111 (3%); different updates read in a day, median 3
+  hkex_disclosure_interests: 725 readings, the newest update ever shown 20 min old; 864 hours, answered yes 92%, update in the hour read at some time 73%; read within 30 min of the hour's end, updates missed 7 of 609 (1%); different updates read in a day, median 11
+  hkex_disclosures: 724 readings, the newest update ever shown 20 min old; 864 hours, answered yes 91%, update in the hour read at some time 73%; read within 30 min of the hour's end, updates missed 6 of 608 (1%); different updates read in a day, median 11
+  sfc_licences: 719 readings, the newest update ever shown 27 min old; 859 hours, answered yes 5%, update in the hour read at some time 3%; read within 30 min of the hour's end, updates missed 0 of 21 (0%); different updates read in a day, median 1
+  clock hours with a reading of crhk_companies, first to last: 711 of 1393
 A RULE TO COMPARE: yes if any reading up to N hours after the hour's end shows an update stamped within the hour. Share of the updates ever read that it finds
-  crhk_companies: 536; N=0.5 2%, N=1 3%, N=1.5 95%, N=2 97%, N=3 99%, N=4 99%, N=6 99%, N=8 99%
-  hk_property_poi: 687; N=0.5 96%, N=1 99%, N=1.5 100%, N=2 100%, N=3 100%, N=4 100%, N=6 100%, N=8 100%
-  hk_property_transactions: 141; N=0.5 77%, N=1 78%, N=1.5 89%, N=2 89%, N=3 94%, N=4 96%, N=6 97%, N=8 99%
-  hkex_disclosure_interests: 643; N=0.5 96%, N=1 98%, N=1.5 100%, N=2 100%, N=3 100%, N=4 100%, N=6 100%, N=8 100%
-  hkex_disclosures: 641; N=0.5 96%, N=1 98%, N=1.5 100%, N=2 100%, N=3 100%, N=4 100%, N=6 100%, N=8 100%
-  sfc_licences: 42; N=0.5 48%, N=1 48%, N=1.5 55%, N=2 55%, N=3 60%, N=4 69%, N=6 69%, N=8 76%
+  crhk_companies: 556; N=0.5 0%, N=1 0%, N=1.5 95%, N=2 97%, N=3 100%, N=4 100%
+  hk_property_poi: 678; N=0.5 95%, N=1 98%, N=1.5 100%, N=2 100%, N=3 100%, N=4 100%
+  hk_property_transactions: 128; N=0.5 84%, N=1 86%, N=1.5 96%, N=2 97%, N=3 98%, N=4 100%
+  hkex_disclosure_interests: 634; N=0.5 95%, N=1 97%, N=1.5 100%, N=2 100%, N=3 100%, N=4 100%
+  hkex_disclosures: 633; N=0.5 95%, N=1 98%, N=1.5 100%, N=2 100%, N=3 100%, N=4 100%
+  sfc_licences: 26; N=0.5 81%, N=1 81%, N=1.5 92%, N=2 92%, N=3 96%, N=4 100%
+  the same rule at N=2 on the readings jack has, every hour: yes, no, cannot tell (and of the last, how many the log answered yes)
+  crhk_companies: 539, 72, 248 (61); no, where the log says yes 2
+  hk_property_poi: 678, 1, 186 (171); no, where the log says yes 0
+  hk_property_transactions: 124, 411, 322 (68); no, where the log says yes 17
+  hkex_disclosure_interests: 634, 31, 199 (170); no, where the log says yes 0
+  hkex_disclosures: 633, 31, 200 (170); no, where the log says yes 0
+  sfc_licences: 24, 573, 262 (14); no, where the log says yes 6
 VALUE, by jack's own code (20 is the pass mark, log10 1.3); the changed records are tests of how much the answers matter, not corrected scores
-  2026-12-06T08:57:19Z as logged: 3870 events, log10 E 83.54; mean forecast for crhk_companies 0.17
-  2026-12-06T08:57:19Z late yes left out: 3641 events, log10 E 82.13; mean forecast for crhk_companies 0.17
-  2026-12-06T08:57:19Z late yes made no: 3870 events, log10 E 55.81; mean forecast for crhk_companies 0.17
-  2026-12-06T08:57:19Z missed updates made yes: 3870 events, log10 E 27.21; mean forecast for crhk_companies 0.17
-  2026-12-06T08:57:19Z both of the last two: 3870 events, log10 E 9.38; mean forecast for crhk_companies 0.17
   2026-12-30T04:30:05Z as logged: 5053 events, log10 E 101.43; mean forecast for crhk_companies 0.17
-  2026-12-30T04:30:05Z late yes left out: 4649 events, log10 E 99.26; mean forecast for crhk_companies 0.17
-  2026-12-30T04:30:05Z late yes made no: 5053 events, log10 E 53.51; mean forecast for crhk_companies 0.17
-  2026-12-30T04:30:05Z missed updates made yes: 5053 events, log10 E 38.09; mean forecast for crhk_companies 0.17
-  2026-12-30T04:30:05Z both of the last two: 5053 events, log10 E 7.02; mean forecast for crhk_companies 0.17
+  2026-12-30T04:30:05Z answers against their own page put right: 5053 events, log10 E 104.05; mean forecast for crhk_companies 0.17
+  2026-12-30T04:30:05Z late yes left out: 4644 events, log10 E 99.11; mean forecast for crhk_companies 0.17
+  2026-12-30T04:30:05Z late yes made no: 5053 events, log10 E 52.47; mean forecast for crhk_companies 0.17
+  2026-12-30T04:30:05Z missed updates made yes: 5053 events, log10 E 41.85; mean forecast for crhk_companies 0.17
+  2026-12-30T04:30:05Z both of the last two: 5053 events, log10 E 9.05; mean forecast for crhk_companies 0.17
+  2026-12-06T08:57:19Z as logged: 3870 events, log10 E 83.54; mean forecast for crhk_companies 0.17
+  2026-12-06T08:57:19Z answers against their own page put right: 3870 events, log10 E 85.88; mean forecast for crhk_companies 0.17
+  2026-12-06T08:57:19Z late yes left out: 3634 events, log10 E 82.14; mean forecast for crhk_companies 0.17
+  2026-12-06T08:57:19Z late yes made no: 3870 events, log10 E 55.00; mean forecast for crhk_companies 0.17
+  2026-12-06T08:57:19Z missed updates made yes: 3870 events, log10 E 29.33; mean forecast for crhk_companies 0.17
+  2026-12-06T08:57:19Z both of the last two: 3870 events, log10 E 10.50; mean forecast for crhk_companies 0.17

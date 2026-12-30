@@ -36,14 +36,14 @@ THE 342 EXPIRIES SINCE THE PROMOTE, FROM 600 PULL REQUESTS
     2026-12-07T13:44:00Z to 2026-12-07T20:06:28Z: 6, {'no pull request carries an answer signed by the deadline': 6}
     2026-12-14T14:58:00Z to 2026-12-14T20:11:54Z: 23, {'signed and proposed, every such pull request closed unmerged by the deadline': 6, 'no pull request carries an answer signed by the deadline': 6, 'not freshness': 11}
 FRESHNESS ANSWERS OF 1: HOW LONG AFTER THE END OF ITS HOUR WAS THE PAGE LAST UPDATED?
-  to the C2a promote: 1983 with a readable instant; updated after the hour ended 284 (14%), more than an hour after 210 (11%)
-  since: 642 with a readable instant; updated after the hour ended 213 (33%), more than an hour after 138 (21%)
-  no readable instant in the evidence: 231
-  of the 497 updated after the hour, signed after their deadline: 270
-  THE SAME, BY WHEN THE PAGE WAS FETCHED, for the 1889 whose session recorded it
-    within 1 h of the end of the hour: 1514; updated after the hour ended 0 (0%), more than an hour after 0 (0%)
-    1 to 4 h: 238; updated after the hour ended 204 (86%), more than an hour after 107 (45%)
-    later than 4 h: 137; updated after the hour ended 137 (100%), more than an hour after 132 (96%)
-    fetched within 1 h but signed later than that: 298, updated after the hour ended 0
+  to the C2a promote: 2060 with a known update; updated after the hour ended 292 (14%), more than an hour after 213 (10%)
+  since: 649 with a known update; updated after the hour ended 212 (33%), more than an hour after 138 (21%)
+  the update not known: 147
+  of the 504 updated after the hour, signed after their deadline: 274
+  THE SAME, BY WHEN THE PAGE WAS FETCHED, for the 1813 whose page is saved and whose session recorded the time
+    within 1 h of the end of the hour: 1478; updated after the hour ended 0 (0%), more than an hour after 0 (0%)
+    1 to 4 h: 230; updated after the hour ended 198 (86%), more than an hour after 105 (46%)
+    later than 4 h: 105; updated after the hour ended 105 (100%), more than an hour after 99 (94%)
+    fetched within 1 h but signed later than that: 289, updated after the hour ended 0
 CHECKS: MEDIAN MINUTES OF A GREEN `tests` RUN, BY DAY (up to 100 runs a day)
   12-01:11 12-02:10 12-03:10 12-04:10 12-05:36 12-06:35 12-07:36 12-08:37 12-09:37 12-11:37 12-12:37 12-13:37 12-14:39 12-15:38 12-16:39 12-17:40 12-18:39 12-19:32 12-20:35 12-21:27 12-22:23 12-23:25 12-24:24 12-25:25 12-26:25 12-27:28 12-28:26 12-29:28 12-30:29
