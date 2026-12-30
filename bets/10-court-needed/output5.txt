@@ -23,8 +23,9 @@ THE 342 EXPIRIES SINCE THE PROMOTE, FROM 600 PULL REQUESTS
    18 deadline before the end of its own hour (0 to 18 December, 18 from 19 December)
    15 not freshness (15 to 18 December, 0 from 19 December)
   the first two kinds, 187: first pull request opened a median 159 minutes before the deadline, and closed by it for 169
-  each answer was signed again in a median of 5 pull requests
+  each was signed in a median of 5 pull requests, on a median of 2 different pages
   the outcome changed between pull requests for 41; first signed and then logged: {(0, 0): 29, (0, 1): 9, (1, 1): 2, (1, 0): 1}; first signed 0, logged 1: [10706, 10903, 10905, 10929, 10931, 11500, 11502, 11530, 11532]
+    of those 9, the first page read had last been updated before the hour began for 9
   gaps of over 6 hours in the log since 2 December, and freshness deadlines missed in or within 4 hours after each:
     2026-12-02T22:03:28Z to 2026-12-03T09:12:39Z, 11.2 h: 18
     2026-12-04T20:01:46Z to 2026-12-05T10:50:19Z, 14.8 h: 18
@@ -37,9 +38,12 @@ THE 342 EXPIRIES SINCE THE PROMOTE, FROM 600 PULL REQUESTS
 FRESHNESS ANSWERS OF 1: HOW LONG AFTER THE END OF ITS HOUR WAS THE PAGE LAST UPDATED?
   to the C2a promote: 1983 with a readable instant; updated after the hour ended 284 (14%), more than an hour after 210 (11%)
   since: 642 with a readable instant; updated after the hour ended 213 (33%), more than an hour after 138 (21%)
-    whole log, signed within 1 h of the end of the hour: 1626 with a readable instant; updated after the hour ended 0 (0%), more than an hour after 0 (0%)
-    whole log, 1 to 4 h: 686 with a readable instant; updated after the hour ended 232 (34%), more than an hour after 111 (16%)
-    whole log, later than 4 h: 313 with a readable instant; updated after the hour ended 265 (85%), more than an hour after 237 (76%)
   no readable instant in the evidence: 231
+  of the 497 updated after the hour, signed after their deadline: 270
+  THE SAME, BY WHEN THE PAGE WAS FETCHED, for the 1889 whose session recorded it
+    within 1 h of the end of the hour: 1514; updated after the hour ended 0 (0%), more than an hour after 0 (0%)
+    1 to 4 h: 238; updated after the hour ended 204 (86%), more than an hour after 107 (45%)
+    later than 4 h: 137; updated after the hour ended 137 (100%), more than an hour after 132 (96%)
+    fetched within 1 h but signed later than that: 298, updated after the hour ended 0
 CHECKS: MEDIAN MINUTES OF A GREEN `tests` RUN, BY DAY (up to 100 runs a day)
   12-01:11 12-02:10 12-03:10 12-04:10 12-05:36 12-06:35 12-07:36 12-08:37 12-09:37 12-11:37 12-12:37 12-13:37 12-14:39 12-15:38 12-16:39 12-17:40 12-18:39 12-19:32 12-20:35 12-21:27 12-22:23 12-23:25 12-24:24 12-25:25 12-26:25 12-27:28 12-28:26 12-29:28 12-30:29
