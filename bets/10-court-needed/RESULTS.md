@@ -69,9 +69,9 @@ The chance of accepting a real gain of about 17 points on the first edit:
 
 **So the 0.9% in part 2 does not carry over to attempts linked by task.** Scoring per task repairs both kinds of test. Between them, the choice turns on who decides when to stop.
 
-**The zeros at 7 tasks are arithmetic, not evidence of safety.** Seven bets can multiply the stake by at most 16, and the lowest bar is 40, so betting per task can never accept there.
+**The zeros at 7 tasks are arithmetic, not evidence of safety.** Seven bets can multiply the stake by at most 16, and the lowest bar is 40, so betting per task can never accept there. The ordinary test per task can accept only in its first three tries, before the bar passes what seven tasks can reach. So with 7 tasks, neither rule can keep improving an agent for long.
 
-**On real attempts:** job 5 left 210 attempts by its unchanged starting agent on seven tasks, so any improvement found among them is false. Resampled by task over 100 looks, the ordinary test per attempt was fooled in 5.1% of runs and betting per attempt in 0.7%. Both per-task rules gave 0%, which for betting is the same arithmetic. This is weak evidence: only two of the seven tasks ever fail, there is no edit in it, and it says nothing about accepting real gains.
+**On real attempts:** job 5 left 210 attempts by its unchanged starting agent on seven tasks, so any improvement found among them is false. Resampled by task over 100 looks, the ordinary test per attempt was fooled in 5.1% of runs and betting per attempt in 0.7%. Both per-task rules gave 0%, which is arithmetic for both: neither could have accepted anything. This is weak evidence: only two of the seven tasks ever fail, there is no edit in it, and it says nothing about accepting real gains.
 
 ## The predictions
 
@@ -86,7 +86,7 @@ They are in `PREDICTIONS.md`, as written before each run. They were kept in a lo
 | 5 | Without a count, both tests fail in most runs | **Wrong for betting:** 42% at worst, 2% to 4% when it cannot choose when to stop |
 | 6 | With a count but free stopping, the ordinary test fails and betting holds | Right for independent attempts |
 | 7 | With few tasks, betting attempt by attempt breaks 5% | Right |
-| 8 | One bet per task holds, at a large cost in gains | Right with 30 tasks or fewer; the cost is small with 100 or more |
+| 8 | One bet per task holds, at a large cost in gains | Right with 30 tasks or fewer. With 100 or more the cost is small on the first edit, and grows with later tries |
 | 9 | Betting holds on the real attempts | Right, on weak evidence |
 | 10 | The ordinary test per task breaks 5% once the agent can stop when it likes; betting per task does not | Right (9% to 31%, against 2.3% or less) |
 
