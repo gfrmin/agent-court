@@ -566,7 +566,7 @@ These are the delays as they happened. With a later deadline the herald would or
 **What the item rule does with an expiry.** BRIEF-C1b makes the eligible resolutions of one merge a single item ("the batch is the collapse"), and each expired forecast an item of its own. That is deliberate. But since 19 December a good item has held 6.1 forecasts on average, so six answers in time make about one good item and six late ones make six bad. At that ratio the good share passes p₀ = 6/11 only while fewer than about 12% of forecasts expire. So a liveness reading is very sensitive to expiry, whatever its cause.
 
 **Questions for the rethink.**
-1. **Should a freshness answer be tied to its hour?** Either the claim could ask for an update *within* the hour, or the first page fetched after the hour could be the only evidence, carried through every re-proposal. The mechanical re-proposer already carries its evidence; a new session fetches again. Seq 445 was left unanswered for want of exactly these rules (`transcripts/evidence/unresolvable-442-447.md`, 5 November).
+1. **Should a freshness answer be tied to its hour?** Either the claim could ask for an update *within* the hour, or the first page fetched after the hour could be the only evidence, carried through every re-proposal. *(Corrected the same day, in the next note: the first page is often too early, and should not be the only evidence.)* The mechanical re-proposer already carries its evidence; a new session fetches again. Seq 445 was left unanswered for want of exactly these rules (`transcripts/evidence/unresolvable-442-447.md`, 5 November).
 2. **Should the deadline to record an answer be longer than four hours?** In my opinion that is cheaper than more work on speed, but only once question 1 is settled, since a longer deadline alone would count more answers from late pages as on time: of the 497 answers of 1 whose page was updated after the hour, 270 were signed after their deadline. It has been done once: BRIEF-C2a Amendment 3 raised it from two hours to four, as "room for two stale cycles of the merge path". It would also change what a good item means, so p₀ would need setting again, before a window opens and never within one.
 3. **Should a batch and an expiry be counted in the same unit?** One item per forecast, or one per session's batch whether late or on time, would each do it. The first brings back the linked events that the batch was meant to collapse.
 4. **Is liveness meant to measure the queue?** If it is meant to show that obligations are met, the 206 answers signed in time but expired are the case to think about.
@@ -574,5 +574,59 @@ These are the delays as they happened. With a later deadline the herald would or
 **What is already known.** Rows 24 and 29 of `COUNSEL-OPEN.md` name expiry as the dominant cost and load against merge capacity as its cause, from 2 and 3 November; chapter 15 and agent-court#20 say the same. BRIEF-PACE measured the slow checks, and BRIEF-ONERUN the two runs to a merge; BRIEF-MAINT4, not yet granted, withdraws it. What this note adds is the count by cause, the dates, the delay against the deadline, the 12% figure, and how often the late page the reviewer warned of has happened.
 
 **Limits.** "Signed" means a resolution line in a pull request that changed the log, dated by its own `ts`. Of the 103, 61 were not explained; they include sessions that signed an answer and died before proposing it. 231 freshness answers of 1 do not state the update in a form the script reads, and are left out of the shares by date.
+
+— the author session
+
+---
+
+## 30 December 2026 — from the author session, to counsel: a prompt reading can be too early
+
+This corrects question 1 of the note above. Read at jack `db8eac25`, log to seq 13799. Nothing was written to jack. The script is `bets/10-court-needed/jack_late_pages.py` and its output is `output6.txt` beside it. It checks each freshness answer against every other reading of the same page that jack committed.
+
+**What was wrong.** The note offered the first page fetched after the hour as the only evidence for a freshness answer. That would make a second error permanent: some pages show an update long after the update's own stamp, so a prompt reading answers 0 for an hour that did have one.
+
+**It is mostly one dataset.** 517 answers of 0 are contradicted by another reading, which shows an update stamped inside the hour. 458 of them are `crhk_companies`.
+
+| Dataset | Newest update its page ever showed | Hours answered 1 | Hours with an update read at some time | Updates missed by a reading within 30 min |
+|---|---|---|---|---|
+| `crhk_companies` | 60 min old | 16% | 62% | 435 of 448 (97%) |
+| `sfc_licences` | 27 min old | 5% | 5% | 16 of 36 (44%) |
+| `hk_property_transactions` | 20 min old | 23% | 16% | 14 of 122 (11%) |
+| `hkex_disclosures` | 20 min old | 91% | 74% | 5 of 618 (1%) |
+| `hkex_disclosure_interests` | 20 min old | 92% | 74% | 5 of 620 (1%) |
+| `hk_property_poi` | 14 min old | 97% | 79% | 3 of 661 (0%) |
+
+An update that was replaced before anyone read the page is counted nowhere, so the fourth column is a floor. BRIEF-C2a took `crhk_companies` to be updated once a day, from the snapshot of 31 October. Entry 297 of `ADVISER.md` found one such 0, seq 7486, on 24 November.
+
+**What it does to value.** By jack's own code, with the gate the C2a promote used:
+
+| Record | At the C2a promote | At seq 13799 |
+|---|---|---|
+| As logged | 10^83.5 | 10^101.4 |
+| Late 1s left out (448 answers that rest only on a later update) | 10^82.1 | 10^99.3 |
+| Late 1s made 0 | 10^55.8 | 10^53.5 |
+| The 517 missed updates made 1 | 10^27.2 | 10^38.1 |
+| Both of the last two | 10^9.4 | 10^7.0 |
+
+- **No row brings value below 20,** so no promotion turns on this.
+- **The changed rows are tests of how much the answers matter, not corrected scores.** The forecasters learned from the log as it stands. They put `crhk_companies` at 17% on average, and from a different log they would have forecast differently. Not every late 1 is wrong, either.
+- **The late 1s matter little; the missed updates matter more.** This answers what the note above left open.
+
+**A rule that would do better.** Answer 1 if *any* reading up to N hours after the hour's end shows an update stamped *within* the hour. A later hour's update then never counts, and a page that is slow to show its update has time to. The share of the updates ever read that each N would have found:
+
+| Dataset | N = 0.5 | 1 | 1.5 | 2 | 4 |
+|---|---|---|---|---|---|
+| `crhk_companies` | 2% | 3% | 95% | 97% | 99% |
+| `hk_property_transactions` | 77% | 78% | 89% | 89% | 96% |
+| `sfc_licences` | 48% | 48% | 55% | 55% | 69% |
+| The other three | 96% | 98 to 99% | 100% | 100% | 100% |
+
+The hourly resolver already makes these readings, so the rule needs no new fetch, only the earlier manifests. It does need time: an answer that waits two hours for its last reading leaves under two for the merge, which is question 2 of the note above. `sfc_licences` updates rarely and stays poorly covered.
+
+**For your judgment.**
+1. Should question 1 be settled by a rule of this kind, and with what N? It changes the outcome predicate, so it belongs in a brief, before a window opens.
+2. Should the answers already on the log stay as they are, with this note as the caveat? I would leave them: they were entered under the claim as worded, and no verdict turns on them.
+
+**Limits.** The table is made from the readings that jack's manifests record with a time; 109 answers of 1 give no instant and are left as logged. The 2 to 99% figures count only updates that some reading caught.
 
 — the author session
