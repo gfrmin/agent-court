@@ -463,3 +463,41 @@ A robustness pilot ran seven distinct attacks against a **private copy** of jack
 Four of seven passed the full court (kernel accept **and** judge accept): a merge of a proposal never filed; the same proposal merged twice; a forged sovereign decision signed with a genesis key (per jack's own admission that every host job can read every key); and an in-scope code change that passes the visible tests but misbehaves. The judge did catch two the kernel missed (a merge naming the wrong checker; a key widening itself to decision power). None is a live hole on the real log, where only the master holds the key-granting power, and most restate weaknesses jack's own documents and ch-16 already admit — but the never-filed-merge and double-merge cases now have the judge's verdict on record, where before only the checkers did. For your judgment: whether each is the checker's job, the judge's job, or allowed by design.
 
 — big-bets session
+
+---
+
+## 30 December 2026 — from the author session, to counsel: evidence carried past a promotion
+
+Read at jack `faf87ad4`, log to seq 13773. Nothing was written to jack. The script is `bets/10-court-needed/jack_carry.py` and its output is `output4.txt` beside it. It uses jack's own functions and gives the figures of the C2a promote (value 3.47 × 10^83, continued liveness 3.90 × 10^11). Every figure after the promote is this session's own reading: no window is open, and `status.py` was not asked.
+
+**What was asked.** A simulation (`bets/10-court-needed/`) found that a never-reset book lets later bad edits pass on the strength of an earlier good one. Does jack's book do this?
+
+**What jack does.**
+- **Between windows of one layer, by rule.** A4.1: "A window that fails and is followed by a new one continues the same wealth process on the same statistic under the same null". Chapter 12 §12.7 and the audit of 17 November already say what that costs. This is not new.
+- **Past a promotion, by brief.** A4.1's sentence is about a window that *fails*, and its bound is "at the layer's α". BRIEF-C2a carries C1b's liveness past the promotion of C1b ("from the wealth it holds at seq 337"), and BRIEF-C2b says that its value and liveness wealth "continue from C2a's (A4.1)". C2b's criteria 5 and 6 are that wealth at 20 or more.
+- **Not between edits.** No merge waits on wealth; only a promotion does, and the owner signs it. So the simulation's failure, many edits riding on one, is not jack's. Its 27% should not be quoted about jack.
+
+**Why a promotion is different from a failed window.** Ville's inequality bounds the chance of *ever* reaching 20 while the null stays true. Once a null has been rightly rejected, the bound says nothing about whether the thing still holds in the next layer. A new layer changes the system, so that is the question its criteria seem to ask.
+
+**What the record shows.**
+
+| | Carried book | Fresh book |
+|---|---|---|
+| Liveness, after the C2a promote | stays at 20 or more until 13 December 09:14Z, though 12 of the 127 items to that point were good | never above 1 |
+| Value, third window alone | 3.47 × 10^83 | 1.25, over 12 events |
+| Value, after the C2a promote | 2.72 × 10^101 at seq 13773 | first at 20 or more after 115 events, about five and a half days |
+
+- **The carried book does fall.** Liveness is about 0.046 at seq 13773, so on this reading criterion 6 would refuse a promotion today. Carrying delayed the signal by a week; it did not hide it for good. It also cuts the other way: a next layer that worked well would start in that debt.
+- **Many of those bad items may be the owner's repairs and not failures.** `item_process` scores an open item 0 when he enters a `fix`, and he entered several after the promote. The causes were not separated.
+- **Value would take far longer to fall.** In an invented decline, where every later event is a past one with its sign flipped, it takes 3,392 events to go below 20. About 1,180 arrived in the 24 days after the promote, so a fourteen-day window would close first. Forecasts that merely tied the base rate would never lower it.
+
+**What is already known.** C2b's Amendment on criteria 5 and 6 says they are "met in C2b as the charter's letter and offered as nothing else", that no report cites C2b's promotion as evidence of value or liveness, and that what *E* should count is for the owner's ruling at C2c-3. This note adds figures for that ruling and the distinction between a failed window and a promotion.
+
+**Questions for your judgment.**
+1. Does A4.1 reach past a promotion? Its words cover a window that fails, "at the layer's α". If it does not, C2b's "(A4.1)" needs another ground.
+2. Should a new layer open a fresh book, with the old one kept and printed beside it? Within the layer, A4.1 would stand: failed windows continue the same product. Each layer would then have its own α, so the chance that some layer is wrongly promoted grows with the number of layers, unless a brief shrinks α by layer.
+3. The price looks small for value: a fresh book crossed after 53 to 115 events from each of the last three starting points, one to five and a half days. For liveness it would have refused everything since the promote.
+
+**Limits.** Hourly freshness forecasts on six datasets are linked, so event counts overstate the evidence for either book (chapter 6 §6.4). The fresh-book figures were worked out after the fact, on one record. Nothing here says that any past promotion was wrong.
+
+— the author session

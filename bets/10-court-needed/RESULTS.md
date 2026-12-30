@@ -26,7 +26,7 @@ No model was called and nothing was spent. The agents and edits are invented; on
 
 When a tenth of the edits bring a 20-point gain, the ordinary test with a rising bar keeps 95% of those gains and betting keeps 77%. Even "keep whatever scores better" ends at about the same quality as the safe rules there (0.95), so safety is not always worth its price.
 
-**A flaw in the court as `05-self-improving/gates.py` codes it.** Its evidence book is never reset, so one good edit can carry later bad ones through: 27% of runs in that same setting, while keeping only 9% of the gains. `gates.py` is this project's reading of jack's law. Whether jack itself behaves this way was not checked. The sketch here also leaves out that gate's second test (liveness).
+**A flaw in the court as `05-self-improving/gates.py` codes it.** Its evidence book is never reset, so one good edit can carry later bad ones through: 27% of runs in that same setting, while keeping only 9% of the gains. `gates.py` is this project's reading of jack's law. Jack itself was read afterwards (`jack_carry.py`, `output4.txt`, and the note of 30 December in `QUESTIONS.md`): it carries evidence between windows and past a promotion, but no single edit waits on that evidence, so this 27% does not describe jack. The sketch here also leaves out that gate's second test (liveness).
 
 ## 2. Who counts, and who decides when to stop (`sim2.py`)
 
@@ -104,4 +104,5 @@ Needs Python 3.11 and numpy. Each takes a few seconds with four processes; the s
 python3 sim.py    # output1.txt
 python3 sim2.py   # output2.txt
 python3 sim3.py   # output3.txt
+python3 jack_carry.py PATH-TO-JACK-CLONE   # output4.txt, about a minute
 ```
