@@ -3,13 +3,14 @@
     python3 jack_deadlines.py PATH-TO-JACK-CLONE      # needs `gh`, and about 650 of its 5,000 calls an hour; about 80 seconds; output5.txt is the log to seq 13799
 An expiry is jack's own (`judge/status.py`, `item_process`): no resolution on the log dated by the forecast's `resolves_by`.
 """
-import glob, json, re, statistics, subprocess, sys
+import json, re, statistics, subprocess, sys
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 sys.dont_write_bytecode = True
-sys.path.insert(0, sys.argv[1])
+sys.path[:0] = [sys.argv[1]]
 from judge import status as S
+from jack_pages import instant, rows, saved, sha
 FIXES, LAST = frozenset({5563, 10465}), 13799
 es = [e for e in map(json.loads, open(sys.argv[1] + '/log.jsonl')) if e['seq'] <= LAST]
 by = {e['seq']: e for e in es}
@@ -20,7 +21,11 @@ due = lambda f: f['body']['resolves_by']
 window = lambda f: (f['body'].get('args') or {}).get('window_utc') if (f['body'].get('args') or {}).get('stream') == 'freshness' else None
 
 stamp = re.compile(r'\((\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d)(?:\.\d+)?(?:Z|\+00:00)\)')          # the page's last-updated instant, as an evidence string gives it
-page_of = lambda evidence: (re.search(r'sha256:([0-9a-f]{64})', evidence) or [None, evidence])[1]
+pages = saved(sys.argv[1])
+page_of = lambda evidence: sha(evidence) or evidence
+def updated(evidence):
+    """The last update on the page an answer cites: the saved page's own, or the session's words where the page is not saved."""
+    m = stamp.search(evidence); return pages.get(sha(evidence)) or (m and instant(m[1]))
 
 def api(path, jq):
     for _ in range(3):
@@ -99,7 +104,7 @@ changed = [q for q, c in runs.items() if len({x[3] for x in c}) > 1]
 flips = Counter((runs[q][0][3], logged[q]['body']['outcome']) for q in changed if q in logged)
 print(f"  the outcome changed between pull requests for {len(changed)}; first signed and then logged: {dict(flips)}; first signed 0, logged 1: {sorted(q for q in changed if q in logged and (runs[q][0][3], logged[q]['body']['outcome']) == (0, 1))}")
 nine = [q for q in changed if q in logged and (runs[q][0][3], logged[q]['body']['outcome']) == (0, 1)]
-print(f"    of those {len(nine)}, the first page read had last been updated before the hour began for {sum(stamp.search(runs[q][0][4])[1] + 'Z' < window(by[q])[0] for q in nine)}")
+print(f"    of those {len(nine)}, the first page read had last been updated before the hour began for {sum(updated(runs[q][0][4]) < instant(window(by[q])[0]) for q in nine)}")
 gaps = [(minutes(a['ts'], b['ts']) / 60, a['ts'], b['ts']) for a, b in zip(es, es[1:]) if a['ts'] > '2026-12-02T12' and minutes(a['ts'], b['ts']) > 360]
 print('  gaps of over 6 hours in the log since 2 December, and freshness deadlines missed in or within 4 hours after each:')
 for h, a, b in gaps: print(f"    {a} to {b}, {h:.1f} h: {sum(bool(window(f)) and window(f)[1] <= due(f) and a < due(f) and minutes(b, due(f)) <= 240 for f in (by[q] for q in expired))}")
@@ -111,28 +116,19 @@ for a, b in holds:
     print(f"    {a} to {b}: {len(n)}, {dict(Counter(map(cause, n)))}")
 
 print('FRESHNESS ANSWERS OF 1: HOW LONG AFTER THE END OF ITS HOUR WAS THE PAGE LAST UPDATED?')
-ones = [(f, logged[f['seq']], stamp.search(str(logged[f['seq']]['body']['evidence']))) for f in forecasts if window(f) and f['seq'] in logged and logged[f['seq']]['body']['outcome'] == 1]
+ones = [(f, logged[f['seq']], updated(str(logged[f['seq']]['body']['evidence']))) for f in forecasts if window(f) and f['seq'] in logged and logged[f['seq']]['body']['outcome'] == 1]
 def updates(name, keep):
-    d = [minutes(window(f)[1], m[1] + 'Z') for f, e, m in ones if m and keep(f, e)]
-    print(f"  {name}: {len(d)} with a readable instant; updated after the hour ended {sum(x >= 0 for x in d)} ({100 * sum(x >= 0 for x in d) / len(d):.0f}%), more than an hour after {sum(x > 60 for x in d)} ({100 * sum(x > 60 for x in d) / len(d):.0f}%)")
+    d = [(u - instant(window(f)[1])) / 60 for f, e, u in ones if u and keep(f, e)]
+    print(f"  {name}: {len(d)} with a known update; updated after the hour ended {sum(x >= 0 for x in d)} ({100 * sum(x >= 0 for x in d) / len(d):.0f}%), more than an hour after {sum(x > 60 for x in d)} ({100 * sum(x > 60 for x in d) / len(d):.0f}%)")
 updates('to the C2a promote', lambda f, e: e['ts'] <= PROMOTE)
 updates('since', lambda f, e: e['ts'] > PROMOTE)
-print(f"  no readable instant in the evidence: {sum(m is None for _, _, m in ones)}")
-after = [(f, e) for f, e, m in ones if m and m[1] + 'Z' >= window(f)[1]]
+print(f"  the update not known: {sum(not u for _, _, u in ones)}")
+after = [(f, e) for f, e, u in ones if u and u >= instant(window(f)[1])]
 print(f"  of the {len(after)} updated after the hour, signed after their deadline: {sum(e['ts'] > due(f) for f, e in after)}")
 
-def manifest(path):
-    """The rows a resolver session wrote for the pages it fetched: forecast, sha256, fetched_at, last_updated_utc."""
-    try: d = json.load(open(path))
-    except ValueError: return []
-    rows = d if isinstance(d, list) else next((v for v in d.values() if isinstance(v, list)), [])
-    return [r for r in rows if isinstance(r, dict) and {'forecast', 'sha256', 'fetched_at', 'last_updated_utc'} <= r.keys()]
-def instant(s):
-    try: return datetime.fromisoformat(re.sub(r'\.\d+', '', str(s)).replace('Z', '+00:00')).timestamp()
-    except ValueError: return None
-rows = {(r['forecast'], r['sha256']): (instant(r['fetched_at']), instant(r['last_updated_utc'])) for path in sorted(glob.glob(sys.argv[1] + '/transcripts/evidence/renavon-freshness*resolve*.json')) for r in manifest(path)}
-read = [(f, e, *((t - instant(window(f)[1])) / 60 for t in rows[k])) for f, e, _ in ones for k in [(f['seq'], page_of(str(e['body']['evidence'])))] if None not in rows.get(k, (None,))]
-print(f"  THE SAME, BY WHEN THE PAGE WAS FETCHED, for the {len(read)} whose session recorded it")
+read_at = {(q, h): (read - instant(window(by[q])[1])) / 60 for _, q, h, read, _ in rows(sys.argv[1]) if h in pages and by.get(q) and window(by[q])}
+read = [(f, e, read_at[k], (pages[k[1]] - instant(window(f)[1])) / 60) for f, e, _ in ones for k in [(f['seq'], sha(str(e['body']['evidence'])))] if k in read_at]
+print(f"  THE SAME, BY WHEN THE PAGE WAS FETCHED, for the {len(read)} whose page is saved and whose session recorded the time")
 for name, lo, hi in (('within 1 h of the end of the hour', 0, 60), ('1 to 4 h', 60, 240), ('later than 4 h', 240, 1e9)):
     d = [u for _, _, got, u in read if lo <= got < hi]
     print(f"    {name}: {len(d)}; updated after the hour ended {sum(u >= 0 for u in d)} ({100 * sum(u >= 0 for u in d) / len(d):.0f}%), more than an hour after {sum(u > 60 for u in d)} ({100 * sum(u > 60 for u in d) / len(d):.0f}%)")
