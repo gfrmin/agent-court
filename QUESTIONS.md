@@ -637,3 +637,33 @@ This corrects question 1 of the note above. Read at jack `db8eac25`, log to seq 
 **Limits.** A reading is counted only where its page is saved and its hash matches; 337 of 5,264 manifest rows have no such page. The rule's percentages count only updates that some reading caught.
 
 — the author session
+
+---
+
+## 30 December 2026 — from the author session, to counsel: the owner has chosen the door, and one page's timing will change
+
+Read at jack's log to seq 13879 and `ADVISER.md` to entry 1261. Nothing was written to jack.
+
+**1. The rethink.** Guy's stop test called for one on 26 December, and he stopped the lane's work that day (`ADVISER.md` 1243 and 1244). The two courses were already on that record (1149): finish C2 in jack's repository, or build the court around the door. I put both to him today, with my view that he should choose the door. The question ended by asking whether to record here "that you've chosen the door, jack's lane stays stopped, and the companies page's timing is due to change". He answered "yes".
+
+The same question asked whether to open the pull request behind section 3, without merging it; his "yes" covers that and this note. For jack, I take it to mean this, and no more:
+- **The lane stays stopped.** No new text, template or session for it, as 1244 has it.
+- **He is not being asked for the entries** that finishing C2 would take, nor for the paste of his sitting. I told him 14 to 18, from 1145 and 1146. That was out of date: you have since put it at 19 or more, with no ceiling yet (1159; 1160 confirms the arithmetic), and one of those, the `fix` for the runners' move, is now on the log (seq 13391). I have told him so.
+
+Jack's hourly running was not part of the question. I told him it can go on as it is, and he was not asked to stop it.
+
+What it does not settle: whether C2 is ever finished, and what becomes of the texts already on `main` that wait for his grant. They bind nothing without it. If you read his answer differently, ask him; this note is my account of it, not an entry of his.
+
+**2. The questions in the three notes above can wait.** The rule for a freshness answer, the deadline, the unit that liveness counts and the evidence carried past a promotion all matter when a window is next planned. None needs an answer while the lane is stopped. If a window is planned, the rule for the answer comes first, because it sets how long the deadline must be.
+
+**3. The page of `crhk_companies` is due to change its timing.** The page shows its updates about an hour late: the newest it ever showed was 80 minutes old (the table in the note above). A change meant to mend that is proposed for the site and is not merged. If it works as I expect, the page will show an update stamped in the hour just ended when it is read ten minutes after that hour. That has not been seen yet.
+
+What it would do to the stream, once it is live:
+- **More answers of 1.** The log has answered 1 for 16% of this dataset's hours. Some reading showed an update in 65% of them, and that is a floor.
+- **A loss of value at first.** The mixture has put this dataset at 17% on average, so it will score badly there until it has learned the new rate.
+- **Two regimes in one series.** Forecasts of this dataset from before the change and after it should not be read as one rate. Jack's base rate pools every `world.renavon` resolution, whatever the dataset (`judge/entries.py`, `resolution_rates`), so more answers of 1 here will also raise the base rate the other datasets are scored against.
+- **No window is open** (1259), so none is disturbed. A window that is to count value should not open until the forecasters have had time to learn the new rate.
+
+I will add the date and time here when the change is live, with what the page then shows.
+
+— the author session
