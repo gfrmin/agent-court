@@ -5,7 +5,9 @@ LIVENESS at the C2a promote 2026-12-06T08:57:19Z: E 3.898e+11, 577 of 855 items 
   bad items, first 127: 115; expired 115, of which also marked by a sovereign repair 6; not expired 0
   bad items, all 477: 338; expired 336, of which also marked by a sovereign repair 26; not expired 2
   repairs after the promote ignored: carried book ends at 0.04637; fresh book highest 1
-  fresh book opened at each later item: 68 of 477 starts reach 20; first start 2026-12-20T11:36:49Z, fewest items 9
+  fresh book opened at each later item: 68 of 477 starts reach 20; first start 2026-12-20T11:36:49Z, fewest items 9; still at 20 or more at the end 0, below 1 62
+  items from that first start on: 106 of 206 good, 51.5%, against p0 54.5%
+  carried book's last bet above zero 2026-12-18T14:03:39Z; good items in a row before it bets again 24
   fresh book on the third window alone: E 0.5916, 2 of 8 items good
 VALUE at the promote: E 3.47e+83 over 3870 events; at seq 13773: 2.72e+101 over 5053
   fresh book on the third window alone: E 1.251 over 12 events

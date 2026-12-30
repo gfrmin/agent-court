@@ -44,8 +44,13 @@ starts = []
 for j in range(len(after)):
     r = S.score_items(dict(seq=i['seq'], ts=i['ts'], Y=i['Y']) for i in after[j:])
     c = next((n + 1 for n, i in enumerate(r['items']) if i['E'] >= 20), None)
-    if c: starts.append((after[j]['ts'], c))
-print(f"  fresh book opened at each later item: {len(starts)} of {len(after)} starts reach 20; first start {starts[0][0]}, fewest items {min(c for _, c in starts)}")
+    if c: starts.append((after[j]['ts'], c, float(r['E'])))
+print(f"  fresh book opened at each later item: {len(starts)} of {len(after)} starts reach 20; first start {starts[0][0]}, fewest items {min(c for _, c, _ in starts)}; still at 20 or more at the end {sum(e >= 20 for *_, e in starts)}, below 1 {sum(e < 1 for *_, e in starts)}")
+late = [i for i in after if i['ts'] >= starts[0][0]]
+print(f"  items from that first start on: {sum(i['Y'] for i in late)} of {len(late)} good, {sum(i['Y'] for i in late) / len(late):.1%}, against p0 {float(S.P0):.1%}")
+last = max(n for n, i in enumerate(h['items']) if i['stake'] > 0)
+g, n = sum(i['Y'] for i in h['items']), len(h['items'])
+print(f"  carried book's last bet above zero {h['items'][last]['ts']}; good items in a row before it bets again {next(k for k in range(10 ** 4) if S.Fraction(g + k + 1, n + k + 2) > S.P0)}")
 w = live(PROMOTE, 10555); print(f"  fresh book on the third window alone: E {float(w['E']):.4g}, {good(w)}")
 rp, rh = (V.value(es, as_of=t, attack_green=GATE) for t in (PROMOTE, HEAD))
 print(f"VALUE at the promote: E {rp['E_value']:.3g} over {rp['events']} events; at seq 13773: {rh['E_value']:.3g} over {rh['events']}")

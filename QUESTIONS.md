@@ -489,7 +489,7 @@ Read at jack `faf87ad4`, log to seq 13773. Nothing was written to jack. The scri
 | Value, after the C2a promote | 2.72 × 10^101 at seq 13773 | first at 20 or more after 115 events, about six days |
 
 - **The carried book does fall, about a week late.** Liveness is about 0.046 at seq 13773, so on this reading criterion 6 would refuse a promotion today.
-- **It is now late in the other direction.** From 20 December, books opened at 68 of the 477 later items reach 20, some within 9 items. Those starts are picked with hindsight, so they are not a test, but they show a recent run of good items that the carried book does not yet reflect. A next layer that worked well would start in that debt.
+- **It has stopped betting.** Its stake has been 0 since 18 December, because its overall rate of good items (716 of 1,332) is under p₀, so it stays at 0.046 until about 24 good items in a row. Books opened at 68 later items, from 20 December, did reach 20 on short bursts, but all are below 20 again, and items since then are 51% good, still under p₀. So this is no recovery. A next layer that did work well would start in that debt.
 - **The bad items are missed deadlines, not the owner's repairs.** Of the first 127, 115 were bad and all 115 were expiries; 6 of those were also marked by a `fix`. Of all 477, 338 were bad: 336 expiries, and 2 that were on time and scored 0 because of a `fix`. Ignoring his repairs changes neither book's reading.
 - **Value would take far longer to fall.** In an invented decline, where every later event is a past one with its sign flipped, it takes 3,392 events to go below 20. About 1,180 arrived in the 24 days after the promote, so a fourteen-day window would close first. Forecasts that merely tied the base rate would never lower it.
 
@@ -498,7 +498,7 @@ Read at jack `faf87ad4`, log to seq 13773. Nothing was written to jack. The scri
 **Questions for your judgment.**
 1. Does A4.1 reach past a promotion? The two readings are above. If it does not, C2b's "(A4.1)" needs another ground.
 2. Should a new layer open a fresh book, with the old one kept and printed beside it? Within the layer, A4.1 would stand: failed windows continue the same product. Each layer would then have its own α, so the chance that some layer is wrongly promoted grows with the number of layers, unless a brief shrinks α by layer.
-3. The price looks small for value: a fresh book crossed after 53 to 115 events from each of the last three starting points, ten hours to six days. For liveness it depends on the opening. A book opened at the C2a promote would have refused everything since; one opened after 20 December might already have passed.
+3. The price looks small for value: a fresh book crossed after 53 to 115 events from each of the last three starting points, ten hours to six days. For liveness it depends on the opening. A book opened at the C2a promote would have refused everything since; one opened after 20 December might have crossed 20 on a short burst.
 
 **Limits.** Hourly freshness forecasts on six datasets are linked, so event counts overstate the evidence for either book (chapter 6 §6.4). The fresh-book figures were worked out after the fact, on one record. Nothing here says that any past promotion was wrong.
 
