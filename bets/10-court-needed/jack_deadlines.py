@@ -3,7 +3,7 @@
     python3 jack_deadlines.py PATH-TO-JACK-CLONE      # needs `gh`; about 80 seconds; output5.txt is the log to seq 13799
 An expiry is jack's own (`judge/status.py`, `item_process`): no resolution on the log dated by the forecast's `resolves_by`.
 """
-import json, statistics, subprocess, sys
+import json, re, statistics, subprocess, sys
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
@@ -26,10 +26,10 @@ def api(path, jq):
     sys.exit(f'gh failed on {path}: {r.stderr.strip()}')
 
 def answers(pr):
-    """(forecast, signed at, pull request opened at) for each resolution line the pull request adds to the log."""
+    """(forecast, signed at, opened at, closed or merged at, outcome) for each resolution line the pull request adds to the log."""
     patch = api(f"pulls/{pr['number']}/files?per_page=100", '.[] | select(.filename == "log.jsonl") | .patch // empty')
     lines = [json.loads(l[1:]) for l in patch.splitlines() if l.startswith('+{')]
-    return [(e['body']['forecast'], e['ts'], pr['created_at']) for e in lines if e['type'] == 'resolution']
+    return [(e['body']['forecast'], e['ts'], pr['created_at'], pr['closed_at'] or '9999', e['body']['outcome']) for e in lines if e['type'] == 'resolution']
 
 items = S.item_process(es, S.c1b_window(es)[0], HEAD, FIXES)['items']
 expired = {i['forecasts'][0]: i['ts'] for i in items if i['kind'] == 'expiry'}
@@ -63,28 +63,59 @@ for name, a, b in (('20 November to 2 December', '2026-11-20', '2026-12-03'), ('
 
 pulls, page = [], 1
 while not pulls or pulls[-1]['created_at'] > '2026-12-05':
-    pulls += map(json.loads, api(f'pulls?state=all&sort=created&direction=desc&per_page=100&page={page}', '.[] | {number, created_at, head: .head.ref} | @json').splitlines()); page += 1
+    pulls += map(json.loads, api(f'pulls?state=all&sort=created&direction=desc&per_page=100&page={page}', '.[] | {number, created_at, closed_at, merged_at, head: .head.ref} | @json').splitlines()); page += 1
+print('MERGES: MEDIAN MINUTES FROM OPENING A PULL REQUEST TO MERGING IT')
+for name, a, b in (('C2a promote to 18 December', PROMOTE, MID), ('19 December to seq 13799', MID, HEAD)):
+    m = [minutes(p['created_at'], p['merged_at']) for p in pulls if p['merged_at'] and a < p['merged_at'] <= b]
+    print(f"  {name}: {statistics.median(m):.0f}, over {len(m)} merges")
 pulls = [p for p in pulls if '2026-12-05' < p['created_at'] <= HEAD and not p['head'].startswith(('ops-stream', 'counsel', 'review'))]
 with ThreadPoolExecutor(8) as pool:
     carried = defaultdict(list)
-    for q, signed, opened in (x for xs in pool.map(answers, pulls) for x in xs): carried[q].append((signed, opened))
+    for q, *answer in (x for xs in pool.map(answers, pulls) for x in xs): carried[q].append(tuple(answer))
 
 def cause(f):
     c = carried[f['seq']]
     if not window(f): return 'not freshness'
     if due(f) < window(f)[1]: return 'deadline before the end of its own hour'
-    if any(opened <= due(f) for _, opened in c): return 'signed, and its pull request open, by the deadline'
-    if any(signed <= due(f) for signed, _ in c): return 'signed by the deadline, pull request opened after it'
-    return 'nothing signed by the deadline'
+    if any(opened <= due(f) < closed for _, opened, closed, _ in c): return 'signed, and in a pull request still open at the deadline'
+    if any(opened <= due(f) for _, opened, _, _ in c): return 'signed and proposed, every such pull request closed unmerged by the deadline'
+    if any(signed <= due(f) for signed, *_ in c): return 'signed by the deadline, pull request opened after it'
+    return 'no pull request carries an answer signed by the deadline'
 late = [by[q] for q, ts in expired.items() if ts > PROMOTE]
 print(f'THE {len(late)} EXPIRIES SINCE THE PROMOTE, FROM {len(pulls)} PULL REQUESTS')
 for c, n in Counter(map(cause, late)).most_common():
     print(f"  {n:3} {c} ({sum(cause(f) == c and due(f) < MID for f in late)} to 18 December, {sum(cause(f) == c and due(f) >= MID for f in late)} from 19 December)")
-queued = [f for f in late if cause(f).startswith('signed, and')]
-print(f"  the first kind: first pull request open a median {statistics.median(minutes(min(o for _, o in carried[f['seq']]), due(f)) for f in queued):.0f} minutes before the deadline; the answer went into a median of {statistics.median(len(carried[f['seq']]) for f in queued):.0f} pull requests")
+proposed = [f for f in late if cause(f).startswith(('signed, and', 'signed and'))]
+runs = {f['seq']: sorted(carried[f['seq']]) for f in proposed}
+print(f"  the first two kinds, {len(proposed)}: first pull request opened a median {statistics.median(minutes(runs[f['seq']][0][1], due(f)) for f in proposed):.0f} minutes before the deadline, and closed by it for {sum(runs[f['seq']][0][2] <= due(f) for f in proposed)}")
+print(f"  each answer was signed again in a median of {statistics.median(map(len, runs.values())):.0f} pull requests")
+logged = {}
+for e in es:
+    if e['type'] == 'resolution': logged.setdefault(e['body']['forecast'], e)
+changed = [q for q, c in runs.items() if len({x[3] for x in c}) > 1]
+flips = Counter((runs[q][0][3], logged[q]['body']['outcome']) for q in changed if q in logged)
+print(f"  the outcome changed between pull requests for {len(changed)}; first signed and then logged: {dict(flips)}; first signed 0, logged 1: {sorted(q for q in changed if q in logged and (runs[q][0][3], logged[q]['body']['outcome']) == (0, 1))}")
 gaps = [(minutes(a['ts'], b['ts']) / 60, a['ts'], b['ts']) for a, b in zip(es, es[1:]) if a['ts'] > '2026-12-02T12' and minutes(a['ts'], b['ts']) > 360]
 print('  gaps of over 6 hours in the log since 2 December, and freshness deadlines missed in or within 4 hours after each:')
 for h, a, b in gaps: print(f"    {a} to {b}, {h:.1f} h: {sum(bool(window(f)) and window(f)[1] <= due(f) and a < due(f) and minutes(b, due(f)) <= 240 for f in (by[q] for q in expired))}")
+
+holds = [('2026-12-07T13:44:00Z', by[10690]['ts']), ('2026-12-14T14:58:00Z', by[11364]['ts'])]
+print("  the owner's two holds of the diary (seqs 10679 and 10690, 11326 and 11364), the same count over all expiries since the promote:")
+for a, b in holds:
+    n = [f for f in late if a < due(f) and minutes(b, due(f)) <= 240]
+    print(f"    {a} to {b}: {len(n)}, {dict(Counter(map(cause, n)))}")
+
+print('FRESHNESS ANSWERS OF 1: HOW LONG AFTER THE END OF ITS HOUR WAS THE PAGE LAST UPDATED?')
+stamp = re.compile(r'\((\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d)(?:\.\d+)?(?:Z|\+00:00)\)')
+ones = [(f, logged[f['seq']], stamp.search(str(logged[f['seq']]['body']['evidence']))) for f in forecasts if window(f) and f['seq'] in logged and logged[f['seq']]['body']['outcome'] == 1]
+def updates(name, keep):
+    d = [minutes(window(f)[1], m[1] + 'Z') for f, e, m in ones if m and keep(f, e)]
+    print(f"  {name}: {len(d)} with a readable instant; updated after the hour ended {sum(x >= 0 for x in d)} ({100 * sum(x >= 0 for x in d) / len(d):.0f}%), more than an hour after {sum(x > 60 for x in d)} ({100 * sum(x > 60 for x in d) / len(d):.0f}%)")
+wait = lambda f, e: minutes(window(f)[1], e['ts']) / 60
+updates('to the C2a promote', lambda f, e: e['ts'] <= PROMOTE)
+updates('since', lambda f, e: e['ts'] > PROMOTE)
+for name, lo, hi in (('signed within 1 h of the end of the hour', 0, 1), ('1 to 4 h', 1, 4), ('later than 4 h', 4, 1e9)): updates('  whole log, ' + name, lambda f, e: lo <= wait(f, e) < hi)
+print(f"  no readable instant in the evidence: {sum(m is None for _, _, m in ones)}")
 
 print('CHECKS: MEDIAN MINUTES OF A GREEN `tests` RUN, BY DAY (up to 100 runs a day)')
 days = [f'2026-12-{d:02}' for d in range(1, 31)]

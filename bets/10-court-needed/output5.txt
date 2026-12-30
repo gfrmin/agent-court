@@ -12,18 +12,34 @@ FRESHNESS: MINUTES FROM THE END OF THE HOUR TO THE RESOLUTION ON THE LOG (never 
   3 and 4 December: 168, median 49; later than 4 h 29%, 6 h 22%, 8 h 21%, 12 h 11%
   5 to 18 December: 475, median 227; later than 4 h 48%, 6 h 30%, 8 h 17%, 12 h 4%
   19 December on: 780, median 160; later than 4 h 11%, 6 h 6%, 8 h 3%, 12 h 2%
+MERGES: MEDIAN MINUTES FROM OPENING A PULL REQUEST TO MERGING IT
+  C2a promote to 18 December: 81, over 115 merges
+  19 December to seq 13799: 57, over 198 merges
 THE 342 EXPIRIES SINCE THE PROMOTE, FROM 600 PULL REQUESTS
-  187 signed, and its pull request open, by the deadline (155 to 18 December, 32 from 19 December)
-  103 nothing signed by the deadline (49 to 18 December, 54 from 19 December)
+  103 no pull request carries an answer signed by the deadline (49 to 18 December, 54 from 19 December)
+   97 signed and proposed, every such pull request closed unmerged by the deadline (89 to 18 December, 8 from 19 December)
+   90 signed, and in a pull request still open at the deadline (66 to 18 December, 24 from 19 December)
    19 signed by the deadline, pull request opened after it (19 to 18 December, 0 from 19 December)
    18 deadline before the end of its own hour (0 to 18 December, 18 from 19 December)
    15 not freshness (15 to 18 December, 0 from 19 December)
-  the first kind: first pull request open a median 159 minutes before the deadline; the answer went into a median of 5 pull requests
+  the first two kinds, 187: first pull request opened a median 159 minutes before the deadline, and closed by it for 169
+  each answer was signed again in a median of 5 pull requests
+  the outcome changed between pull requests for 41; first signed and then logged: {(0, 0): 29, (0, 1): 9, (1, 1): 2, (1, 0): 1}; first signed 0, logged 1: [10706, 10903, 10905, 10929, 10931, 11500, 11502, 11530, 11532]
   gaps of over 6 hours in the log since 2 December, and freshness deadlines missed in or within 4 hours after each:
     2026-12-02T22:03:28Z to 2026-12-03T09:12:39Z, 11.2 h: 18
     2026-12-04T20:01:46Z to 2026-12-05T10:50:19Z, 14.8 h: 18
     2026-12-06T13:02:02Z to 2026-12-06T21:13:29Z, 8.2 h: 0
     2026-12-09T08:15:31Z to 2026-12-11T18:23:15Z, 58.1 h: 12
     2026-12-19T16:12:04Z to 2026-12-20T11:36:49Z, 19.4 h: 18
+  the owner's two holds of the diary (seqs 10679 and 10690, 11326 and 11364), the same count over all expiries since the promote:
+    2026-12-07T13:44:00Z to 2026-12-07T20:06:28Z: 6, {'no pull request carries an answer signed by the deadline': 6}
+    2026-12-14T14:58:00Z to 2026-12-14T20:11:54Z: 23, {'signed and proposed, every such pull request closed unmerged by the deadline': 6, 'no pull request carries an answer signed by the deadline': 6, 'not freshness': 11}
+FRESHNESS ANSWERS OF 1: HOW LONG AFTER THE END OF ITS HOUR WAS THE PAGE LAST UPDATED?
+  to the C2a promote: 1983 with a readable instant; updated after the hour ended 284 (14%), more than an hour after 210 (11%)
+  since: 642 with a readable instant; updated after the hour ended 213 (33%), more than an hour after 138 (21%)
+    whole log, signed within 1 h of the end of the hour: 1626 with a readable instant; updated after the hour ended 0 (0%), more than an hour after 0 (0%)
+    whole log, 1 to 4 h: 686 with a readable instant; updated after the hour ended 232 (34%), more than an hour after 111 (16%)
+    whole log, later than 4 h: 313 with a readable instant; updated after the hour ended 265 (85%), more than an hour after 237 (76%)
+  no readable instant in the evidence: 231
 CHECKS: MEDIAN MINUTES OF A GREEN `tests` RUN, BY DAY (up to 100 runs a day)
   12-01:11 12-02:10 12-03:10 12-04:10 12-05:36 12-06:35 12-07:36 12-08:37 12-09:37 12-11:37 12-12:37 12-13:37 12-14:39 12-15:38 12-16:39 12-17:40 12-18:39 12-19:32 12-20:35 12-21:27 12-22:23 12-23:25 12-24:24 12-25:25 12-26:25 12-27:28 12-28:26 12-29:28 12-30:29

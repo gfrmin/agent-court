@@ -510,7 +510,7 @@ Read at jack `faf87ad4`, log to seq 13773. Nothing was written to jack. The scri
 
 Read at jack `db8eac25`, log to seq 13799, with jack's public pull requests and check runs. Nothing was written to jack. The script is `bets/10-court-needed/jack_deadlines.py` and its output is `output5.txt` beside it. This follows the note above, which found that nearly every bad liveness item since the C2a promote was an expiry.
 
-**The short answer.** Most of the late answers were already signed and waiting to merge. A merge takes about an hour, one at a time, and the deadline is four hours after the hour ends. This is for the rethink. It asks for no build, and the lane's stop of 26 December stands.
+**The short answer.** Up to 18 December most late answers had been signed in time and were lost in the merge queue: 174 of 238 expiries. A merge then took a median of 81 minutes from its pull request's opening. Since 19 December a merge takes 57 minutes, and that is 32 of 104; for 54 no answer was signed in time, and 18 had an impossible deadline. Lateness also changes some answers, a risk the reviewer named on 31 October. This is for the rethink. It asks for no build, and the lane's stop of 26 December stands.
 
 | Forecasts due | Expired |
 |---|---|
@@ -520,24 +520,25 @@ Read at jack `db8eac25`, log to seq 13799, with jack's public pull requests and 
 
 **The 342 expiries since the promote.**
 
-| What had happened by the deadline | Expiries |
-|---|---|
-| The answer was signed and its pull request was open | 187 |
-| The answer was signed, and its pull request opened after the deadline | 19 |
-| No pull request ever carried an answer signed in time | 103 |
-| The deadline fell before the end of the forecast's own hour (seqs 13729 to 13746, your entries 1257 to 1261) | 18 |
-| Not a freshness forecast | 15 |
+| At the deadline | To 18 December | From 19 December |
+|---|---|---|
+| Signed, and in a pull request still open | 66 | 24 |
+| Signed and proposed, but every such pull request already closed unmerged | 89 | 8 |
+| Signed, its first pull request opened after the deadline | 19 | 0 |
+| No pull request ever carried an answer signed in time | 49 | 54 |
+| The deadline fell before the end of the forecast's own hour (seqs 13729 to 13746, `ADVISER.md` 1257 to 1261) | 0 | 18 |
+| Not a freshness forecast | 15 | 0 |
 
-For the 187, the first pull request had been open for a median of 159 minutes at the deadline, and the same answer went into a median of 5 pull requests, because each merge makes the others stale.
+For the 187 of the first two rows, the first pull request was opened a median of 159 minutes before the deadline, and for 169 it had been closed by then. Each was signed again in a median of 5 pull requests.
 
-**It began before the checks slowed.** Three things followed one another:
+**It began before the checks slowed.**
 1. **3 December.** GitHub's new default stopped every `judge` run from 00:25Z to 08:27Z (`ADVISER.md` 402 to 407). Then came the holds for the opening, and re-proposals that went stale in a chain (408, 462). A green `tests` run still took 10 minutes. 43 forecasts expired on 3 and 4 December.
 2. **5 December.** The median green `tests` run went from 10 minutes to 36, the day C2a-3 opened, and stayed between 35 and 40 until 18 December. BRIEF-PACE has the causes.
 3. **After the PACE push of 18 December,** it fell to between 23 and 29 minutes from 21 December. It has not returned to 10.
 
-Two outages since the promote account for only 30 of the 342: 9 to 11 December (the model list, your post-mortem) and 19 to 20 December.
+Two outages, 9 to 11 December and 19 to 20 December, cover 30 of the expiries, counting deadlines inside the gap in the log or within four hours after it. All 30 are among the 103 with no answer signed in time. So are 12 more in or just after the owner's holds of the diary on 7 and 14 December.
 
-**The deadline is short for this queue.** Time from the end of the hour to the resolution on the log, freshness only:
+**The delay against the deadline.** Time from the end of the hour to the resolution on the log, freshness only; a forecast never answered counts as late.
 
 | Hour ended | Median | Later than 4 h | 6 h | 8 h |
 |---|---|---|---|---|
@@ -547,18 +548,29 @@ Two outages since the promote account for only 30 of the 342: 9 to 11 December (
 
 These are the delays as they happened. With a later deadline the herald would order its queue differently, so they do not say exactly how many would have expired.
 
-**What the item rule does with this.** BRIEF-C1b makes the eligible resolutions of one merge a single item ("the batch is the collapse"), and each expired forecast an item of its own. That is deliberate. But since 19 December a good item has held 6.1 forecasts on average, so six answers in time make about one good item and six late ones make six bad. At that ratio the good share passes p₀ = 6/11 only while fewer than about 12% of forecasts expire. A liveness reading is therefore mostly a reading of the queue.
+**A late page can change the answer.** The claim asks whether the page, fetched after the hour, shows an update "at or after" the hour's *start*. It sets no upper bound, and the page prints only its latest update. So a page read late can show a later hour's update, and the answer is 1. The reviewer said this at the start: "the supplied claim has no upper bound on the displayed instant, so a later update could satisfy that literal threshold without identifying which hourly run delivered the rows", and advised fetching "as soon after the window as practical" (`transcripts/REVIEWER-FRESHNESS-20261031.md`). This is how often it has happened:
+
+| Freshness answers of 1, by when they were signed | With a readable instant | Updated after the hour had ended | More than an hour after |
+|---|---|---|---|
+| Within 1 h of the hour's end | 1,626 | 0 | 0 |
+| 1 to 4 h | 686 | 232 (34%) | 111 (16%) |
+| Later than 4 h | 313 | 265 (85%) | 237 (76%) |
+
+- By date, the last column is 11% of the 1s up to the C2a promote and 21% since.
+- Of the 187 above, the outcome differed between pull requests for 41, and nine that were first signed 0 are on the log as 1. Seq 10903 is one: its hour ended at 23:00Z on 11 December, it was signed 0 at 23:16Z, and the log has 1, on an update of 02:30Z.
+- Each such 1 is right as BRIEF-C2a words the outcome. It does not show what the claim adds in brackets, that the run of that hour delivered. It does not show the opposite either.
+- These answers feed the value ledger and the base rate. I have not worked out which way that moves value.
+
+**What the item rule does with an expiry.** BRIEF-C1b makes the eligible resolutions of one merge a single item ("the batch is the collapse"), and each expired forecast an item of its own. That is deliberate. But since 19 December a good item has held 6.1 forecasts on average, so six answers in time make about one good item and six late ones make six bad. At that ratio the good share passes p₀ = 6/11 only while fewer than about 12% of forecasts expire. So a liveness reading is very sensitive to expiry, whatever its cause.
 
 **Questions for the rethink.**
-1. **Should the deadline to record an answer be longer than four hours?** In my opinion that is cheaper than more work on speed. Three cautions:
-   - The page should still be fetched soon after the hour. The claim says only "fetched after" the hour's end, so a page fetched late can show a later hour's update and turn a true 0 into a 1.
-   - It changes what a good item means, so p₀ would need setting again.
-   - It should be fixed before a window opens, never within one.
-2. **Should a batch and an expiry be counted in the same unit?** One item per forecast, or one per session's batch whether late or on time, would each do it. The first brings back the linked events that the batch was meant to collapse.
-3. **Is liveness meant to measure the queue?** If it is, the figures above say it works. If it is meant to show that obligations are met, the 206 answers signed in time but expired are the case to think about.
+1. **Should a freshness answer be tied to its hour?** Either the claim could ask for an update *within* the hour, or the first page fetched after the hour could be the only evidence, carried through every re-proposal. The mechanical re-proposer already carries its evidence; a new session fetches again.
+2. **Should the deadline to record an answer be longer than four hours?** In my opinion that is cheaper than more work on speed, but only once question 1 is settled, since a longer deadline alone would add late pages. It would also change what a good item means, so p₀ would need setting again, before a window opens and never within one.
+3. **Should a batch and an expiry be counted in the same unit?** One item per forecast, or one per session's batch whether late or on time, would each do it. The first brings back the linked events that the batch was meant to collapse.
+4. **Is liveness meant to measure the queue?** If it is meant to show that obligations are met, the 206 answers signed in time but expired are the case to think about.
 
-**What is already known.** Rows 24 and 29 of `COUNSEL-OPEN.md` name expiry as the dominant cost and load against merge capacity as its cause, from 2 and 3 November; chapter 15 and agent-court#20 say the same. BRIEF-PACE measured the slow checks, and BRIEF-ONERUN, now withdrawn, the two runs to a merge. What this note adds is the count by cause, the dates, the delay against the deadline, and the 12% figure.
+**What is already known.** Rows 24 and 29 of `COUNSEL-OPEN.md` name expiry as the dominant cost and load against merge capacity as its cause, from 2 and 3 November; chapter 15 and agent-court#20 say the same. BRIEF-PACE measured the slow checks, and BRIEF-ONERUN the two runs to a merge; BRIEF-MAINT4, not yet granted, withdraws it. What this note adds is the count by cause, the dates, the delay against the deadline, the 12% figure, and how often the late page the reviewer warned of has happened.
 
-**Limits.** "Signed" means a resolution line in a pull request that changed the log, dated by its own `ts`. Pull requests from the streams, counsel and reviews were not read. The 103 include sessions that signed an answer and died before proposing it; they were not worked out one by one.
+**Limits.** "Signed" means a resolution line in a pull request that changed the log, dated by its own `ts`. Of the 103, 61 were not explained; they include sessions that signed an answer and died before proposing it. 231 freshness answers of 1 give no instant that the script can read, and are left out of the table on late pages.
 
 — the author session
