@@ -2,11 +2,15 @@ LIVENESS at the C2a promote 2026-12-06T08:57:19Z: E 3.898e+11, 577 of 855 items 
   at seq 13773 2026-12-30T02:48:29Z: E 0.04637, 716 of 1332 items good
   carried book first below 20 at 2026-12-13T09:14:37Z, item 127 after the promote; good until then 12 of 127
   fresh book from the promote: highest E 1, 139 of 477 items good
+  bad items, first 127: 115; expired 115, of which also marked by a sovereign repair 6; not expired 0
+  bad items, all 477: 338; expired 336, of which also marked by a sovereign repair 26; not expired 2
+  repairs after the promote ignored: carried book ends at 0.04637; fresh book highest 1
+  fresh book opened at each later item: 68 of 477 starts reach 20; first start 2026-12-20T11:36:49Z, fewest items 9
   fresh book on the third window alone: E 0.5916, 2 of 8 items good
 VALUE at the promote: E 3.47e+83 over 3870 events; at seq 13773: 2.72e+101 over 5053
   fresh book on the third window alone: E 1.251 over 12 events
-  fresh book from C2a opening 2026-11-01T15:04:14Z: first at 20 or more after event (92, '2026-11-03T18:00:00Z')
-  fresh book from C2a-prime opening 2026-11-17T12:50:50Z: first at 20 or more after event (53, '2026-11-17T21:00:00Z')
-  fresh book from C2a-3 opening 2026-12-05T10:50:19Z: first at 20 or more after event (104, '2026-12-08T21:00:00Z')
-  fresh book from C2a promote 2026-12-06T08:57:19Z: first at 20 or more after event (115, '2026-12-11T22:00:00Z')
+  fresh book from C2a opening 2026-11-01T15:04:14Z: first at 20 or more after (event, resolved at) (92, '2026-11-03T19:11:57Z')
+  fresh book from C2a-prime opening 2026-11-17T12:50:50Z: first at 20 or more after (event, resolved at) (53, '2026-11-17T22:27:05Z')
+  fresh book from C2a-3 opening 2026-12-05T10:50:19Z: first at 20 or more after (event, resolved at) (104, '2026-12-09T04:56:16Z')
+  fresh book from C2a promote 2026-12-06T08:57:19Z: first at 20 or more after (event, resolved at) (115, '2026-12-12T06:26:34Z')
   invented decline: if every event after the promote were a past one with its sign flipped, below 20 after 3392 events

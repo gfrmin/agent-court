@@ -474,7 +474,8 @@ Read at jack `faf87ad4`, log to seq 13773. Nothing was written to jack. The scri
 
 **What jack does.**
 - **Between windows of one layer, by rule.** A4.1: "A window that fails and is followed by a new one continues the same wealth process on the same statistic under the same null". Chapter 12 §12.7 and the audit of 17 November already say what that costs. This is not new.
-- **Past a promotion, by brief.** A4.1's sentence is about a window that *fails*, and its bound is "at the layer's α". BRIEF-C2a carries C1b's liveness past the promotion of C1b ("from the wealth it holds at seq 337"), and BRIEF-C2b says that its value and liveness wealth "continue from C2a's (A4.1)". C2b's criteria 5 and 6 are that wealth at 20 or more.
+- **Past a promotion, by brief.** BRIEF-C2a carries C1b's liveness past the promotion of C1b ("from the wealth it holds at seq 337"), under the heading "Liveness continued (A4: wealth continues)". BRIEF-C2b says that its value and liveness wealth "continue from C2a's (A4.1)", and its criteria 5 and 6 are that wealth at 20 or more. Chapter 6 §6.4 already records the first of these: the process continues "into the next layer".
+- **Whether A4.1 covers that can be read both ways.** For it: the clause is headed "The wealth is never reset", and "*E* is never set back to 1". Against it: the sentence describes a window that *fails*, the bound is "at the layer's α", and A4.3 counts outcomes "since the layer's first window".
 - **Not between edits.** No merge waits on wealth; only a promotion does, and the owner signs it. So the simulation's failure, many edits riding on one, is not jack's. Its 27% should not be quoted about jack.
 
 **Why a promotion is different from a failed window.** Ville's inequality bounds the chance of *ever* reaching 20 while the null stays true. Once a null has been rightly rejected, the bound says nothing about whether the thing still holds in the next layer. A new layer changes the system, so that is the question its criteria seem to ask.
@@ -485,18 +486,19 @@ Read at jack `faf87ad4`, log to seq 13773. Nothing was written to jack. The scri
 |---|---|---|
 | Liveness, after the C2a promote | stays at 20 or more until 13 December 09:14Z, though 12 of the 127 items to that point were good | never above 1 |
 | Value, third window alone | 3.47 × 10^83 | 1.25, over 12 events |
-| Value, after the C2a promote | 2.72 × 10^101 at seq 13773 | first at 20 or more after 115 events, about five and a half days |
+| Value, after the C2a promote | 2.72 × 10^101 at seq 13773 | first at 20 or more after 115 events, about six days |
 
-- **The carried book does fall.** Liveness is about 0.046 at seq 13773, so on this reading criterion 6 would refuse a promotion today. Carrying delayed the signal by a week; it did not hide it for good. It also cuts the other way: a next layer that worked well would start in that debt.
-- **Many of those bad items may be the owner's repairs and not failures.** `item_process` scores an open item 0 when he enters a `fix`, and he entered several after the promote. The causes were not separated.
+- **The carried book does fall, about a week late.** Liveness is about 0.046 at seq 13773, so on this reading criterion 6 would refuse a promotion today.
+- **It is now late in the other direction.** From 20 December, books opened at 68 of the 477 later items reach 20, some within 9 items. Those starts are picked with hindsight, so they are not a test, but they show a recent run of good items that the carried book does not yet reflect. A next layer that worked well would start in that debt.
+- **The bad items are missed deadlines, not the owner's repairs.** Of the first 127, 115 were bad and all 115 were expiries; 6 of those were also marked by a `fix`. Of all 477, 338 were bad: 336 expiries, and 2 that were on time and scored 0 because of a `fix`. Ignoring his repairs changes neither book's reading.
 - **Value would take far longer to fall.** In an invented decline, where every later event is a past one with its sign flipped, it takes 3,392 events to go below 20. About 1,180 arrived in the 24 days after the promote, so a fourteen-day window would close first. Forecasts that merely tied the base rate would never lower it.
 
 **What is already known.** C2b's Amendment on criteria 5 and 6 says they are "met in C2b as the charter's letter and offered as nothing else", that no report cites C2b's promotion as evidence of value or liveness, and that what *E* should count is for the owner's ruling at C2c-3. This note adds figures for that ruling and the distinction between a failed window and a promotion.
 
 **Questions for your judgment.**
-1. Does A4.1 reach past a promotion? Its words cover a window that fails, "at the layer's α". If it does not, C2b's "(A4.1)" needs another ground.
+1. Does A4.1 reach past a promotion? The two readings are above. If it does not, C2b's "(A4.1)" needs another ground.
 2. Should a new layer open a fresh book, with the old one kept and printed beside it? Within the layer, A4.1 would stand: failed windows continue the same product. Each layer would then have its own α, so the chance that some layer is wrongly promoted grows with the number of layers, unless a brief shrinks α by layer.
-3. The price looks small for value: a fresh book crossed after 53 to 115 events from each of the last three starting points, one to five and a half days. For liveness it would have refused everything since the promote.
+3. The price looks small for value: a fresh book crossed after 53 to 115 events from each of the last three starting points, ten hours to six days. For liveness it depends on the opening. A book opened at the C2a promote would have refused everything since; one opened after 20 December might already have passed.
 
 **Limits.** Hourly freshness forecasts on six datasets are linked, so event counts overstate the evidence for either book (chapter 6 §6.4). The fresh-book figures were worked out after the fact, on one record. Nothing here says that any past promotion was wrong.
 
