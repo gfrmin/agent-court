@@ -14,3 +14,6 @@ Third run, filed before running. Attempts linked by task (each edit helps some t
 7. With few tasks and many attempts each, betting pair by pair breaks 5%, as does the ordinary test.
 8. One bet per task (average difference on that task) stays <=5%, at a large cost in gains kept.
 9. Real v0 attempts resampled by task, no edit at all: betting <=5%.
+
+Fourth run, after review and not a blind prediction: the reviewer had already run the ordinary test on task averages and found it holds at about 5% with more power than betting. Added: that arm; the same arm when the agent may stop from the 20th task on; and the stake cap from gates.ValueBook, which sim3 had left out.
+10. The ordinary test on task averages breaks 5% once the agent may choose when to stop; one bet per task does not.

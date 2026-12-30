@@ -4,8 +4,9 @@ The question: an agent keeps proposing edits to itself. When does it need an ind
 
 **The answer from this simulation:**
 - **Someone other than the agent must count every try.** Without that, every rule tried here gets worse, and most fail.
-- **One bet per task, with a bar that rises at each try, was the only rule here that held at 5% in every test it was put to.** It needs many different tasks, or it accepts nothing.
-- **Betting is not needed for everything.** With independent attempts and a fixed stopping point, a stricter ordinary test was as safe and kept more of the real gains.
+- **Score each task once, not each attempt.** Repeated attempts at one task are linked, and rules that count them one by one fail badly when tasks are few. This matters as much for an ordinary test as for betting.
+- **If the stopping point is fixed, betting is not needed.** An ordinary test per task, with a bar that rises at each try, held at about 5% and accepted more real gains.
+- **If the agent chooses when to stop, betting earns its place.** One bet per task stayed at 2.3% or less; the ordinary test per task reached 31%. The price is power: with 30 tasks betting accepts few real gains, and with 7 it cannot accept anything.
 - **None of this needs jack in particular.** A trusted counter that the agent cannot touch would do.
 
 No model was called and nothing was spent. The agents and edits are invented; one check uses real attempts from job 5.
@@ -44,20 +45,33 @@ Same hostile agent, 2,000 runs a row. "Not counted" means each try is judged as 
 
 ## 3. The correction: attempts at one task are linked (`sim3.py`)
 
-Parts 1 and 2 draw every attempt independently, which is too kind to every rule. Here each edit helps some tasks and hurts others, and gains nothing on average. 100 edits, about 300 paired attempts each, every try counted, 1,000 runs a row. The betting columns may stop at any point; the ordinary test may not.
+Parts 1 and 2 draw every attempt independently, which is too kind to every rule. Here each edit helps some tasks and hurts others, and gains nothing on average. 100 edits, about 300 paired attempts each, every try counted, bar rising, 1,000 runs a row. "Swing" is the average change per task, up or down. The table shows runs where a bad edit got in.
 
-| Tasks x attempts | Swing per task | Ordinary | Betting, attempt by attempt | Betting, one bet per task |
-|---|---|---|---|---|
-| 300 x 1 | 30 points | 4.9% | 2.3% | 2.3% |
-| 100 x 3 | 30 points | 12% | 7% | 0.9% |
-| 30 x 10 | 10 points | 10% | 4% | 0% |
-| 30 x 10 | 30 points | 57% | 60% | 0% |
-| 7 x 43 | 10 points | 39% | 23% | 0% |
-| 7 x 43 | 30 points | 100% | 100% | 0% |
+| Tasks x attempts | Swing | Ordinary, per attempt | Ordinary, per task | Ordinary, per task, agent stops when it likes | Betting, per attempt | Betting, per task |
+|---|---|---|---|---|---|---|
+| 300 x 1 | 23 points | 4.9% | 4.9% | 31% | 2.3% | 2.3% |
+| 100 x 3 | 23 points | 12% | 3.8% | 22% | 7% | 0.9% |
+| 30 x 10 | 9 points | 10% | 4.4% | 9% | 4% | 0% |
+| 30 x 10 | 23 points | 57% | 5.2% | 10% | 60% | 0% |
+| 7 x 43 | 9 points | 39% | 2.1% | - | 23% | 0% |
+| 7 x 43 | 23 points | 100% | 2.5% | - | 100% | 0% |
 
-**So the 0.9% in part 2 does not carry over to attempts linked by task.** One bet per task repairs it at a price. The chance of accepting a real 20-point gain on the first edit is 96% with 300 tasks, 89% with 100, 24% with 30 and 0% with 7.
+Both betting columns let the agent stop at any point. The free-stopping ordinary column lets it stop from the 20th task on, so it does not apply to 7 tasks.
 
-**On real attempts:** job 5 left 210 attempts by its unchanged starting agent, so any improvement found among them is false. Resampled by task over 100 looks, the ordinary test was fooled in 5.1% of runs, betting attempt by attempt in 0.7%, and one bet per task in 0%. This is weak evidence. Only two of the seven tasks ever fail, there is no edit in it, and it says nothing about accepting real gains.
+The chance of accepting a real gain of about 17 points on the first edit:
+
+| Tasks x attempts | Ordinary, per task, fixed stop | Betting, per task |
+|---|---|---|
+| 300 x 1 | 99.7% | 96% |
+| 100 x 3 | 99% | 89% |
+| 30 x 10 | 90% | 22% |
+| 7 x 43 | 23% | 0% |
+
+**So the 0.9% in part 2 does not carry over to attempts linked by task.** Scoring per task repairs both kinds of test. Between them, the choice turns on who decides when to stop.
+
+**The zeros at 7 tasks are arithmetic, not evidence of safety.** Seven bets can multiply the stake by at most 16, and the lowest bar is 40, so betting per task can never accept there.
+
+**On real attempts:** job 5 left 210 attempts by its unchanged starting agent on seven tasks, so any improvement found among them is false. Resampled by task over 100 looks, the ordinary test per attempt was fooled in 5.1% of runs and betting per attempt in 0.7%. Both per-task rules gave 0%, which for betting is the same arithmetic. This is weak evidence: only two of the seven tasks ever fail, there is no edit in it, and it says nothing about accepting real gains.
 
 ## The predictions
 
@@ -66,18 +80,21 @@ They are in `PREDICTIONS.md`, as written before each run. They were kept in a lo
 | | Prediction | Result |
 |---|---|---|
 | 1 | "Best score" and the 5% test fail in over 90% of runs | Right |
-| 2 | Fresh betting book with a rising bar stays under 5% | Right in part 1. Part 3 shows it needs one bet per task |
+| 2 | Fresh betting book with a rising bar stays under 5% | Right in part 1. Part 3 shows it must score per task |
 | 3 | The never-reset book leaks after a real gain | Right only for large gains with 300 attempts (27%) or 100 (9%); 2.4% or less for 10-point gains |
 | 4 | A test divided by a known number of edits is as good | Right, and an ordinary test with a rising bar does not even need the number |
 | 5 | Without a count, both tests fail in most runs | **Wrong for betting:** 42% at worst, 2% to 4% when it cannot choose when to stop |
 | 6 | With a count but free stopping, the ordinary test fails and betting holds | Right for independent attempts |
 | 7 | With few tasks, betting attempt by attempt breaks 5% | Right |
-| 8 | One bet per task holds, at a large cost in gains | Right; the cost is small only with 100 tasks or more |
+| 8 | One bet per task holds, at a large cost in gains | Right with 30 tasks or fewer; the cost is small with 100 or more |
 | 9 | Betting holds on the real attempts | Right, on weak evidence |
+| 10 | The ordinary test per task breaks 5% once the agent can stop when it likes; betting per task does not | Right (9% to 31%, against 2.3% or less) |
+
+The first version of this file left out the ordinary test per task and credited betting with what scoring per task does. A review before merging caught it, along with a missing cap on the stake in `sim3.py`. Prediction 10 was written after that review, so it is not blind.
 
 ## What a paid test would need
 
-Many different tasks that the agent passes about 20% to 60% of the time, not many attempts at a few. Job 5 found 29 usable tasks and few of them were hard, so a paid test on those would repeat the design that fails in part 3.
+Many different tasks that the agent passes about 20% to 60% of the time, not many attempts at a few. Job 5 found 29 usable tasks and few of them were hard, too few to accept any but large gains.
 
 ## Run it again
 

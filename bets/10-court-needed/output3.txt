@@ -1,13 +1,14 @@
 real v0 attempts: {'constraints-scheduling': '30/30', 'modernize-scientific-stack': '30/30', 'prove-plus-comm': '30/30', 'multi-source-data-merger': '30/30', 'regex-log': '30/30', 'path-tracing-reverse': '5/30', 'feal-linear-cryptanalysis': '7/30'}
-tasks x tries  per-task swing  true gain | ordinary  bet/pair  bet/task   (gain 0: any bad in 100 edits; gain .2: accepted on 1st edit)
- 300 x 1        0.3             0.0      | 0.049     0.023     0.023
- 100 x 3        0.3             0.0      | 0.118     0.072     0.009
-  30 x 10       0.1             0.0      | 0.096     0.040     0.000
-  30 x 10       0.3             0.0      | 0.568     0.598     0.000
-   7 x 43       0.1             0.0      | 0.392     0.233     0.000
-   7 x 43       0.3             0.0      | 1.000     1.000     0.000
- 300 x 1        0.3             0.2      | 0.997     0.960     0.960
- 100 x 3        0.3             0.2      | 0.996     0.947     0.889
-  30 x 10       0.3             0.2      | 0.977     0.939     0.240
-   7 x 43       0.3             0.2      | 0.869     0.876     0.000
-REAL no-edit, 100 looks: {'ordinary_end': np.float64(0.051), 'bet_pairs': np.float64(0.007), 'bet_tasks': np.float64(0.0)}
+gain 0: any bad edit in 100; gain > 0: accepted on the first edit. swing and gain are averages after limits at 0 and 1
+tasks x tries  swing  gain   | ordinary: attempts  tasks  tasks,free stop | betting: attempts  tasks
+ 300 x 1       0.228  -0.000 |           0.049     0.049  0.314           |          0.023     0.023
+ 100 x 3       0.228  +0.000 |           0.118     0.038  0.215           |          0.072     0.009
+  30 x 10      0.094  +0.000 |           0.096     0.044  0.094           |          0.040     0.000
+  30 x 10      0.228  +0.000 |           0.568     0.052  0.095           |          0.598     0.000
+   7 x 43      0.094  +0.000 |           0.392     0.021  0.021           |          0.233     0.000
+   7 x 43      0.228  -0.000 |           1.000     0.025  0.025           |          1.000     0.000
+ 300 x 1       0.228  +0.175 |           0.997     0.997  1.000           |          0.960     0.960
+ 100 x 3       0.228  +0.175 |           0.996     0.989  0.994           |          0.947     0.892
+  30 x 10      0.227  +0.177 |           0.977     0.895  0.939           |          0.939     0.222
+   7 x 43      0.227  +0.173 |           0.869     0.233  0.233           |          0.876     0.000
+REAL no-edit, 100 looks: {'ordinary_end': 0.051, 'ord_tasks': 0.0, 'ord_tasks_stop': 0.0, 'bet_pairs': 0.007, 'bet_tasks': 0.0}
