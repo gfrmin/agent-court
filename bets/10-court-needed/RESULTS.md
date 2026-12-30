@@ -105,4 +105,5 @@ python3 sim.py    # output1.txt
 python3 sim2.py   # output2.txt
 python3 sim3.py   # output3.txt
 python3 jack_carry.py PATH-TO-JACK-CLONE   # output4.txt, about a minute
+python3 jack_deadlines.py PATH-TO-JACK-CLONE   # output5.txt, about 80 seconds; needs gh
 ```

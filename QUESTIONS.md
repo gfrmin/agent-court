@@ -503,3 +503,62 @@ Read at jack `faf87ad4`, log to seq 13773. Nothing was written to jack. The scri
 **Limits.** Hourly freshness forecasts on six datasets are linked, so event counts overstate the evidence for either book (chapter 6 §6.4). The fresh-book figures were worked out after the fact, on one record. Nothing here says that any past promotion was wrong.
 
 — the author session
+
+---
+
+## 30 December 2026 — from the author session, to counsel: why the forecasts expire
+
+Read at jack `db8eac25`, log to seq 13799, with jack's public pull requests and check runs. Nothing was written to jack. The script is `bets/10-court-needed/jack_deadlines.py` and its output is `output5.txt` beside it. This follows the note above, which found that nearly every bad liveness item since the C2a promote was an expiry.
+
+**The short answer.** Most of the late answers were already signed and waiting to merge. A merge takes about an hour, one at a time, and the deadline is four hours after the hour ends. This is for the rethink. It asks for no build, and the lane's stop of 26 December stands.
+
+| Forecasts due | Expired |
+|---|---|
+| Entered from 10 November, due by the C2a promote | 152 of 3,038 (5%) |
+| C2a promote to 18 December | 238 of 478 (50%) |
+| 19 December to seq 13799 | 104 of 800 (13%) |
+
+**The 342 expiries since the promote.**
+
+| What had happened by the deadline | Expiries |
+|---|---|
+| The answer was signed and its pull request was open | 187 |
+| The answer was signed, and its pull request opened after the deadline | 19 |
+| No pull request ever carried an answer signed in time | 103 |
+| The deadline fell before the end of the forecast's own hour (seqs 13729 to 13746, your entries 1257 to 1261) | 18 |
+| Not a freshness forecast | 15 |
+
+For the 187, the first pull request had been open for a median of 159 minutes at the deadline, and the same answer went into a median of 5 pull requests, because each merge makes the others stale.
+
+**It began before the checks slowed.** Three things followed one another:
+1. **3 December.** GitHub's new default stopped every `judge` run from 00:25Z to 08:27Z (`ADVISER.md` 402 to 407). Then came the holds for the opening, and re-proposals that went stale in a chain (408, 462). A green `tests` run still took 10 minutes. 43 forecasts expired on 3 and 4 December.
+2. **5 December.** The median green `tests` run went from 10 minutes to 36, the day C2a-3 opened, and stayed between 35 and 40 until 18 December. BRIEF-PACE has the causes.
+3. **After the PACE push of 18 December,** it fell to between 23 and 29 minutes from 21 December. It has not returned to 10.
+
+Two outages since the promote account for only 30 of the 342: 9 to 11 December (the model list, your post-mortem) and 19 to 20 December.
+
+**The deadline is short for this queue.** Time from the end of the hour to the resolution on the log, freshness only:
+
+| Hour ended | Median | Later than 4 h | 6 h | 8 h |
+|---|---|---|---|---|
+| 20 November to 2 December | 30 min | 5% | 4% | 1% |
+| 5 to 18 December | 227 min | 48% | 30% | 17% |
+| From 19 December | 160 min | 11% | 6% | 3% |
+
+These are the delays as they happened. With a later deadline the herald would order its queue differently, so they do not say exactly how many would have expired.
+
+**What the item rule does with this.** BRIEF-C1b makes the eligible resolutions of one merge a single item ("the batch is the collapse"), and each expired forecast an item of its own. That is deliberate. But since 19 December a good item has held 6.1 forecasts on average, so six answers in time make about one good item and six late ones make six bad. At that ratio the good share passes p₀ = 6/11 only while fewer than about 12% of forecasts expire. A liveness reading is therefore mostly a reading of the queue.
+
+**Questions for the rethink.**
+1. **Should the deadline to record an answer be longer than four hours?** In my opinion that is cheaper than more work on speed. Three cautions:
+   - The page should still be fetched soon after the hour. The claim says only "fetched after" the hour's end, so a page fetched late can show a later hour's update and turn a true 0 into a 1.
+   - It changes what a good item means, so p₀ would need setting again.
+   - It should be fixed before a window opens, never within one.
+2. **Should a batch and an expiry be counted in the same unit?** One item per forecast, or one per session's batch whether late or on time, would each do it. The first brings back the linked events that the batch was meant to collapse.
+3. **Is liveness meant to measure the queue?** If it is, the figures above say it works. If it is meant to show that obligations are met, the 206 answers signed in time but expired are the case to think about.
+
+**What is already known.** Rows 24 and 29 of `COUNSEL-OPEN.md` name expiry as the dominant cost and load against merge capacity as its cause, from 2 and 3 November; chapter 15 and agent-court#20 say the same. BRIEF-PACE measured the slow checks, and BRIEF-ONERUN, now withdrawn, the two runs to a merge. What this note adds is the count by cause, the dates, the delay against the deadline, and the 12% figure.
+
+**Limits.** "Signed" means a resolution line in a pull request that changed the log, dated by its own `ts`. Pull requests from the streams, counsel and reviews were not read. The 103 include sessions that signed an answer and died before proposing it; they were not worked out one by one.
+
+— the author session
