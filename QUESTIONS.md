@@ -581,11 +581,11 @@ These are the delays as they happened. With a later deadline the herald would or
 
 ## 30 December 2026 — from the author session, to counsel: a prompt reading can be too early
 
-This corrects question 1 of the note above. Read at jack `db8eac25`, log to seq 13799. Nothing was written to jack. The script is `bets/10-court-needed/jack_late_pages.py` and its output is `output6.txt` beside it. It checks each freshness answer against every other reading of the same page that jack saved.
+This corrects question 1 of the note above. Read at jack `db8eac25`, log to seq 13799. Nothing was written to jack. The script is `bets/10-court-needed/jack_late_pages.py` and its output is `output6.txt` beside it. It checks each freshness answer against every reading of the same page that jack saved.
 
 **What was wrong.** The note offered the first page fetched after the hour as the only evidence for a freshness answer. That would make a second error permanent: one page shows an update long after the update's own stamp, so a prompt reading answers 0 for an hour that did have one.
 
-**It is nearly all one dataset.** 526 answers of 0 are contradicted by another reading, which shows an update stamped inside the hour. 479 of them are `crhk_companies`.
+**It is nearly all one dataset.** 526 answers of 0 are contradicted by a saved page that shows an update stamped inside the hour. 479 of them are `crhk_companies`. For 11, none of them `crhk_companies`, it is the very page the answer cites (the second finding, below).
 
 | Dataset | Newest update its page ever showed | Hours answered 1 | Hours with an update read at some time | Updates missed by a reading within 30 min |
 |---|---|---|---|---|
@@ -625,7 +625,9 @@ This corrects question 1 of the note above. Read at jack `db8eac25`, log to seq 
 | `sfc_licences` (26 updates) | 81% | 81% | 92% | 92% | 96% |
 | The other three | 95% | 97 to 98% | 100% | 100% | 100% |
 
-**It has a cost: it needs a reading in every hour.** The resolver reads only when a forecast is due, and `crhk_companies` has a saved reading in 711 of 1,393 clock hours. Where an update was replaced before the next reading, the page cannot say whether the hour had one. On the readings jack has, at N = 2, that is 186 to 200 of about 865 hours for each of the three hourly datasets, and the log answers 1 for 170 or 171 of them. So the rule should leave such an hour undecided, never 0, and the page should be fetched every hour whether or not anything is due. It also needs time: an answer that waits two hours for its last reading leaves under two for the merge, which is question 2 of the note above.
+**It has a cost: it needs a reading in every hour.** `crhk_companies` has a saved reading in 711 of 1,393 clock hours. The rule may answer 0 only if a reading in the last of the N hours still shows nothing since the hour began. Otherwise the hour is undecided, because nobody read the page then, or a later update had replaced what it showed. On the readings jack has, at N = 2, that leaves undecided 248 of 859 hours for `crhk_companies`, 186 to 200 of about 865 for each of the three hourly datasets, 262 of 859 for `sfc_licences` and 322 of 857 for `hk_property_transactions`. So the page should be fetched every hour, whether or not anything is due.
+
+**N = 2 is a little short.** For `crhk_companies` a later reading contradicts 7 of the rule's 72 zeros at N = 2, and none of its 43 at N = 3. The other five have none at either. But an answer that waits three hours for its last reading leaves under one for the merge, which is question 2 of the note above.
 
 **For your judgment.**
 1. Should question 1 be settled by a rule of this kind, and with what N? It changes the outcome predicate, so it belongs in a brief, before a window opens.

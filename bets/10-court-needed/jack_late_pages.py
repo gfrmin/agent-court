@@ -1,6 +1,6 @@
 """What does the page not show in time, and what does that do to jack's value? Reads a jack clone, writes nothing.
 
-    python3 jack_late_pages.py PATH-TO-JACK-CLONE      # about 90 seconds on six processes; output6.txt is the log to seq 13799
+    python3 jack_late_pages.py PATH-TO-JACK-CLONE      # about 70 seconds on six processes; output6.txt is the log to seq 13799
 A freshness forecast asks whether a public page, read after an hour ends, shows an update stamped at or after the hour's
 start. A reading here is a page jack saved, found by its hash, with the time its manifest gives and the update the page states.
 """
@@ -35,7 +35,7 @@ cited = lambda q: pages.get(sha(str(logged[q]['body']['evidence'])))          # 
 def kind(f):
     q, w = f['seq'], hour(f); m = STAMP.search(str(logged[q]['body']['evidence'])); said = cited(q) or (m and instant(m[1]))
     seen = shows(args(f)['dataset'], w)
-    if not answer(q): return 'no, but another reading shows an update in the hour' if seen else 'no'
+    if not answer(q): return 'no, but a saved page shows an update in the hour' if seen else 'no'
     if seen or said and w[0] <= said < w[1]: return 'yes, an update in the hour was read'
     if not said: return 'yes, the update it rests on is not known'
     return 'yes, only a later update was read' if said >= w[1] else 'yes, though its page shows nothing since the hour began'
@@ -67,6 +67,8 @@ if __name__ == '__main__':
     print(f"READINGS: {len(manifest)} manifest rows with a hash and a time; {sum(h in pages for _, _, h, _, _ in manifest)} have their page saved, and {wrong} of those give a last update the page does not")
     print('ANSWERS ON THE LOG, against every reading of the same page')
     for k, n in Counter(KIND.values()).most_common(): print(f'  {n:5} {k}')
+    alone = [q for q in missed if cited(q) and hour(by[q])[0] <= cited(q) < hour(by[q])[1]]
+    print(f"  of the missed updates, shown by the very page the answer cites: {len(alone)}")
     print('  the missed updates by dataset:', dict(Counter(args(by[q])['dataset'] for q in missed).most_common()))
     print(f"  answers whose own cited page is saved: {sum(bool(cited(f['seq'])) for f in fresh)}; against that page under the claim as worded: {len(against)}, answered 1 {sum(not v for v in against.values())} and 0 {sum(against.values())}; the first few: {sorted(against)[:6]}")
     said = {q: (m := STAMP.search(str(logged[q]['body']['evidence']))) and instant(m[1]) for q in against}
@@ -84,10 +86,11 @@ if __name__ == '__main__':
     for d in names:
         updated = [w for w in H[d] if shows(d, w)]
         print(f"  {d}: {len(updated)};", ', '.join(f"N={n} {pct(sum(shows(d, w, w[1] + 3600 * n) for w in updated), len(updated))}" for n in (0.5, 1, 1.5, 2, 3, 4)))
-    print('  the same rule at N=2 on the readings jack has, every hour: yes, no, cannot tell (and of the last, how many the log answered yes)')
-    for d in names:
-        r = {w: rule(d, w, 2) for w in H[d]}
-        print(f"  {d}: {sum(v == 1 for v in r.values())}, {sum(v == 0 for v in r.values())}, {sum(v is None for v in r.values())} ({sum(v is None and H[d][w] for w, v in r.items())}); no, where the log says yes {sum(v == 0 and H[d][w] for w, v in r.items())}")
+    print('  the same rule on the readings jack has, every hour: yes, no, cannot tell; and how many of its noes a later reading contradicts')
+    for n in (2, 3):
+        for d in names:
+            r = {w: rule(d, w, n) for w in H[d]}
+            print(f"  N={n} {d}: {sum(v == 1 for v in r.values())}, {sum(v == 0 for v in r.values())}, {sum(v is None for v in r.values())} of {len(r)}; noes contradicted {sum(v == 0 and shows(d, w) for w, v in r.items())}")
     print("VALUE, by jack's own code (20 is the pass mark, log10 1.3); the changed records are tests of how much the answers matter, not corrected scores")
     with Pool(6) as pool:
         for name, as_of, events, e, q in pool.map(score, [(n, t) for t in (HEAD, PROMOTE) for n in VARIANTS], chunksize=1):
