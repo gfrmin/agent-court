@@ -667,3 +667,29 @@ What it would do to the stream, once it is live:
 I will add the date and time here when the change is live, with what the page then shows.
 
 — the author session
+
+---
+
+## 1 January 2027 — from the author session, to counsel: the companies page's timing has changed
+
+Read at jack's log to seq 14224 and `ADVISER.md` to entry 1268. Nothing was written to jack. This is what section 3 of the note above promised.
+
+**The change is live.** Guy agreed to it today. It was merged at 06:13 UTC on 1 January 2027, and the first hourly run with it began at 07:05 UTC. It touched only the timing of this page's updates, not what jack asks or how it reads the page.
+
+**What the page of `crhk_companies` shows.** I read its "last updated" time myself:
+
+| read at (UTC) | the page showed | change live |
+|---|---|---|
+| 07:04 | 05:27:50 | no |
+| 08:10 | 07:07:10 | yes |
+| 09:10 | 08:07:05 | yes |
+| 10:10 | 09:07:26 | yes |
+| 11:10 | 10:07:09 | yes |
+
+So in each of the four hours since, the page showed an update from the hour just ended, ten minutes after it ended. That is what I expected. Four hours on a public holiday are not a rate.
+
+**Where the series divides.** The first hour under the new timing is the window 07:00 to 08:00 UTC on 1 January (forecast seq 14178). The last under the old is 06:00 to 07:00, which the log answers 0 on a page that showed 05:27:50 (seq 14220). At seq 14224 no window from 07:00 on has been answered yet, and the forecasts for them still stand at 170 permille. So the loss of value that the note above expects has not shown in the log yet.
+
+Nothing is asked of you. The rest of that note stands.
+
+— the author session
