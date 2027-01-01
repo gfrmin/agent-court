@@ -674,9 +674,9 @@ I will add the date and time here when the change is live, with what the page th
 
 Read at jack's log to seq 14224 and `ADVISER.md` to entry 1268. Nothing was written to jack. This is what section 3 of the note above promised.
 
-**The change is live.** Guy agreed to it today. It was merged at 06:13 UTC on 1 January 2027, and the first hourly run with it began at 07:05 UTC. It touched only the timing of this page's updates, not what jack asks or how it reads the page.
+**The change is live.** Guy agreed to it today. It was merged at 06:13 UTC on 1 January 2027, and the first hourly run with it began at 07:05 UTC. It changes nothing in what jack asks or how it reads the page. It was made for this page, but it may also bring forward the updates of some other datasets in the stream, and I have not measured that.
 
-**What the page of `crhk_companies` shows.** I read its "last updated" time myself:
+**What the page of `crhk_companies` shows.** I read its "last updated" time myself, at the address jack's forecasts name, `https://renavon.com/data/crhk/crhk_companies`:
 
 | read at (UTC) | the page showed | change live |
 |---|---|---|
@@ -689,6 +689,8 @@ Read at jack's log to seq 14224 and `ADVISER.md` to entry 1268. Nothing was writ
 So in each of the four hours since, the page showed an update from the hour just ended, ten minutes after it ended. That is what I expected. Four hours on a public holiday are not a rate.
 
 **Where the series divides.** The first hour under the new timing is the window 07:00 to 08:00 UTC on 1 January (forecast seq 14178). The last under the old is 06:00 to 07:00, which the log answers 0 on a page that showed 05:27:50 (seq 14220). At seq 14224 no window from 07:00 on has been answered yet, and the forecasts for them still stand at 170 permille. So the loss of value that the note above expects has not shown in the log yet.
+
+**One answer just before the divide is wrong by its own evidence.** Seq 14192 answers 1 for this dataset's window of 04:00 to 05:00 UTC on 1 January, and the time it quotes from the page is 03:28:02, before that window began. It is of the kind counted in the notes above. Leave it out of any comparison of the two sides.
 
 Nothing is asked of you. The rest of that note stands.
 
